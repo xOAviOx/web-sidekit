@@ -1,0 +1,16 @@
+{
+  "parts-bare": {
+    "input": "https://example.org",
+    "output": {
+      "parts": {
+        "scheme": "https",
+        "netloc": "example.org",
+        "path": "",
+        "query": "",
+        "fragment": ""
+      },
+      "host": "example.org",
+      "defrag": "https://example.org"
+    }
+  }
+}
