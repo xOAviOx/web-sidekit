@@ -13,3 +13,15 @@ python3 run.py urls parts '"https://example.org/page?utm_source=a&x=2#top"'
 ```json
 {"scheme": "https", "netloc": "example.org", "path": "/page", "query": "utm_source=a&x=2", "fragment": "top"}
 ```
+
+## `host`
+
+Extract a lowercase hostname without port.
+
+```sh
+python3 run.py urls host '"https://example.org/page?utm_source=a&x=2#top"'
+```
+
+```json
+"example.org"
+```
