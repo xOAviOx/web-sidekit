@@ -16,6 +16,21 @@ python3 run.py urls parts '"https://example.org/page?utm_source=a&x=2#top"'
 Run all tests with `python3 -m unittest discover -s tests`.
 These utilities are for small, well-formed inputs. Check the guides for units and conventions.
 
+## Example library
+
+Run `python3 examples.py` to browse projects and `python3 examples.py PROJECT`
+to list named inputs and compatible commands. For example, try the following
+from the repository root.
+
+```sh
+python3 examples.py urls parts-bare
+python3 examples.py urls parts-bare --input-only | python3 run.py urls parts
+```
+
+The [JSON fixtures](examples/) contain sample inputs and recorded outputs.
+The test suite replays these snapshots to catch changes in behavior. They
+supplement the independently specified unit tests.
+
 ## History
 
 This collection was generated with Codex on December 17, 2026. Earlier Git author
