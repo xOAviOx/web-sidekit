@@ -11,3 +11,8 @@ def parts(url):
 def host(url):
     """Extract a lowercase hostname without port."""
     return urllib.parse.urlsplit(url).hostname
+
+
+def defrag(url):
+    """Remove the fragment while preserving query parameters."""
+    return urllib.parse.urldefrag(url).url
