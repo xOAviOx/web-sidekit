@@ -9,6 +9,10 @@ Run `python3 run.py` to browse projects, then `python3 run.py PROJECT` for comma
 Pass one JSON value as the last argument or pipe JSON into standard input.
 Each guide includes runnable examples. Array indices start at zero unless indicated.
 
+```sh
+python3 run.py urls parts '"https://example.org/page?utm_source=a&x=2#top"'
+```
+
 Run all tests with `python3 -m unittest discover -s tests`.
 These utilities are for small, well-formed inputs. Check the guides for units and conventions.
 
@@ -22,3 +26,4 @@ when the commits were created.
 
 | Project | Purpose |
 | --- | --- |
+| [urls](guides/urls.md) | Inspect and clean web links |

@@ -1,0 +1,15 @@
+# Inspect and clean web links
+
+[All projects](../README.md) · [Source](../tools/urls.py) · [Tests](../tests/test_urls.py)
+
+## `parts`
+
+Separate URL components.
+
+```sh
+python3 run.py urls parts '"https://example.org/page?utm_source=a&x=2#top"'
+```
+
+```json
+{"scheme": "https", "netloc": "example.org", "path": "/page", "query": "utm_source=a&x=2", "fragment": "top"}
+```
