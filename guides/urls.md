@@ -25,3 +25,15 @@ python3 run.py urls host '"https://example.org/page?utm_source=a&x=2#top"'
 ```json
 "example.org"
 ```
+
+## `defrag`
+
+Remove the fragment while preserving query parameters.
+
+```sh
+python3 run.py urls defrag '"https://example.org/page?utm_source=a&x=2#top"'
+```
+
+```json
+"https://example.org/page?utm_source=a&x=2"
+```
