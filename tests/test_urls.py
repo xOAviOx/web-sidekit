@@ -1,0 +1,18 @@
+import unittest
+
+from tools import urls
+
+
+class TestUrls(unittest.TestCase):
+    def test_parts(self):
+        result = urls.parts("https://EXAMPLE.com:8080/a?b=c#d")
+        self.assertEqual(
+            result,
+            {
+                "scheme": "https",
+                "netloc": "EXAMPLE.com:8080",
+                "path": "/a",
+                "query": "b=c",
+                "fragment": "d",
+            },
+        )
