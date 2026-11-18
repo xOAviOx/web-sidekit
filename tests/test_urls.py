@@ -16,3 +16,7 @@ class TestUrls(unittest.TestCase):
                 "fragment": "d",
             },
         )
+
+    def test_host(self):
+        result = urls.host("https://EXAMPLE.com:8080/a?b=c#d")
+        self.assertEqual(result, "example.com")
