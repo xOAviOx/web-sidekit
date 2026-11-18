@@ -20,3 +20,7 @@ class TestUrls(unittest.TestCase):
     def test_host(self):
         result = urls.host("https://EXAMPLE.com:8080/a?b=c#d")
         self.assertEqual(result, "example.com")
+
+    def test_defrag(self):
+        result = urls.defrag("https://EXAMPLE.com:8080/a?b=c#d")
+        self.assertEqual(result, "https://EXAMPLE.com:8080/a?b=c")
