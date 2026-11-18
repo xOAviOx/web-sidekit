@@ -1,0 +1,24 @@
+# Web Sidekit
+
+Transform URLs, HTTP metadata, page content and frontend measurements locally.
+
+## Try it
+
+Use Python 3.11 or newer. No dependencies, network access or setup required.
+Run `python3 run.py` to browse projects, then `python3 run.py PROJECT` for commands.
+Pass one JSON value as the last argument or pipe JSON into standard input.
+Each guide includes runnable examples. Array indices start at zero unless indicated.
+
+Run all tests with `python3 -m unittest discover -s tests`.
+These utilities are for small, well-formed inputs. Check the guides for units and conventions.
+
+## History
+
+This collection was generated with Codex on December 17, 2026. Earlier Git author
+dates are retrospective calendar assignments. The committer timestamps reflect
+when the commits were created.
+
+## Projects
+
+| Project | Purpose |
+| --- | --- |
