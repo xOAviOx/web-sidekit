@@ -26,5 +26,19 @@
       "host": "example.org",
       "defrag": "https://EXAMPLE.org:8443/x"
     }
+  },
+  "parts-repeated": {
+    "input": "https://a.test/p?q=1&q=2#here",
+    "output": {
+      "parts": {
+        "scheme": "https",
+        "netloc": "a.test",
+        "path": "/p",
+        "query": "q=1&q=2",
+        "fragment": "here"
+      },
+      "host": "a.test",
+      "defrag": "https://a.test/p?q=1&q=2"
+    }
   }
 }
