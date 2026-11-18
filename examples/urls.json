@@ -40,5 +40,19 @@
       "host": "a.test",
       "defrag": "https://a.test/p?q=1&q=2"
     }
+  },
+  "parts-relative": {
+    "input": "/foo/bar?utm_source=docs",
+    "output": {
+      "parts": {
+        "scheme": "",
+        "netloc": "",
+        "path": "/foo/bar",
+        "query": "utm_source=docs",
+        "fragment": ""
+      },
+      "host": null,
+      "defrag": "/foo/bar?utm_source=docs"
+    }
   }
 }
