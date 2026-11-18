@@ -12,5 +12,19 @@
       "host": "example.org",
       "defrag": "https://example.org"
     }
+  },
+  "parts-port": {
+    "input": "https://EXAMPLE.org:8443/x",
+    "output": {
+      "parts": {
+        "scheme": "https",
+        "netloc": "EXAMPLE.org:8443",
+        "path": "/x",
+        "query": "",
+        "fragment": ""
+      },
+      "host": "example.org",
+      "defrag": "https://EXAMPLE.org:8443/x"
+    }
   }
 }
