@@ -13,5 +13,22 @@
         "<url><loc>https://x.test/</loc></url>"
       ]
     }
+  },
+  "multiple": {
+    "input": [
+      "https://x.test/1",
+      "https://x.test/2"
+    ],
+    "output": {
+      "unique": [
+        "https://x.test/1",
+        "https://x.test/2"
+      ],
+      "invalid": [],
+      "entries": [
+        "<url><loc>https://x.test/1</loc></url>",
+        "<url><loc>https://x.test/2</loc></url>"
+      ]
+    }
   }
 }
