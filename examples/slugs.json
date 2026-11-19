@@ -48,5 +48,16 @@
       "slug": "hi-a-b-c-d",
       "path": "/hi-a-b-c-d"
     }
+  },
+  "unicode": {
+    "input": "École 東京",
+    "output": {
+      "words": [
+        "école",
+        "東京"
+      ],
+      "slug": "école-東京",
+      "path": "/%C3%A9cole-%E6%9D%B1%E4%BA%AC"
+    }
   }
 }
