@@ -1,0 +1,21 @@
+{
+  "external": {
+    "input": {
+      "base": "https://x.test/docs/page",
+      "links": [
+        "https://y.test"
+      ]
+    },
+    "output": {
+      "absolute": [
+        "https://y.test"
+      ],
+      "external": [
+        "https://y.test"
+      ],
+      "pages": [
+        "https://y.test"
+      ]
+    }
+  }
+}
