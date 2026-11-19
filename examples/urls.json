@@ -120,5 +120,19 @@
       "host": "::1",
       "defrag": "http://[::1]:8080/"
     }
+  },
+  "parts-separators": {
+    "input": "https://x.test//one///two",
+    "output": {
+      "parts": {
+        "scheme": "https",
+        "netloc": "x.test",
+        "path": "//one///two",
+        "query": "",
+        "fragment": ""
+      },
+      "host": "x.test",
+      "defrag": "https://x.test//one///two"
+    }
   }
 }
