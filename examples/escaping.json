@@ -46,5 +46,13 @@
       "attribute": " a   b ",
       "component": "%20a%20%20%20b%20"
     }
+  },
+  "symbols": {
+    "input": "<tag> & >",
+    "output": {
+      "content": "&lt;tag&gt; &amp; &gt;",
+      "attribute": "&lt;tag&gt; &amp; &gt;",
+      "component": "%3Ctag%3E%20%26%20%3E"
+    }
   }
 }
