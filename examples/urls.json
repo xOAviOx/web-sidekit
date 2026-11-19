@@ -229,5 +229,13 @@
         "x"
       ]
     }
+  },
+  "tracking-uppercase": {
+    "input": "https://example.org",
+    "output": {
+      "tracking": [],
+      "clean": "https://example.org",
+      "segments": []
+    }
   }
 }
