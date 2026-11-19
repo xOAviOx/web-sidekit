@@ -49,3 +49,15 @@ python3 run.py urls tracking '"https://example.org/?foo=1&utm_medium=mail"'
 ```json
 ["utm_medium"]
 ```
+
+## `clean`
+
+Drop campaign parameters and reencode form fields.
+
+```sh
+python3 run.py urls clean '"https://example.org/?foo=1&utm_medium=mail"'
+```
+
+```json
+"https://example.org/?foo=1"
+```
