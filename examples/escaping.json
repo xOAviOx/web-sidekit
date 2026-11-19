@@ -22,5 +22,13 @@
       "attribute": "&amp;lt;A&amp;gt; &amp;copy; &amp;#38; &amp;#x1F600;",
       "component": "%26lt%3BA%26gt%3B%20%26copy%3B%20%26%2338%3B%20%26%23x1F600%3B"
     }
+  },
+  "punctuation": {
+    "input": "Hi!! A_B C-D",
+    "output": {
+      "content": "Hi!! A_B C-D",
+      "attribute": "Hi!! A_B C-D",
+      "component": "Hi%21%21%20A_B%20C-D"
+    }
   }
 }
