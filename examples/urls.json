@@ -134,5 +134,19 @@
       "host": "x.test",
       "defrag": "https://x.test//one///two"
     }
+  },
+  "parts-case": {
+    "input": "https://x.test/?UTM_Medium=post&lang=en",
+    "output": {
+      "parts": {
+        "scheme": "https",
+        "netloc": "x.test",
+        "path": "/",
+        "query": "UTM_Medium=post&lang=en",
+        "fragment": ""
+      },
+      "host": "x.test",
+      "defrag": "https://x.test/?UTM_Medium=post&lang=en"
+    }
   }
 }
