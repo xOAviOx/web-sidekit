@@ -78,5 +78,19 @@
       "host": "a.test",
       "defrag": "https://a.test/?fbclid=t&x="
     }
+  },
+  "parts-encoded": {
+    "input": "https://x.test/a%20b/%2F",
+    "output": {
+      "parts": {
+        "scheme": "https",
+        "netloc": "x.test",
+        "path": "/a%20b/%2F",
+        "query": "",
+        "fragment": ""
+      },
+      "host": "x.test",
+      "defrag": "https://x.test/a%20b/%2F"
+    }
   }
 }
