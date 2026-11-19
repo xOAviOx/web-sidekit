@@ -8,5 +8,16 @@
       "slug": "one",
       "path": "/one"
     }
+  },
+  "quotes": {
+    "input": "\"Hi\" & 'Bye'",
+    "output": {
+      "words": [
+        "hi",
+        "bye"
+      ],
+      "slug": "hi-bye",
+      "path": "/hi-bye"
+    }
   }
 }
