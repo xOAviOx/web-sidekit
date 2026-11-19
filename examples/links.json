@@ -70,5 +70,24 @@
         "https://x.test/one"
       ]
     }
+  },
+  "protocol": {
+    "input": {
+      "base": "https://x.test/docs/page",
+      "links": [
+        "//cdn.test/x"
+      ]
+    },
+    "output": {
+      "absolute": [
+        "https://cdn.test/x"
+      ],
+      "external": [
+        "https://cdn.test/x"
+      ],
+      "pages": [
+        "https://cdn.test/x"
+      ]
+    }
   }
 }
