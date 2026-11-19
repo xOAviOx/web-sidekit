@@ -16,5 +16,16 @@
         "a"
       ]
     }
+  },
+  "newline": {
+    "input": [
+      "a",
+      "a\n"
+    ],
+    "output": {
+      "changes": [],
+      "similarity": 1.0,
+      "added": []
+    }
   }
 }
