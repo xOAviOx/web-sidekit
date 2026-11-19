@@ -40,3 +40,8 @@ def clean(url):
             ]
         )
     ).geturl()
+
+
+def segments(url):
+    """Decode path segments ignoring empty separators."""
+    return [urllib.parse.unquote(p) for p in parts(url)["path"].split("/") if p]
