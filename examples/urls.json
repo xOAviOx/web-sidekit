@@ -209,5 +209,15 @@
         "bar"
       ]
     }
+  },
+  "tracking-loopback": {
+    "input": "https://a.test/p?q=1&q=2#here",
+    "output": {
+      "tracking": [],
+      "clean": "https://a.test/p?q=1&q=2#here",
+      "segments": [
+        "p"
+      ]
+    }
   }
 }
