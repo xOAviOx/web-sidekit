@@ -54,5 +54,13 @@
       "attribute": "&lt;tag&gt; &amp; &gt;",
       "component": "%3Ctag%3E%20%26%20%3E"
     }
+  },
+  "path": {
+    "input": "a/b?x=y",
+    "output": {
+      "content": "a/b?x=y",
+      "attribute": "a/b?x=y",
+      "component": "a%2Fb%3Fx%3Dy"
+    }
   }
 }
