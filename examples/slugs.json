@@ -59,5 +59,16 @@
       "slug": "école-東京",
       "path": "/%C3%A9cole-%E6%9D%B1%E4%BA%AC"
     }
+  },
+  "spaces": {
+    "input": " a   b ",
+    "output": {
+      "words": [
+        "a",
+        "b"
+      ],
+      "slug": "a-b",
+      "path": "/a-b"
+    }
   }
 }
