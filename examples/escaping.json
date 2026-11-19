@@ -30,5 +30,13 @@
       "attribute": "Hi!! A_B C-D",
       "component": "Hi%21%21%20A_B%20C-D"
     }
+  },
+  "unicode": {
+    "input": "École 東京",
+    "output": {
+      "content": "École 東京",
+      "attribute": "École 東京",
+      "component": "%C3%89cole%20%E6%9D%B1%E4%BA%AC"
+    }
   }
 }
