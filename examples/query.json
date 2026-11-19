@@ -39,5 +39,22 @@
       },
       "repeated": []
     }
+  },
+  "plus": {
+    "input": "q=a+b",
+    "output": {
+      "pairs": [
+        [
+          "q",
+          "a b"
+        ]
+      ],
+      "grouped": {
+        "q": [
+          "a b"
+        ]
+      },
+      "repeated": []
+    }
   }
 }
