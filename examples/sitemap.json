@@ -1,0 +1,17 @@
+{
+  "anchors": {
+    "input": [
+      "https://x.test/#a",
+      "https://x.test/#b"
+    ],
+    "output": {
+      "unique": [
+        "https://x.test/"
+      ],
+      "invalid": [],
+      "entries": [
+        "<url><loc>https://x.test/</loc></url>"
+      ]
+    }
+  }
+}
