@@ -93,5 +93,17 @@
       "slug": "a-b-x-y",
       "path": "/a-b-x-y"
     }
+  },
+  "multiline": {
+    "input": "A\nB\nC",
+    "output": {
+      "words": [
+        "a",
+        "b",
+        "c"
+      ],
+      "slug": "a-b-c",
+      "path": "/a-b-c"
+    }
   }
 }
