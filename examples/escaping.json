@@ -38,5 +38,13 @@
       "attribute": "École 東京",
       "component": "%C3%89cole%20%E6%9D%B1%E4%BA%AC"
     }
+  },
+  "spaces": {
+    "input": " a   b ",
+    "output": {
+      "content": " a   b ",
+      "attribute": " a   b ",
+      "component": "%20a%20%20%20b%20"
+    }
   }
 }
