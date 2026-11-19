@@ -80,5 +80,18 @@
       "slug": "tag",
       "path": "/tag"
     }
+  },
+  "path": {
+    "input": "a/b?x=y",
+    "output": {
+      "words": [
+        "a",
+        "b",
+        "x",
+        "y"
+      ],
+      "slug": "a-b-x-y",
+      "path": "/a-b-x-y"
+    }
   }
 }
