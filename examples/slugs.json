@@ -70,5 +70,15 @@
       "slug": "a-b",
       "path": "/a-b"
     }
+  },
+  "symbols": {
+    "input": "<tag> & >",
+    "output": {
+      "words": [
+        "tag"
+      ],
+      "slug": "tag",
+      "path": "/tag"
+    }
   }
 }
