@@ -34,5 +34,19 @@
       "slug": "lt-a-gt-copy-38-x1f600",
       "path": "/lt-a-gt-copy-38-x1f600"
     }
+  },
+  "punctuation": {
+    "input": "Hi!! A_B C-D",
+    "output": {
+      "words": [
+        "hi",
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "slug": "hi-a-b-c-d",
+      "path": "/hi-a-b-c-d"
+    }
   }
 }
