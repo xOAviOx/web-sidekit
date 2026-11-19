@@ -53,5 +53,22 @@
         "https://x.test/docs/page"
       ]
     }
+  },
+  "parent": {
+    "input": {
+      "base": "https://x.test/docs/page",
+      "links": [
+        "../one"
+      ]
+    },
+    "output": {
+      "absolute": [
+        "https://x.test/one"
+      ],
+      "external": [],
+      "pages": [
+        "https://x.test/one"
+      ]
+    }
   }
 }
