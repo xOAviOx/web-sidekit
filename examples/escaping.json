@@ -62,5 +62,13 @@
       "attribute": "a/b?x=y",
       "component": "a%2Fb%3Fx%3Dy"
     }
+  },
+  "multiline": {
+    "input": "A\nB\nC",
+    "output": {
+      "content": "A\nB\nC",
+      "attribute": "A\nB\nC",
+      "component": "A%0AB%0AC"
+    }
   }
 }
