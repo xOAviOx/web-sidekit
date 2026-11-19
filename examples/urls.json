@@ -159,5 +159,13 @@
         "two"
       ]
     }
+  },
+  "tracking-query": {
+    "input": "http://[::1]:8080/",
+    "output": {
+      "tracking": [],
+      "clean": "http://[::1]:8080/",
+      "segments": []
+    }
   }
 }
