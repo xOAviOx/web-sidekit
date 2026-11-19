@@ -89,5 +89,22 @@
         "https://cdn.test/x"
       ]
     }
+  },
+  "query": {
+    "input": {
+      "base": "https://x.test/docs/page",
+      "links": [
+        "?q=x"
+      ]
+    },
+    "output": {
+      "absolute": [
+        "https://x.test/docs/page?q=x"
+      ],
+      "external": [],
+      "pages": [
+        "https://x.test/docs/page?q=x"
+      ]
+    }
   }
 }
