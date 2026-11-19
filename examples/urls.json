@@ -186,5 +186,15 @@
         "/"
       ]
     }
+  },
+  "tracking-path": {
+    "input": "https://a.test/?fbclid=t&x=",
+    "output": {
+      "tracking": [
+        "fbclid"
+      ],
+      "clean": "https://a.test/?x=",
+      "segments": []
+    }
   }
 }
