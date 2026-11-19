@@ -196,5 +196,18 @@
       "clean": "https://a.test/?x=",
       "segments": []
     }
+  },
+  "tracking-anchor": {
+    "input": "/foo/bar?utm_source=docs",
+    "output": {
+      "tracking": [
+        "utm_source"
+      ],
+      "clean": "/foo/bar",
+      "segments": [
+        "foo",
+        "bar"
+      ]
+    }
   }
 }
