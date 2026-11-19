@@ -24,3 +24,7 @@ class TestUrls(unittest.TestCase):
     def test_defrag(self):
         result = urls.defrag("https://EXAMPLE.com:8080/a?b=c#d")
         self.assertEqual(result, "https://EXAMPLE.com:8080/a?b=c")
+
+    def test_tracking(self):
+        result = urls.tracking("https://x.test/p?gclid=1&a=2#f")
+        self.assertEqual(result, ["gclid"])
