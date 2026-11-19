@@ -10,5 +10,15 @@
         "cdn"
       ]
     }
+  },
+  "short": {
+    "input": "x",
+    "output": {
+      "ascii_host": "x",
+      "unicode_host": "x",
+      "labels": [
+        "x"
+      ]
+    }
   }
 }
