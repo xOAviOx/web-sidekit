@@ -37,3 +37,15 @@ python3 run.py urls defrag '"https://example.org/page?utm_source=a&x=2#top"'
 ```json
 "https://example.org/page?utm_source=a&x=2"
 ```
+
+## `tracking`
+
+Identify common campaign parameters.
+
+```sh
+python3 run.py urls tracking '"https://example.org/?foo=1&utm_medium=mail"'
+```
+
+```json
+["utm_medium"]
+```
