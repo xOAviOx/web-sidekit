@@ -1,0 +1,12 @@
+{
+  "simple": {
+    "input": "One",
+    "output": {
+      "words": [
+        "one"
+      ],
+      "slug": "one",
+      "path": "/one"
+    }
+  }
+}
