@@ -106,5 +106,24 @@
         "https://x.test/docs/page?q=x"
       ]
     }
+  },
+  "duplicate": {
+    "input": {
+      "base": "https://x.test/docs/page",
+      "links": [
+        "a",
+        "a"
+      ]
+    },
+    "output": {
+      "absolute": [
+        "https://x.test/docs/a",
+        "https://x.test/docs/a"
+      ],
+      "external": [],
+      "pages": [
+        "https://x.test/docs/a"
+      ]
+    }
   }
 }
