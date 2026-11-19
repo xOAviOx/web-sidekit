@@ -54,5 +54,15 @@
       "host": null,
       "defrag": "/foo/bar?utm_source=docs"
     }
+  },
+  "tracking-plain": {
+    "input": "https://x.test/?UTM_Medium=post&lang=en",
+    "output": {
+      "tracking": [
+        "UTM_Medium"
+      ],
+      "clean": "https://x.test/?lang=en",
+      "segments": []
+    }
   }
 }
