@@ -106,5 +106,19 @@
       "host": "x.test",
       "defrag": "https://x.test/"
     }
+  },
+  "parts-ipv6": {
+    "input": "http://[::1]:8080/",
+    "output": {
+      "parts": {
+        "scheme": "http",
+        "netloc": "[::1]:8080",
+        "path": "/",
+        "query": "",
+        "fragment": ""
+      },
+      "host": "::1",
+      "defrag": "http://[::1]:8080/"
+    }
   }
 }
