@@ -80,5 +80,22 @@
       },
       "repeated": []
     }
+  },
+  "semicolon": {
+    "input": "x=1;y=2",
+    "output": {
+      "pairs": [
+        [
+          "x",
+          "1;y=2"
+        ]
+      ],
+      "grouped": {
+        "x": [
+          "1;y=2"
+        ]
+      },
+      "repeated": []
+    }
   }
 }
