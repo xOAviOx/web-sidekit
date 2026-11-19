@@ -1,0 +1,10 @@
+{
+  "newline": {
+    "input": "a\nb",
+    "output": {
+      "percent": "data:text/plain;charset=utf-8,a%0Ab",
+      "encoded": "data:text/plain;charset=utf-8;base64,YQpi",
+      "shortest": "data:text/plain;charset=utf-8,a%0Ab"
+    }
+  }
+}
