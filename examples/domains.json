@@ -1,0 +1,14 @@
+{
+  "subdomain": {
+    "input": "cdn.x.test",
+    "output": {
+      "ascii_host": "cdn.x.test",
+      "unicode_host": "cdn.x.test",
+      "labels": [
+        "test",
+        "x",
+        "cdn"
+      ]
+    }
+  }
+}
