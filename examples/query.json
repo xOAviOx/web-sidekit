@@ -97,5 +97,22 @@
       },
       "repeated": []
     }
+  },
+  "unicode": {
+    "input": "q=caf%C3%A9",
+    "output": {
+      "pairs": [
+        [
+          "q",
+          "café"
+        ]
+      ],
+      "grouped": {
+        "q": [
+          "café"
+        ]
+      },
+      "repeated": []
+    }
   }
 }
