@@ -19,5 +19,20 @@
       "slug": "hi-bye",
       "path": "/hi-bye"
     }
+  },
+  "entities": {
+    "input": "&lt;A&gt; &copy; &#38; &#x1F600;",
+    "output": {
+      "words": [
+        "lt",
+        "a",
+        "gt",
+        "copy",
+        "38",
+        "x1f600"
+      ],
+      "slug": "lt-a-gt-copy-38-x1f600",
+      "path": "/lt-a-gt-copy-38-x1f600"
+    }
   }
 }
