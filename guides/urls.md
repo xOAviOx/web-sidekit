@@ -61,3 +61,15 @@ python3 run.py urls clean '"https://example.org/?foo=1&utm_medium=mail"'
 ```json
 "https://example.org/?foo=1"
 ```
+
+## `segments`
+
+Decode path segments ignoring empty separators.
+
+```sh
+python3 run.py urls segments '"https://example.org/?foo=1&utm_medium=mail"'
+```
+
+```json
+[]
+```
