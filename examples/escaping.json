@@ -6,5 +6,13 @@
       "attribute": "One",
       "component": "One"
     }
+  },
+  "quotes": {
+    "input": "\"Hi\" & 'Bye'",
+    "output": {
+      "content": "\"Hi\" &amp; 'Bye'",
+      "attribute": "&quot;Hi&quot; &amp; &#x27;Bye&#x27;",
+      "component": "%22Hi%22%20%26%20%27Bye%27"
+    }
   }
 }
