@@ -1,0 +1,10 @@
+{
+  "simple": {
+    "input": "One",
+    "output": {
+      "content": "One",
+      "attribute": "One",
+      "component": "One"
+    }
+  }
+}
