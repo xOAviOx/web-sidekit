@@ -22,5 +22,22 @@
         "x"
       ]
     }
+  },
+  "encoded": {
+    "input": "a=%2F",
+    "output": {
+      "pairs": [
+        [
+          "a",
+          "/"
+        ]
+      ],
+      "grouped": {
+        "a": [
+          "/"
+        ]
+      },
+      "repeated": []
+    }
   }
 }
