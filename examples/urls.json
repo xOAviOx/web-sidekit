@@ -148,5 +148,16 @@
       "host": "x.test",
       "defrag": "https://x.test/?UTM_Medium=post&lang=en"
     }
+  },
+  "tracking-nonstandard": {
+    "input": "https://x.test//one///two",
+    "output": {
+      "tracking": [],
+      "clean": "https://x.test//one///two",
+      "segments": [
+        "one",
+        "two"
+      ]
+    }
   }
 }
