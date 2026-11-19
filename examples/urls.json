@@ -167,5 +167,13 @@
       "clean": "http://[::1]:8080/",
       "segments": []
     }
+  },
+  "tracking-short": {
+    "input": "https://x.test/#top",
+    "output": {
+      "tracking": [],
+      "clean": "https://x.test/#top",
+      "segments": []
+    }
   }
 }
