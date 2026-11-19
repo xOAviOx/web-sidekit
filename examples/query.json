@@ -56,5 +56,29 @@
       },
       "repeated": []
     }
+  },
+  "blank": {
+    "input": "foo=&bar=",
+    "output": {
+      "pairs": [
+        [
+          "foo",
+          ""
+        ],
+        [
+          "bar",
+          ""
+        ]
+      ],
+      "grouped": {
+        "foo": [
+          ""
+        ],
+        "bar": [
+          ""
+        ]
+      },
+      "repeated": []
+    }
   }
 }
