@@ -138,5 +138,29 @@
       },
       "repeated": []
     }
+  },
+  "list": {
+    "input": "tag[]=a&tag[]=b",
+    "output": {
+      "pairs": [
+        [
+          "tag[]",
+          "a"
+        ],
+        [
+          "tag[]",
+          "b"
+        ]
+      ],
+      "grouped": {
+        "tag[]": [
+          "a",
+          "b"
+        ]
+      },
+      "repeated": [
+        "tag[]"
+      ]
+    }
   }
 }
