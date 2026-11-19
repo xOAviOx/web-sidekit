@@ -64,5 +64,19 @@
       "clean": "https://x.test/?lang=en",
       "segments": []
     }
+  },
+  "parts-tracker": {
+    "input": "https://a.test/?fbclid=t&x=",
+    "output": {
+      "parts": {
+        "scheme": "https",
+        "netloc": "a.test",
+        "path": "/",
+        "query": "fbclid=t&x=",
+        "fragment": ""
+      },
+      "host": "a.test",
+      "defrag": "https://a.test/?fbclid=t&x="
+    }
   }
 }
