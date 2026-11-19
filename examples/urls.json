@@ -219,5 +219,15 @@
         "p"
       ]
     }
+  },
+  "tracking-collapsed": {
+    "input": "https://EXAMPLE.org:8443/x",
+    "output": {
+      "tracking": [],
+      "clean": "https://EXAMPLE.org:8443/x",
+      "segments": [
+        "x"
+      ]
+    }
   }
 }
