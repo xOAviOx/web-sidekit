@@ -28,3 +28,7 @@ class TestUrls(unittest.TestCase):
     def test_tracking(self):
         result = urls.tracking("https://x.test/p?gclid=1&a=2#f")
         self.assertEqual(result, ["gclid"])
+
+    def test_clean(self):
+        result = urls.clean("https://x.test/p?gclid=1&a=2#f")
+        self.assertEqual(result, "https://x.test/p?a=2#f")
