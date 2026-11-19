@@ -175,5 +175,16 @@
       "clean": "https://x.test/#top",
       "segments": []
     }
+  },
+  "tracking-campaign": {
+    "input": "https://x.test/a%20b/%2F",
+    "output": {
+      "tracking": [],
+      "clean": "https://x.test/a%20b/%2F",
+      "segments": [
+        "a b",
+        "/"
+      ]
+    }
   }
 }
