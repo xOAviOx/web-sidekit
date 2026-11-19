@@ -14,5 +14,13 @@
       "attribute": "&quot;Hi&quot; &amp; &#x27;Bye&#x27;",
       "component": "%22Hi%22%20%26%20%27Bye%27"
     }
+  },
+  "entities": {
+    "input": "&lt;A&gt; &copy; &#38; &#x1F600;",
+    "output": {
+      "content": "&amp;lt;A&amp;gt; &amp;copy; &amp;#38; &amp;#x1F600;",
+      "attribute": "&amp;lt;A&amp;gt; &amp;copy; &amp;#38; &amp;#x1F600;",
+      "component": "%26lt%3BA%26gt%3B%20%26copy%3B%20%26%2338%3B%20%26%23x1F600%3B"
+    }
   }
 }
