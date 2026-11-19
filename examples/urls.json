@@ -92,5 +92,19 @@
       "host": "x.test",
       "defrag": "https://x.test/a%20b/%2F"
     }
+  },
+  "parts-fragment": {
+    "input": "https://x.test/#top",
+    "output": {
+      "parts": {
+        "scheme": "https",
+        "netloc": "x.test",
+        "path": "/",
+        "query": "",
+        "fragment": "top"
+      },
+      "host": "x.test",
+      "defrag": "https://x.test/"
+    }
   }
 }
