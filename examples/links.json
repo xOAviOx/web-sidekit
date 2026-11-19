@@ -17,5 +17,22 @@
         "https://y.test"
       ]
     }
+  },
+  "same": {
+    "input": {
+      "base": "https://x.test/docs/page",
+      "links": [
+        "https://x.test/"
+      ]
+    },
+    "output": {
+      "absolute": [
+        "https://x.test/"
+      ],
+      "external": [],
+      "pages": [
+        "https://x.test/"
+      ]
+    }
   }
 }
