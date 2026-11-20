@@ -9,3 +9,4 @@
 {"code": 204, "reason": "No Content", "category": "2xx"}
 {"code": 205, "reason": "Reset Content", "category": "2xx"}
 {"code": 206, "reason": "Partial Content", "category": "2xx"}
+{"code": 207, "reason": "Multi-Status", "category": "2xx"}
