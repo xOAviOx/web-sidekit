@@ -4,3 +4,4 @@
 {"code": 103, "reason": "Early Hints", "category": "1xx"}
 {"code": 200, "reason": "OK", "category": "2xx"}
 {"code": 201, "reason": "Created", "category": "2xx"}
+{"code": 202, "reason": "Accepted", "category": "2xx"}
