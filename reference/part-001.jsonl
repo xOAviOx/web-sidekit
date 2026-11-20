@@ -36,3 +36,4 @@
 {"index": "U+007D", "entries": [{"text": "}", "entities": ["&rbrace;", "&rcub;"], "points": ["U+007D"], "names": ["RIGHT CURLY BRACKET"]}]}
 {"index": "U+00A0", "entries": [{"text": "\u00a0", "entities": ["&NonBreakingSpace;", "&nbsp;"], "points": ["U+00A0"], "names": ["NO-BREAK SPACE"]}]}
 {"index": "U+00A1", "entries": [{"text": "\u00a1", "entities": ["&iexcl;"], "points": ["U+00A1"], "names": ["INVERTED EXCLAMATION MARK"]}]}
+{"index": "U+00A2", "entries": [{"text": "\u00a2", "entities": ["&cent;"], "points": ["U+00A2"], "names": ["CENT SIGN"]}]}
