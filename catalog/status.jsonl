@@ -54,3 +54,4 @@
 {"code": 502, "reason": "Bad Gateway", "category": "5xx"}
 {"code": 503, "reason": "Service Unavailable", "category": "5xx"}
 {"code": 504, "reason": "Gateway Timeout", "category": "5xx"}
+{"code": 505, "reason": "HTTP Version Not Supported", "category": "5xx"}
