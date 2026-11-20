@@ -47,3 +47,4 @@
 {"index": "U+00AA", "entries": [{"text": "\u00aa", "entities": ["&ordf;"], "points": ["U+00AA"], "names": ["FEMININE ORDINAL INDICATOR"]}]}
 {"index": "U+00AB", "entries": [{"text": "\u00ab", "entities": ["&laquo;"], "points": ["U+00AB"], "names": ["LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"]}]}
 {"index": "U+00AC", "entries": [{"text": "\u00ac", "entities": ["&not;"], "points": ["U+00AC"], "names": ["NOT SIGN"]}]}
+{"index": "U+00AD", "entries": [{"text": "\u00ad", "entities": ["&shy;"], "points": ["U+00AD"], "names": ["SOFT HYPHEN"]}]}
