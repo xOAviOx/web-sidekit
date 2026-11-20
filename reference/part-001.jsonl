@@ -14,3 +14,4 @@
 {"index": "U+002C", "entries": [{"text": ",", "entities": ["&comma;"], "points": ["U+002C"], "names": ["COMMA"]}]}
 {"index": "U+002E", "entries": [{"text": ".", "entities": ["&period;"], "points": ["U+002E"], "names": ["FULL STOP"]}]}
 {"index": "U+002F", "entries": [{"text": "/", "entities": ["&sol;"], "points": ["U+002F"], "names": ["SOLIDUS"]}]}
+{"index": "U+003A", "entries": [{"text": ":", "entities": ["&colon;"], "points": ["U+003A"], "names": ["COLON"]}]}
