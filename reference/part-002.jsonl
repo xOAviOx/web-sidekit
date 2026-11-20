@@ -1,3 +1,4 @@
 {"index": "U+00AE", "entries": [{"text": "\u00ae", "entities": ["&REG;", "&circledR;", "&reg;"], "points": ["U+00AE"], "names": ["REGISTERED SIGN"]}]}
 {"index": "U+00AF", "entries": [{"text": "\u00af", "entities": ["&macr;", "&strns;"], "points": ["U+00AF"], "names": ["MACRON"]}]}
 {"index": "U+00B0", "entries": [{"text": "\u00b0", "entities": ["&deg;"], "points": ["U+00B0"], "names": ["DEGREE SIGN"]}]}
+{"index": "U+00B1", "entries": [{"text": "\u00b1", "entities": ["&PlusMinus;", "&plusmn;", "&pm;"], "points": ["U+00B1"], "names": ["PLUS-MINUS SIGN"]}]}
