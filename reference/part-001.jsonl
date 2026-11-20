@@ -16,3 +16,4 @@
 {"index": "U+002F", "entries": [{"text": "/", "entities": ["&sol;"], "points": ["U+002F"], "names": ["SOLIDUS"]}]}
 {"index": "U+003A", "entries": [{"text": ":", "entities": ["&colon;"], "points": ["U+003A"], "names": ["COLON"]}]}
 {"index": "U+003B", "entries": [{"text": ";", "entities": ["&semi;"], "points": ["U+003B"], "names": ["SEMICOLON"]}]}
+{"index": "U+003C", "entries": [{"text": "<", "entities": ["&LT;", "&lt;"], "points": ["U+003C"], "names": ["LESS-THAN SIGN"]}]}
