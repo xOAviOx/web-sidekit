@@ -27,3 +27,4 @@
 {"index": "U+005B", "entries": [{"text": "[", "entities": ["&lbrack;", "&lsqb;"], "points": ["U+005B"], "names": ["LEFT SQUARE BRACKET"]}]}
 {"index": "U+005C", "entries": [{"text": "\\", "entities": ["&bsol;"], "points": ["U+005C"], "names": ["REVERSE SOLIDUS"]}]}
 {"index": "U+005D", "entries": [{"text": "]", "entities": ["&rbrack;", "&rsqb;"], "points": ["U+005D"], "names": ["RIGHT SQUARE BRACKET"]}]}
+{"index": "U+005E", "entries": [{"text": "^", "entities": ["&Hat;"], "points": ["U+005E"], "names": ["CIRCUMFLEX ACCENT"]}]}
