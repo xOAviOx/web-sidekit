@@ -1,1 +1,2 @@
 {"index": "U+0009", "entries": [{"text": "\t", "entities": ["&Tab;"], "points": ["U+0009"], "names": ["CONTROL"]}]}
+{"index": "U+000A", "entries": [{"text": "\n", "entities": ["&NewLine;"], "points": ["U+000A"], "names": ["CONTROL"]}]}
