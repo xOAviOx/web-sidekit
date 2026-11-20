@@ -8,3 +8,4 @@
 {"index": "U+0026", "entries": [{"text": "&", "entities": ["&AMP;", "&amp;"], "points": ["U+0026"], "names": ["AMPERSAND"]}]}
 {"index": "U+0027", "entries": [{"text": "'", "entities": ["&apos;"], "points": ["U+0027"], "names": ["APOSTROPHE"]}]}
 {"index": "U+0028", "entries": [{"text": "(", "entities": ["&lpar;"], "points": ["U+0028"], "names": ["LEFT PARENTHESIS"]}]}
+{"index": "U+0029", "entries": [{"text": ")", "entities": ["&rpar;"], "points": ["U+0029"], "names": ["RIGHT PARENTHESIS"]}]}
