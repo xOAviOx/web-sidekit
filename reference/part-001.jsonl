@@ -39,3 +39,4 @@
 {"index": "U+00A2", "entries": [{"text": "\u00a2", "entities": ["&cent;"], "points": ["U+00A2"], "names": ["CENT SIGN"]}]}
 {"index": "U+00A3", "entries": [{"text": "\u00a3", "entities": ["&pound;"], "points": ["U+00A3"], "names": ["POUND SIGN"]}]}
 {"index": "U+00A4", "entries": [{"text": "\u00a4", "entities": ["&curren;"], "points": ["U+00A4"], "names": ["CURRENCY SIGN"]}]}
+{"index": "U+00A5", "entries": [{"text": "\u00a5", "entities": ["&yen;"], "points": ["U+00A5"], "names": ["YEN SIGN"]}]}
