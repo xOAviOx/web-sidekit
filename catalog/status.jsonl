@@ -33,3 +33,4 @@
 {"code": 410, "reason": "Gone", "category": "4xx"}
 {"code": 411, "reason": "Length Required", "category": "4xx"}
 {"code": 412, "reason": "Precondition Failed", "category": "4xx"}
+{"code": 413, "reason": "Content Too Large", "category": "4xx"}
