@@ -5,3 +5,4 @@
 {"index": "U+0023", "entries": [{"text": "#", "entities": ["&num;"], "points": ["U+0023"], "names": ["NUMBER SIGN"]}]}
 {"index": "U+0024", "entries": [{"text": "$", "entities": ["&dollar;"], "points": ["U+0024"], "names": ["DOLLAR SIGN"]}]}
 {"index": "U+0025", "entries": [{"text": "%", "entities": ["&percnt;"], "points": ["U+0025"], "names": ["PERCENT SIGN"]}]}
+{"index": "U+0026", "entries": [{"text": "&", "entities": ["&AMP;", "&amp;"], "points": ["U+0026"], "names": ["AMPERSAND"]}]}
