@@ -19,3 +19,4 @@
 {"index": "U+003C", "entries": [{"text": "<", "entities": ["&LT;", "&lt;"], "points": ["U+003C"], "names": ["LESS-THAN SIGN"]}]}
 {"index": "U+003C U+20D2", "entries": [{"text": "<\u20d2", "entities": ["&nvlt;"], "points": ["U+003C", "U+20D2"], "names": ["LESS-THAN SIGN", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
 {"index": "U+003D", "entries": [{"text": "=", "entities": ["&equals;"], "points": ["U+003D"], "names": ["EQUALS SIGN"]}]}
+{"index": "U+003D U+20E5", "entries": [{"text": "=\u20e5", "entities": ["&bne;"], "points": ["U+003D", "U+20E5"], "names": ["EQUALS SIGN", "COMBINING REVERSE SOLIDUS OVERLAY"]}]}
