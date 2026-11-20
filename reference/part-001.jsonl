@@ -10,3 +10,4 @@
 {"index": "U+0028", "entries": [{"text": "(", "entities": ["&lpar;"], "points": ["U+0028"], "names": ["LEFT PARENTHESIS"]}]}
 {"index": "U+0029", "entries": [{"text": ")", "entities": ["&rpar;"], "points": ["U+0029"], "names": ["RIGHT PARENTHESIS"]}]}
 {"index": "U+002A", "entries": [{"text": "*", "entities": ["&ast;", "&midast;"], "points": ["U+002A"], "names": ["ASTERISK"]}]}
+{"index": "U+002B", "entries": [{"text": "+", "entities": ["&plus;"], "points": ["U+002B"], "names": ["PLUS SIGN"]}]}
