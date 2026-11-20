@@ -43,3 +43,4 @@
 {"code": 422, "reason": "Unprocessable Content", "category": "4xx"}
 {"code": 423, "reason": "Locked", "category": "4xx"}
 {"code": 424, "reason": "Failed Dependency", "category": "4xx"}
+{"code": 425, "reason": "Too Early", "category": "4xx"}
