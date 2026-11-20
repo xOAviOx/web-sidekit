@@ -32,3 +32,4 @@
 {"index": "U+0060", "entries": [{"text": "`", "entities": ["&DiacriticalGrave;", "&grave;"], "points": ["U+0060"], "names": ["GRAVE ACCENT"]}]}
 {"index": "U+0066 U+006A", "entries": [{"text": "fj", "entities": ["&fjlig;"], "points": ["U+0066", "U+006A"], "names": ["LATIN SMALL LETTER F", "LATIN SMALL LETTER J"]}]}
 {"index": "U+007B", "entries": [{"text": "{", "entities": ["&lbrace;", "&lcub;"], "points": ["U+007B"], "names": ["LEFT CURLY BRACKET"]}]}
+{"index": "U+007C", "entries": [{"text": "|", "entities": ["&VerticalLine;", "&verbar;", "&vert;"], "points": ["U+007C"], "names": ["VERTICAL LINE"]}]}
