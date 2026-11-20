@@ -15,3 +15,4 @@
 {"code": 300, "reason": "Multiple Choices", "category": "3xx"}
 {"code": 301, "reason": "Moved Permanently", "category": "3xx"}
 {"code": 302, "reason": "Found", "category": "3xx"}
+{"code": 303, "reason": "See Other", "category": "3xx"}
