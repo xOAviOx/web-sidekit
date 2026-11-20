@@ -11,3 +11,4 @@
 {"code": 206, "reason": "Partial Content", "category": "2xx"}
 {"code": 207, "reason": "Multi-Status", "category": "2xx"}
 {"code": 208, "reason": "Already Reported", "category": "2xx"}
+{"code": 226, "reason": "IM Used", "category": "2xx"}
