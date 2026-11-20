@@ -3,3 +3,4 @@
 {"index": "U+00B0", "entries": [{"text": "\u00b0", "entities": ["&deg;"], "points": ["U+00B0"], "names": ["DEGREE SIGN"]}]}
 {"index": "U+00B1", "entries": [{"text": "\u00b1", "entities": ["&PlusMinus;", "&plusmn;", "&pm;"], "points": ["U+00B1"], "names": ["PLUS-MINUS SIGN"]}]}
 {"index": "U+00B2", "entries": [{"text": "\u00b2", "entities": ["&sup2;"], "points": ["U+00B2"], "names": ["SUPERSCRIPT TWO"]}]}
+{"index": "U+00B3", "entries": [{"text": "\u00b3", "entities": ["&sup3;"], "points": ["U+00B3"], "names": ["SUPERSCRIPT THREE"]}]}
