@@ -19,3 +19,4 @@
 {"code": 304, "reason": "Not Modified", "category": "3xx"}
 {"code": 305, "reason": "Use Proxy", "category": "3xx"}
 {"code": 307, "reason": "Temporary Redirect", "category": "3xx"}
+{"code": 308, "reason": "Permanent Redirect", "category": "3xx"}
