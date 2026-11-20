@@ -25,3 +25,15 @@ python3 run.py query grouped '"a=1&a=2&empty="'
 ```json
 {"a": ["1", "2"], "empty": [""]}
 ```
+
+## `repeated`
+
+List keys appearing more than once.
+
+```sh
+python3 run.py query repeated '"a=1&a=2&empty="'
+```
+
+```json
+["a"]
+```
