@@ -49,3 +49,4 @@
 {"code": 429, "reason": "Too Many Requests", "category": "4xx"}
 {"code": 431, "reason": "Request Header Fields Too Large", "category": "4xx"}
 {"code": 451, "reason": "Unavailable For Legal Reasons", "category": "4xx"}
+{"code": 500, "reason": "Internal Server Error", "category": "5xx"}
