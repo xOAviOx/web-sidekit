@@ -23,3 +23,4 @@
 {"code": 400, "reason": "Bad Request", "category": "4xx"}
 {"code": 401, "reason": "Unauthorized", "category": "4xx"}
 {"code": 402, "reason": "Payment Required", "category": "4xx"}
+{"code": 403, "reason": "Forbidden", "category": "4xx"}
