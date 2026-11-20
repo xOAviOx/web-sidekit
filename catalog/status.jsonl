@@ -17,3 +17,4 @@
 {"code": 302, "reason": "Found", "category": "3xx"}
 {"code": 303, "reason": "See Other", "category": "3xx"}
 {"code": 304, "reason": "Not Modified", "category": "3xx"}
+{"code": 305, "reason": "Use Proxy", "category": "3xx"}
