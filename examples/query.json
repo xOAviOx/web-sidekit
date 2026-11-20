@@ -162,5 +162,13 @@
         "tag[]"
       ]
     }
+  },
+  "empty": {
+    "input": "",
+    "output": {
+      "pairs": [],
+      "grouped": {},
+      "repeated": []
+    }
   }
 }
