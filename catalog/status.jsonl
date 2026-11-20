@@ -2,3 +2,4 @@
 {"code": 101, "reason": "Switching Protocols", "category": "1xx"}
 {"code": 102, "reason": "Processing", "category": "1xx"}
 {"code": 103, "reason": "Early Hints", "category": "1xx"}
+{"code": 200, "reason": "OK", "category": "2xx"}
