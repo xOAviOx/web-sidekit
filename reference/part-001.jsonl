@@ -41,3 +41,4 @@
 {"index": "U+00A4", "entries": [{"text": "\u00a4", "entities": ["&curren;"], "points": ["U+00A4"], "names": ["CURRENCY SIGN"]}]}
 {"index": "U+00A5", "entries": [{"text": "\u00a5", "entities": ["&yen;"], "points": ["U+00A5"], "names": ["YEN SIGN"]}]}
 {"index": "U+00A6", "entries": [{"text": "\u00a6", "entities": ["&brvbar;"], "points": ["U+00A6"], "names": ["BROKEN BAR"]}]}
+{"index": "U+00A7", "entries": [{"text": "\u00a7", "entities": ["&sect;"], "points": ["U+00A7"], "names": ["SECTION SIGN"]}]}
