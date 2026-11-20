@@ -28,3 +28,4 @@
 {"code": 405, "reason": "Method Not Allowed", "category": "4xx"}
 {"code": 406, "reason": "Not Acceptable", "category": "4xx"}
 {"code": 407, "reason": "Proxy Authentication Required", "category": "4xx"}
+{"code": 408, "reason": "Request Timeout", "category": "4xx"}
