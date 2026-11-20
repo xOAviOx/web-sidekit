@@ -22,3 +22,4 @@
 {"index": "U+003D U+20E5", "entries": [{"text": "=\u20e5", "entities": ["&bne;"], "points": ["U+003D", "U+20E5"], "names": ["EQUALS SIGN", "COMBINING REVERSE SOLIDUS OVERLAY"]}]}
 {"index": "U+003E", "entries": [{"text": ">", "entities": ["&GT;", "&gt;"], "points": ["U+003E"], "names": ["GREATER-THAN SIGN"]}]}
 {"index": "U+003E U+20D2", "entries": [{"text": ">\u20d2", "entities": ["&nvgt;"], "points": ["U+003E", "U+20D2"], "names": ["GREATER-THAN SIGN", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
+{"index": "U+003F", "entries": [{"text": "?", "entities": ["&quest;"], "points": ["U+003F"], "names": ["QUESTION MARK"]}]}
