@@ -10,3 +10,4 @@
 {"code": 205, "reason": "Reset Content", "category": "2xx"}
 {"code": 206, "reason": "Partial Content", "category": "2xx"}
 {"code": 207, "reason": "Multi-Status", "category": "2xx"}
+{"code": 208, "reason": "Already Reported", "category": "2xx"}
