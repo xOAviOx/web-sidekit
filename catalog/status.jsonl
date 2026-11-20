@@ -7,3 +7,4 @@
 {"code": 202, "reason": "Accepted", "category": "2xx"}
 {"code": 203, "reason": "Non-Authoritative Information", "category": "2xx"}
 {"code": 204, "reason": "No Content", "category": "2xx"}
+{"code": 205, "reason": "Reset Content", "category": "2xx"}
