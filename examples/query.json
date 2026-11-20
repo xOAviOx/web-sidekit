@@ -170,5 +170,22 @@
       "grouped": {},
       "repeated": []
     }
+  },
+  "bare": {
+    "input": "a",
+    "output": {
+      "pairs": [
+        [
+          "a",
+          ""
+        ]
+      ],
+      "grouped": {
+        "a": [
+          ""
+        ]
+      },
+      "repeated": []
+    }
   }
 }
