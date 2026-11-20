@@ -11,3 +11,4 @@
 {"index": "U+0029", "entries": [{"text": ")", "entities": ["&rpar;"], "points": ["U+0029"], "names": ["RIGHT PARENTHESIS"]}]}
 {"index": "U+002A", "entries": [{"text": "*", "entities": ["&ast;", "&midast;"], "points": ["U+002A"], "names": ["ASTERISK"]}]}
 {"index": "U+002B", "entries": [{"text": "+", "entities": ["&plus;"], "points": ["U+002B"], "names": ["PLUS SIGN"]}]}
+{"index": "U+002C", "entries": [{"text": ",", "entities": ["&comma;"], "points": ["U+002C"], "names": ["COMMA"]}]}
