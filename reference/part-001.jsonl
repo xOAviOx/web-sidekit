@@ -30,3 +30,4 @@
 {"index": "U+005E", "entries": [{"text": "^", "entities": ["&Hat;"], "points": ["U+005E"], "names": ["CIRCUMFLEX ACCENT"]}]}
 {"index": "U+005F", "entries": [{"text": "_", "entities": ["&UnderBar;", "&lowbar;"], "points": ["U+005F"], "names": ["LOW LINE"]}]}
 {"index": "U+0060", "entries": [{"text": "`", "entities": ["&DiacriticalGrave;", "&grave;"], "points": ["U+0060"], "names": ["GRAVE ACCENT"]}]}
+{"index": "U+0066 U+006A", "entries": [{"text": "fj", "entities": ["&fjlig;"], "points": ["U+0066", "U+006A"], "names": ["LATIN SMALL LETTER F", "LATIN SMALL LETTER J"]}]}
