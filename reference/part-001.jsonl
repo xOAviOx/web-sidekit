@@ -18,3 +18,4 @@
 {"index": "U+003B", "entries": [{"text": ";", "entities": ["&semi;"], "points": ["U+003B"], "names": ["SEMICOLON"]}]}
 {"index": "U+003C", "entries": [{"text": "<", "entities": ["&LT;", "&lt;"], "points": ["U+003C"], "names": ["LESS-THAN SIGN"]}]}
 {"index": "U+003C U+20D2", "entries": [{"text": "<\u20d2", "entities": ["&nvlt;"], "points": ["U+003C", "U+20D2"], "names": ["LESS-THAN SIGN", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
+{"index": "U+003D", "entries": [{"text": "=", "entities": ["&equals;"], "points": ["U+003D"], "names": ["EQUALS SIGN"]}]}
