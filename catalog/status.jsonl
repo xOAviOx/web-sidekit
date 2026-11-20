@@ -56,3 +56,4 @@
 {"code": 504, "reason": "Gateway Timeout", "category": "5xx"}
 {"code": 505, "reason": "HTTP Version Not Supported", "category": "5xx"}
 {"code": 506, "reason": "Variant Also Negotiates", "category": "5xx"}
+{"code": 507, "reason": "Insufficient Storage", "category": "5xx"}
