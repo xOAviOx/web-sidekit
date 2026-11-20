@@ -26,3 +26,4 @@
 {"index": "U+0040", "entries": [{"text": "@", "entities": ["&commat;"], "points": ["U+0040"], "names": ["COMMERCIAL AT"]}]}
 {"index": "U+005B", "entries": [{"text": "[", "entities": ["&lbrack;", "&lsqb;"], "points": ["U+005B"], "names": ["LEFT SQUARE BRACKET"]}]}
 {"index": "U+005C", "entries": [{"text": "\\", "entities": ["&bsol;"], "points": ["U+005C"], "names": ["REVERSE SOLIDUS"]}]}
+{"index": "U+005D", "entries": [{"text": "]", "entities": ["&rbrack;", "&rsqb;"], "points": ["U+005D"], "names": ["RIGHT SQUARE BRACKET"]}]}
