@@ -42,3 +42,4 @@
 {"index": "U+00A5", "entries": [{"text": "\u00a5", "entities": ["&yen;"], "points": ["U+00A5"], "names": ["YEN SIGN"]}]}
 {"index": "U+00A6", "entries": [{"text": "\u00a6", "entities": ["&brvbar;"], "points": ["U+00A6"], "names": ["BROKEN BAR"]}]}
 {"index": "U+00A7", "entries": [{"text": "\u00a7", "entities": ["&sect;"], "points": ["U+00A7"], "names": ["SECTION SIGN"]}]}
+{"index": "U+00A8", "entries": [{"text": "\u00a8", "entities": ["&Dot;", "&DoubleDot;", "&die;", "&uml;"], "points": ["U+00A8"], "names": ["DIAERESIS"]}]}
