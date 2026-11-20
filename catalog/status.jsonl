@@ -39,3 +39,4 @@
 {"code": 416, "reason": "Range Not Satisfiable", "category": "4xx"}
 {"code": 417, "reason": "Expectation Failed", "category": "4xx"}
 {"code": 418, "reason": "I'm a Teapot", "category": "4xx"}
+{"code": 421, "reason": "Misdirected Request", "category": "4xx"}
