@@ -47,3 +47,4 @@
 {"code": 426, "reason": "Upgrade Required", "category": "4xx"}
 {"code": 428, "reason": "Precondition Required", "category": "4xx"}
 {"code": 429, "reason": "Too Many Requests", "category": "4xx"}
+{"code": 431, "reason": "Request Header Fields Too Large", "category": "4xx"}
