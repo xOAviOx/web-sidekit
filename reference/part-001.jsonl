@@ -44,3 +44,4 @@
 {"index": "U+00A7", "entries": [{"text": "\u00a7", "entities": ["&sect;"], "points": ["U+00A7"], "names": ["SECTION SIGN"]}]}
 {"index": "U+00A8", "entries": [{"text": "\u00a8", "entities": ["&Dot;", "&DoubleDot;", "&die;", "&uml;"], "points": ["U+00A8"], "names": ["DIAERESIS"]}]}
 {"index": "U+00A9", "entries": [{"text": "\u00a9", "entities": ["&COPY;", "&copy;"], "points": ["U+00A9"], "names": ["COPYRIGHT SIGN"]}]}
+{"index": "U+00AA", "entries": [{"text": "\u00aa", "entities": ["&ordf;"], "points": ["U+00AA"], "names": ["FEMININE ORDINAL INDICATOR"]}]}
