@@ -1,1 +1,2 @@
 {"index": "U+00AE", "entries": [{"text": "\u00ae", "entities": ["&REG;", "&circledR;", "&reg;"], "points": ["U+00AE"], "names": ["REGISTERED SIGN"]}]}
+{"index": "U+00AF", "entries": [{"text": "\u00af", "entities": ["&macr;", "&strns;"], "points": ["U+00AF"], "names": ["MACRON"]}]}
