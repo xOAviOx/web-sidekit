@@ -2,3 +2,4 @@
 {"index": "U+000A", "entries": [{"text": "\n", "entities": ["&NewLine;"], "points": ["U+000A"], "names": ["CONTROL"]}]}
 {"index": "U+0021", "entries": [{"text": "!", "entities": ["&excl;"], "points": ["U+0021"], "names": ["EXCLAMATION MARK"]}]}
 {"index": "U+0022", "entries": [{"text": "\"", "entities": ["&QUOT;", "&quot;"], "points": ["U+0022"], "names": ["QUOTATION MARK"]}]}
+{"index": "U+0023", "entries": [{"text": "#", "entities": ["&num;"], "points": ["U+0023"], "names": ["NUMBER SIGN"]}]}
