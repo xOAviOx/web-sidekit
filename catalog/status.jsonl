@@ -27,3 +27,4 @@
 {"code": 404, "reason": "Not Found", "category": "4xx"}
 {"code": 405, "reason": "Method Not Allowed", "category": "4xx"}
 {"code": 406, "reason": "Not Acceptable", "category": "4xx"}
+{"code": 407, "reason": "Proxy Authentication Required", "category": "4xx"}
