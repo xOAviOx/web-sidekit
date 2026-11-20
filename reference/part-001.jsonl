@@ -23,3 +23,4 @@
 {"index": "U+003E", "entries": [{"text": ">", "entities": ["&GT;", "&gt;"], "points": ["U+003E"], "names": ["GREATER-THAN SIGN"]}]}
 {"index": "U+003E U+20D2", "entries": [{"text": ">\u20d2", "entities": ["&nvgt;"], "points": ["U+003E", "U+20D2"], "names": ["GREATER-THAN SIGN", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
 {"index": "U+003F", "entries": [{"text": "?", "entities": ["&quest;"], "points": ["U+003F"], "names": ["QUESTION MARK"]}]}
+{"index": "U+0040", "entries": [{"text": "@", "entities": ["&commat;"], "points": ["U+0040"], "names": ["COMMERCIAL AT"]}]}
