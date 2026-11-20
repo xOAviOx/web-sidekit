@@ -38,3 +38,4 @@
 {"code": 415, "reason": "Unsupported Media Type", "category": "4xx"}
 {"code": 416, "reason": "Range Not Satisfiable", "category": "4xx"}
 {"code": 417, "reason": "Expectation Failed", "category": "4xx"}
+{"code": 418, "reason": "I'm a Teapot", "category": "4xx"}
