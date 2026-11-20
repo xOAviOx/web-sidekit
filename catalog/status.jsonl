@@ -45,3 +45,4 @@
 {"code": 424, "reason": "Failed Dependency", "category": "4xx"}
 {"code": 425, "reason": "Too Early", "category": "4xx"}
 {"code": 426, "reason": "Upgrade Required", "category": "4xx"}
+{"code": 428, "reason": "Precondition Required", "category": "4xx"}
