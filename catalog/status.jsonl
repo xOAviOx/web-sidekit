@@ -36,3 +36,4 @@
 {"code": 413, "reason": "Content Too Large", "category": "4xx"}
 {"code": 414, "reason": "URI Too Long", "category": "4xx"}
 {"code": 415, "reason": "Unsupported Media Type", "category": "4xx"}
+{"code": 416, "reason": "Range Not Satisfiable", "category": "4xx"}
