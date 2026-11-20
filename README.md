@@ -27,3 +27,4 @@ when the commits were created.
 | Project | Purpose |
 | --- | --- |
 | [urls](guides/urls.md) | Inspect and clean web links |
+| [query](guides/query.md) | Inspect a raw form query without a question mark |
