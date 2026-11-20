@@ -1,2 +1,3 @@
 {"code": 100, "reason": "Continue", "category": "1xx"}
 {"code": 101, "reason": "Switching Protocols", "category": "1xx"}
+{"code": 102, "reason": "Processing", "category": "1xx"}
