@@ -13,3 +13,15 @@ python3 run.py query pairs '"a=1&a=2&empty="'
 ```json
 [["a", "1"], ["a", "2"], ["empty", ""]]
 ```
+
+## `grouped`
+
+Collect all values for each name.
+
+```sh
+python3 run.py query grouped '"a=1&a=2&empty="'
+```
+
+```json
+{"a": ["1", "2"], "empty": [""]}
+```
