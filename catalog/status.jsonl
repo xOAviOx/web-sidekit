@@ -21,3 +21,4 @@
 {"code": 307, "reason": "Temporary Redirect", "category": "3xx"}
 {"code": 308, "reason": "Permanent Redirect", "category": "3xx"}
 {"code": 400, "reason": "Bad Request", "category": "4xx"}
+{"code": 401, "reason": "Unauthorized", "category": "4xx"}
