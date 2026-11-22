@@ -13,3 +13,15 @@ python3 run.py links absolute '{"base":"https://example.net/docs/a","links":["b"
 ```json
 ["https://example.net/docs/b", "https://example.net/", "https://x.test"]
 ```
+
+## `external`
+
+Select URLs on different hostnames.
+
+```sh
+python3 run.py links external '{"base":"https://example.net/docs/a","links":["b","/","https://x.test"]}'
+```
+
+```json
+["https://x.test"]
+```
