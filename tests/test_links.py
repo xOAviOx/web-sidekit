@@ -11,3 +11,9 @@ class TestLinks(unittest.TestCase):
         self.assertEqual(
             result, ["https://a.test/x", "https://b.test", "https://a.test/#s"]
         )
+
+    def test_external(self):
+        result = links.external(
+            {"base": "https://a.test/", "links": ["/x", "//b.test", "#s"]}
+        )
+        self.assertEqual(result, ["https://b.test"])
