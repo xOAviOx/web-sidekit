@@ -142,5 +142,16 @@
         "https://x.test/"
       ]
     }
+  },
+  "empty": {
+    "input": {
+      "base": "https://x.test/docs/page",
+      "links": []
+    },
+    "output": {
+      "absolute": [],
+      "external": [],
+      "pages": []
+    }
   }
 }
