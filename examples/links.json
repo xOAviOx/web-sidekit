@@ -153,5 +153,25 @@
       "external": [],
       "pages": []
     }
+  },
+  "relative": {
+    "input": {
+      "base": "https://x.test/docs/page",
+      "links": [
+        "a",
+        "b"
+      ]
+    },
+    "output": {
+      "absolute": [
+        "https://x.test/docs/a",
+        "https://x.test/docs/b"
+      ],
+      "external": [],
+      "pages": [
+        "https://x.test/docs/a",
+        "https://x.test/docs/b"
+      ]
+    }
   }
 }
