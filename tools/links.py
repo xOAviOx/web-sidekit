@@ -14,3 +14,8 @@ def external(data):
     return [
         u for u in absolute(data) if urllib.parse.urlsplit(u).hostname not in (None, h)
     ]
+
+
+def pages(data):
+    """Deduplicate resolved URLs after removing fragments."""
+    return list(dict.fromkeys(urllib.parse.urldefrag(u).url for u in absolute(data)))
