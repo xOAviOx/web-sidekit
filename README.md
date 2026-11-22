@@ -28,3 +28,4 @@ when the commits were created.
 | --- | --- |
 | [urls](guides/urls.md) | Inspect and clean web links |
 | [query](guides/query.md) | Inspect a raw form query without a question mark |
+| [links](guides/links.md) | Resolve relative document links |
