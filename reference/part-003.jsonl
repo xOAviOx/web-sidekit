@@ -30,3 +30,4 @@
 {"index": "U+0138", "entries": [{"text": "\u0138", "entities": ["&kgreen;"], "points": ["U+0138"], "names": ["LATIN SMALL LETTER KRA"]}]}
 {"index": "U+013A", "entries": [{"text": "\u0139", "entities": ["&Lacute;"], "points": ["U+0139"], "names": ["LATIN CAPITAL LETTER L WITH ACUTE"]}, {"text": "\u013a", "entities": ["&lacute;"], "points": ["U+013A"], "names": ["LATIN SMALL LETTER L WITH ACUTE"]}]}
 {"index": "U+013C", "entries": [{"text": "\u013b", "entities": ["&Lcedil;"], "points": ["U+013B"], "names": ["LATIN CAPITAL LETTER L WITH CEDILLA"]}, {"text": "\u013c", "entities": ["&lcedil;"], "points": ["U+013C"], "names": ["LATIN SMALL LETTER L WITH CEDILLA"]}]}
+{"index": "U+013E", "entries": [{"text": "\u013d", "entities": ["&Lcaron;"], "points": ["U+013D"], "names": ["LATIN CAPITAL LETTER L WITH CARON"]}, {"text": "\u013e", "entities": ["&lcaron;"], "points": ["U+013E"], "names": ["LATIN SMALL LETTER L WITH CARON"]}]}
