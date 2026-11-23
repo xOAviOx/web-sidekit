@@ -76,3 +76,4 @@
 {"media_type": "audio/x-pn-realaudio", "extensions": [".ra"]}
 {"media_type": "font/otf", "extensions": [".otf"]}
 {"media_type": "font/ttf", "extensions": [".ttf"]}
+{"media_type": "font/woff", "extensions": [".woff"]}
