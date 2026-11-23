@@ -11,3 +11,4 @@
 {"media_type": "application/pdf", "extensions": [".pdf"]}
 {"media_type": "application/pkcs7-mime", "extensions": [".p7c"]}
 {"media_type": "application/postscript", "extensions": [".ai", ".eps", ".ps"]}
+{"media_type": "application/trig", "extensions": [".trig"]}
