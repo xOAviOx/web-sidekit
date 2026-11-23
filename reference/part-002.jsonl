@@ -42,3 +42,4 @@
 {"index": "U+00D7", "entries": [{"text": "\u00d7", "entities": ["&times;"], "points": ["U+00D7"], "names": ["MULTIPLICATION SIGN"]}]}
 {"index": "U+00F8", "entries": [{"text": "\u00d8", "entities": ["&Oslash;"], "points": ["U+00D8"], "names": ["LATIN CAPITAL LETTER O WITH STROKE"]}, {"text": "\u00f8", "entities": ["&oslash;"], "points": ["U+00F8"], "names": ["LATIN SMALL LETTER O WITH STROKE"]}]}
 {"index": "U+00F9", "entries": [{"text": "\u00d9", "entities": ["&Ugrave;"], "points": ["U+00D9"], "names": ["LATIN CAPITAL LETTER U WITH GRAVE"]}, {"text": "\u00f9", "entities": ["&ugrave;"], "points": ["U+00F9"], "names": ["LATIN SMALL LETTER U WITH GRAVE"]}]}
+{"index": "U+00FA", "entries": [{"text": "\u00da", "entities": ["&Uacute;"], "points": ["U+00DA"], "names": ["LATIN CAPITAL LETTER U WITH ACUTE"]}, {"text": "\u00fa", "entities": ["&uacute;"], "points": ["U+00FA"], "names": ["LATIN SMALL LETTER U WITH ACUTE"]}]}
