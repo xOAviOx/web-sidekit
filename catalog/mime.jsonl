@@ -66,3 +66,4 @@
 {"media_type": "audio/basic", "extensions": [".au", ".snd"]}
 {"media_type": "audio/flac", "extensions": [".flac"]}
 {"media_type": "audio/matroska", "extensions": [".mka"]}
+{"media_type": "audio/mp4", "extensions": [".m4a"]}
