@@ -33,3 +33,4 @@
 {"media_type": "application/x-dvi", "extensions": [".dvi"]}
 {"media_type": "application/x-gtar", "extensions": [".gtar"]}
 {"media_type": "application/x-hdf", "extensions": [".hdf"]}
+{"media_type": "application/x-hdf5", "extensions": [".h5"]}
