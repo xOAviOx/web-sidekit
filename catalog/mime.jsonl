@@ -16,3 +16,4 @@
 {"media_type": "application/vnd.ms-excel", "extensions": [".xlb", ".xls"]}
 {"media_type": "application/vnd.ms-fontobject", "extensions": [".eot"]}
 {"media_type": "application/vnd.ms-powerpoint", "extensions": [".pot", ".ppa", ".pps", ".ppt", ".pwz"]}
+{"media_type": "application/vnd.oasis.opendocument.graphics", "extensions": [".odg"]}
