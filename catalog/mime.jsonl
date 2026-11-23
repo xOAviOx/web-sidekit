@@ -9,3 +9,4 @@
 {"media_type": "application/oda", "extensions": [".oda"]}
 {"media_type": "application/ogg", "extensions": [".ogx"]}
 {"media_type": "application/pdf", "extensions": [".pdf"]}
+{"media_type": "application/pkcs7-mime", "extensions": [".p7c"]}
