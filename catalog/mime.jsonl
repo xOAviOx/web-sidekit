@@ -21,3 +21,4 @@
 {"media_type": "application/vnd.oasis.opendocument.spreadsheet", "extensions": [".ods"]}
 {"media_type": "application/vnd.oasis.opendocument.text", "extensions": [".odt"]}
 {"media_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation", "extensions": [".pptx"]}
+{"media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "extensions": [".xlsx"]}
