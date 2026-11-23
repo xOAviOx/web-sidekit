@@ -26,3 +26,4 @@
 {"index": "U+0131", "entries": [{"text": "\u0131", "entities": ["&imath;", "&inodot;"], "points": ["U+0131"], "names": ["LATIN SMALL LETTER DOTLESS I"]}]}
 {"index": "U+0133", "entries": [{"text": "\u0132", "entities": ["&IJlig;"], "points": ["U+0132"], "names": ["LATIN CAPITAL LIGATURE IJ"]}, {"text": "\u0133", "entities": ["&ijlig;"], "points": ["U+0133"], "names": ["LATIN SMALL LIGATURE IJ"]}]}
 {"index": "U+0135", "entries": [{"text": "\u0134", "entities": ["&Jcirc;"], "points": ["U+0134"], "names": ["LATIN CAPITAL LETTER J WITH CIRCUMFLEX"]}, {"text": "\u0135", "entities": ["&jcirc;"], "points": ["U+0135"], "names": ["LATIN SMALL LETTER J WITH CIRCUMFLEX"]}]}
+{"index": "U+0137", "entries": [{"text": "\u0136", "entities": ["&Kcedil;"], "points": ["U+0136"], "names": ["LATIN CAPITAL LETTER K WITH CEDILLA"]}, {"text": "\u0137", "entities": ["&kcedil;"], "points": ["U+0137"], "names": ["LATIN SMALL LETTER K WITH CEDILLA"]}]}
