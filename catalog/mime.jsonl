@@ -61,3 +61,4 @@
 {"media_type": "application/yaml", "extensions": [".yaml", ".yml"]}
 {"media_type": "application/zip", "extensions": [".zip"]}
 {"media_type": "audio/3gpp", "extensions": [".3gp", ".3gpp"]}
+{"media_type": "audio/3gpp2", "extensions": [".3g2", ".3gpp2"]}
