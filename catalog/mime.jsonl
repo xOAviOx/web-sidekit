@@ -32,3 +32,4 @@
 {"media_type": "application/x-debian-package", "extensions": [".deb"]}
 {"media_type": "application/x-dvi", "extensions": [".dvi"]}
 {"media_type": "application/x-gtar", "extensions": [".gtar"]}
+{"media_type": "application/x-hdf", "extensions": [".hdf"]}
