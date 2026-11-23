@@ -58,3 +58,4 @@
 {"code": 506, "reason": "Variant Also Negotiates", "category": "5xx"}
 {"code": 507, "reason": "Insufficient Storage", "category": "5xx"}
 {"code": 508, "reason": "Loop Detected", "category": "5xx"}
+{"code": 510, "reason": "Not Extended", "category": "5xx"}
