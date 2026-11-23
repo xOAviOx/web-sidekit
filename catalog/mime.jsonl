@@ -8,3 +8,4 @@
 {"media_type": "application/octet-stream", "extensions": [".a", ".bin", ".dll", ".exe", ".o", ".obj", ".so"]}
 {"media_type": "application/oda", "extensions": [".oda"]}
 {"media_type": "application/ogg", "extensions": [".ogx"]}
+{"media_type": "application/pdf", "extensions": [".pdf"]}
