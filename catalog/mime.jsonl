@@ -49,3 +49,4 @@
 {"media_type": "application/x-sv4crc", "extensions": [".sv4crc"]}
 {"media_type": "application/x-tar", "extensions": [".tar"]}
 {"media_type": "application/x-tcl", "extensions": [".tcl"]}
+{"media_type": "application/x-tex", "extensions": [".tex"]}
