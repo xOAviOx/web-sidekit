@@ -15,3 +15,4 @@
 {"index": "U+00BC", "entries": [{"text": "\u00bc", "entities": ["&frac14;"], "points": ["U+00BC"], "names": ["VULGAR FRACTION ONE QUARTER"]}]}
 {"index": "U+00BD", "entries": [{"text": "\u00bd", "entities": ["&frac12;", "&half;"], "points": ["U+00BD"], "names": ["VULGAR FRACTION ONE HALF"]}]}
 {"index": "U+00BE", "entries": [{"text": "\u00be", "entities": ["&frac34;"], "points": ["U+00BE"], "names": ["VULGAR FRACTION THREE QUARTERS"]}]}
+{"index": "U+00BF", "entries": [{"text": "\u00bf", "entities": ["&iquest;"], "points": ["U+00BF"], "names": ["INVERTED QUESTION MARK"]}]}
