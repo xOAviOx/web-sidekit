@@ -47,3 +47,4 @@
 {"index": "U+00FC", "entries": [{"text": "\u00dc", "entities": ["&Uuml;"], "points": ["U+00DC"], "names": ["LATIN CAPITAL LETTER U WITH DIAERESIS"]}, {"text": "\u00fc", "entities": ["&uuml;"], "points": ["U+00FC"], "names": ["LATIN SMALL LETTER U WITH DIAERESIS"]}]}
 {"index": "U+00FD", "entries": [{"text": "\u00dd", "entities": ["&Yacute;"], "points": ["U+00DD"], "names": ["LATIN CAPITAL LETTER Y WITH ACUTE"]}, {"text": "\u00fd", "entities": ["&yacute;"], "points": ["U+00FD"], "names": ["LATIN SMALL LETTER Y WITH ACUTE"]}]}
 {"index": "U+00FE", "entries": [{"text": "\u00de", "entities": ["&THORN;"], "points": ["U+00DE"], "names": ["LATIN CAPITAL LETTER THORN"]}, {"text": "\u00fe", "entities": ["&thorn;"], "points": ["U+00FE"], "names": ["LATIN SMALL LETTER THORN"]}]}
+{"index": "U+0073 U+0073", "entries": [{"text": "\u00df", "entities": ["&szlig;"], "points": ["U+00DF"], "names": ["LATIN SMALL LETTER SHARP S"]}]}
