@@ -54,3 +54,4 @@
 {"media_type": "application/x-troff", "extensions": [".roff", ".t", ".tr"]}
 {"media_type": "application/x-troff-man", "extensions": [".man"]}
 {"media_type": "application/x-troff-me", "extensions": [".me"]}
+{"media_type": "application/x-troff-ms", "extensions": [".ms"]}
