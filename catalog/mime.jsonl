@@ -19,3 +19,4 @@
 {"media_type": "application/vnd.oasis.opendocument.graphics", "extensions": [".odg"]}
 {"media_type": "application/vnd.oasis.opendocument.presentation", "extensions": [".odp"]}
 {"media_type": "application/vnd.oasis.opendocument.spreadsheet", "extensions": [".ods"]}
+{"media_type": "application/vnd.oasis.opendocument.text", "extensions": [".odt"]}
