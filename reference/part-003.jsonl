@@ -17,3 +17,4 @@
 {"index": "U+011F", "entries": [{"text": "\u011e", "entities": ["&Gbreve;"], "points": ["U+011E"], "names": ["LATIN CAPITAL LETTER G WITH BREVE"]}, {"text": "\u011f", "entities": ["&gbreve;"], "points": ["U+011F"], "names": ["LATIN SMALL LETTER G WITH BREVE"]}]}
 {"index": "U+0121", "entries": [{"text": "\u0120", "entities": ["&Gdot;"], "points": ["U+0120"], "names": ["LATIN CAPITAL LETTER G WITH DOT ABOVE"]}, {"text": "\u0121", "entities": ["&gdot;"], "points": ["U+0121"], "names": ["LATIN SMALL LETTER G WITH DOT ABOVE"]}]}
 {"index": "U+0123", "entries": [{"text": "\u0122", "entities": ["&Gcedil;"], "points": ["U+0122"], "names": ["LATIN CAPITAL LETTER G WITH CEDILLA"]}]}
+{"index": "U+0125", "entries": [{"text": "\u0124", "entities": ["&Hcirc;"], "points": ["U+0124"], "names": ["LATIN CAPITAL LETTER H WITH CIRCUMFLEX"]}, {"text": "\u0125", "entities": ["&hcirc;"], "points": ["U+0125"], "names": ["LATIN SMALL LETTER H WITH CIRCUMFLEX"]}]}
