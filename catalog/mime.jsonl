@@ -42,3 +42,4 @@
 {"media_type": "application/x-pn-realaudio", "extensions": [".ram"]}
 {"media_type": "application/x-python-code", "extensions": [".pyc", ".pyo"]}
 {"media_type": "application/x-rpm", "extensions": [".rpm"]}
+{"media_type": "application/x-sh", "extensions": [".sh"]}
