@@ -58,3 +58,4 @@
 {"media_type": "application/x-ustar", "extensions": [".ustar"]}
 {"media_type": "application/x-wais-source", "extensions": [".src"]}
 {"media_type": "application/xml", "extensions": [".rdf", ".wsdl", ".xpdl", ".xsl"]}
+{"media_type": "application/yaml", "extensions": [".yaml", ".yml"]}
