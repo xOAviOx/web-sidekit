@@ -63,3 +63,4 @@
 {"media_type": "audio/3gpp", "extensions": [".3gp", ".3gpp"]}
 {"media_type": "audio/3gpp2", "extensions": [".3g2", ".3gpp2"]}
 {"media_type": "audio/aac", "extensions": [".aac", ".adts", ".ass", ".loas"]}
+{"media_type": "audio/basic", "extensions": [".au", ".snd"]}
