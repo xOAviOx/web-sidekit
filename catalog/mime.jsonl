@@ -23,3 +23,4 @@
 {"media_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation", "extensions": [".pptx"]}
 {"media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "extensions": [".xlsx"]}
 {"media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "extensions": [".docx"]}
+{"media_type": "application/vnd.rar", "extensions": [".rar"]}
