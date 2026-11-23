@@ -24,3 +24,4 @@
 {"index": "U+012F", "entries": [{"text": "\u012e", "entities": ["&Iogon;"], "points": ["U+012E"], "names": ["LATIN CAPITAL LETTER I WITH OGONEK"]}, {"text": "\u012f", "entities": ["&iogon;"], "points": ["U+012F"], "names": ["LATIN SMALL LETTER I WITH OGONEK"]}]}
 {"index": "U+0069 U+0307", "entries": [{"text": "\u0130", "entities": ["&Idot;"], "points": ["U+0130"], "names": ["LATIN CAPITAL LETTER I WITH DOT ABOVE"]}]}
 {"index": "U+0131", "entries": [{"text": "\u0131", "entities": ["&imath;", "&inodot;"], "points": ["U+0131"], "names": ["LATIN SMALL LETTER DOTLESS I"]}]}
+{"index": "U+0133", "entries": [{"text": "\u0132", "entities": ["&IJlig;"], "points": ["U+0132"], "names": ["LATIN CAPITAL LIGATURE IJ"]}, {"text": "\u0133", "entities": ["&ijlig;"], "points": ["U+0133"], "names": ["LATIN SMALL LIGATURE IJ"]}]}
