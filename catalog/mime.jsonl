@@ -25,3 +25,4 @@
 {"media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "extensions": [".docx"]}
 {"media_type": "application/vnd.rar", "extensions": [".rar"]}
 {"media_type": "application/wasm", "extensions": [".wasm"]}
+{"media_type": "application/x-7z-compressed", "extensions": [".7z"]}
