@@ -37,3 +37,4 @@
 {"media_type": "application/x-httpd-php", "extensions": [".php"]}
 {"media_type": "application/x-latex", "extensions": [".latex"]}
 {"media_type": "application/x-mif", "extensions": [".mif"]}
+{"media_type": "application/x-netcdf", "extensions": [".cdf", ".nc"]}
