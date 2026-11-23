@@ -1,3 +1,4 @@
 {"index": "U+00F7", "entries": [{"text": "\u00f7", "entities": ["&div;", "&divide;"], "points": ["U+00F7"], "names": ["DIVISION SIGN"]}]}
 {"index": "U+00FF", "entries": [{"text": "\u00ff", "entities": ["&yuml;"], "points": ["U+00FF"], "names": ["LATIN SMALL LETTER Y WITH DIAERESIS"]}, {"text": "\u0178", "entities": ["&Yuml;"], "points": ["U+0178"], "names": ["LATIN CAPITAL LETTER Y WITH DIAERESIS"]}]}
 {"index": "U+0101", "entries": [{"text": "\u0100", "entities": ["&Amacr;"], "points": ["U+0100"], "names": ["LATIN CAPITAL LETTER A WITH MACRON"]}, {"text": "\u0101", "entities": ["&amacr;"], "points": ["U+0101"], "names": ["LATIN SMALL LETTER A WITH MACRON"]}]}
+{"index": "U+0103", "entries": [{"text": "\u0102", "entities": ["&Abreve;"], "points": ["U+0102"], "names": ["LATIN CAPITAL LETTER A WITH BREVE"]}, {"text": "\u0103", "entities": ["&abreve;"], "points": ["U+0103"], "names": ["LATIN SMALL LETTER A WITH BREVE"]}]}
