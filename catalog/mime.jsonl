@@ -72,3 +72,4 @@
 {"media_type": "audio/opus", "extensions": [".opus"]}
 {"media_type": "audio/vnd.wave", "extensions": [".wav"]}
 {"media_type": "audio/webm", "extensions": [".weba"]}
+{"media_type": "audio/x-aiff", "extensions": [".aif", ".aifc", ".aiff"]}
