@@ -38,3 +38,4 @@
 {"media_type": "application/x-latex", "extensions": [".latex"]}
 {"media_type": "application/x-mif", "extensions": [".mif"]}
 {"media_type": "application/x-netcdf", "extensions": [".cdf", ".nc"]}
+{"media_type": "application/x-pkcs12", "extensions": [".p12", ".pfx"]}
