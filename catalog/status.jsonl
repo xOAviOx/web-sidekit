@@ -59,3 +59,4 @@
 {"code": 507, "reason": "Insufficient Storage", "category": "5xx"}
 {"code": 508, "reason": "Loop Detected", "category": "5xx"}
 {"code": 510, "reason": "Not Extended", "category": "5xx"}
+{"code": 511, "reason": "Network Authentication Required", "category": "5xx"}
