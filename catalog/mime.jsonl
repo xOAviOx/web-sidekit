@@ -83,3 +83,4 @@
 {"media_type": "image/emf", "extensions": [".emf"]}
 {"media_type": "image/fits", "extensions": [".fits"]}
 {"media_type": "image/g3fax", "extensions": [".g3"]}
+{"media_type": "image/gif", "extensions": [".gif"]}
