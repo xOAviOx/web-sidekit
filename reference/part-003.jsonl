@@ -36,3 +36,4 @@
 {"index": "U+0144", "entries": [{"text": "\u0143", "entities": ["&Nacute;"], "points": ["U+0143"], "names": ["LATIN CAPITAL LETTER N WITH ACUTE"]}, {"text": "\u0144", "entities": ["&nacute;"], "points": ["U+0144"], "names": ["LATIN SMALL LETTER N WITH ACUTE"]}]}
 {"index": "U+0146", "entries": [{"text": "\u0145", "entities": ["&Ncedil;"], "points": ["U+0145"], "names": ["LATIN CAPITAL LETTER N WITH CEDILLA"]}, {"text": "\u0146", "entities": ["&ncedil;"], "points": ["U+0146"], "names": ["LATIN SMALL LETTER N WITH CEDILLA"]}]}
 {"index": "U+0148", "entries": [{"text": "\u0147", "entities": ["&Ncaron;"], "points": ["U+0147"], "names": ["LATIN CAPITAL LETTER N WITH CARON"]}, {"text": "\u0148", "entities": ["&ncaron;"], "points": ["U+0148"], "names": ["LATIN SMALL LETTER N WITH CARON"]}]}
+{"index": "U+02BC U+006E", "entries": [{"text": "\u0149", "entities": ["&napos;"], "points": ["U+0149"], "names": ["LATIN SMALL LETTER N PRECEDED BY APOSTROPHE"]}]}
