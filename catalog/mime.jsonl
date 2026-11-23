@@ -2,3 +2,4 @@
 {"media_type": "application/gzip", "extensions": [".gz"]}
 {"media_type": "application/json", "extensions": [".json"]}
 {"media_type": "application/manifest+json", "extensions": [".webmanifest"]}
+{"media_type": "application/msword", "extensions": [".doc", ".dot", ".wiz"]}
