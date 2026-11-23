@@ -53,3 +53,4 @@
 {"media_type": "application/x-texinfo", "extensions": [".texi", ".texinfo"]}
 {"media_type": "application/x-troff", "extensions": [".roff", ".t", ".tr"]}
 {"media_type": "application/x-troff-man", "extensions": [".man"]}
+{"media_type": "application/x-troff-me", "extensions": [".me"]}
