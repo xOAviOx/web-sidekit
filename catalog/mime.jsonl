@@ -60,3 +60,4 @@
 {"media_type": "application/xml", "extensions": [".rdf", ".wsdl", ".xpdl", ".xsl"]}
 {"media_type": "application/yaml", "extensions": [".yaml", ".yml"]}
 {"media_type": "application/zip", "extensions": [".zip"]}
+{"media_type": "audio/3gpp", "extensions": [".3gp", ".3gpp"]}
