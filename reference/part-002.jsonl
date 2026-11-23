@@ -18,3 +18,4 @@
 {"index": "U+00BF", "entries": [{"text": "\u00bf", "entities": ["&iquest;"], "points": ["U+00BF"], "names": ["INVERTED QUESTION MARK"]}]}
 {"index": "U+00E0", "entries": [{"text": "\u00c0", "entities": ["&Agrave;"], "points": ["U+00C0"], "names": ["LATIN CAPITAL LETTER A WITH GRAVE"]}, {"text": "\u00e0", "entities": ["&agrave;"], "points": ["U+00E0"], "names": ["LATIN SMALL LETTER A WITH GRAVE"]}]}
 {"index": "U+00E1", "entries": [{"text": "\u00c1", "entities": ["&Aacute;"], "points": ["U+00C1"], "names": ["LATIN CAPITAL LETTER A WITH ACUTE"]}, {"text": "\u00e1", "entities": ["&aacute;"], "points": ["U+00E1"], "names": ["LATIN SMALL LETTER A WITH ACUTE"]}]}
+{"index": "U+00E2", "entries": [{"text": "\u00c2", "entities": ["&Acirc;"], "points": ["U+00C2"], "names": ["LATIN CAPITAL LETTER A WITH CIRCUMFLEX"]}, {"text": "\u00e2", "entities": ["&acirc;"], "points": ["U+00E2"], "names": ["LATIN SMALL LETTER A WITH CIRCUMFLEX"]}]}
