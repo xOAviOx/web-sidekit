@@ -6,3 +6,4 @@
 {"index": "U+00B3", "entries": [{"text": "\u00b3", "entities": ["&sup3;"], "points": ["U+00B3"], "names": ["SUPERSCRIPT THREE"]}]}
 {"index": "U+00B4", "entries": [{"text": "\u00b4", "entities": ["&DiacriticalAcute;", "&acute;"], "points": ["U+00B4"], "names": ["ACUTE ACCENT"]}]}
 {"index": "U+03BC", "entries": [{"text": "\u00b5", "entities": ["&micro;"], "points": ["U+00B5"], "names": ["MICRO SIGN"]}, {"text": "\u039c", "entities": ["&Mu;"], "points": ["U+039C"], "names": ["GREEK CAPITAL LETTER MU"]}, {"text": "\u03bc", "entities": ["&mu;"], "points": ["U+03BC"], "names": ["GREEK SMALL LETTER MU"]}]}
+{"index": "U+00B6", "entries": [{"text": "\u00b6", "entities": ["&para;"], "points": ["U+00B6"], "names": ["PILCROW SIGN"]}]}
