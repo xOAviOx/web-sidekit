@@ -39,3 +39,4 @@
 {"index": "U+02BC U+006E", "entries": [{"text": "\u0149", "entities": ["&napos;"], "points": ["U+0149"], "names": ["LATIN SMALL LETTER N PRECEDED BY APOSTROPHE"]}]}
 {"index": "U+014B", "entries": [{"text": "\u014a", "entities": ["&ENG;"], "points": ["U+014A"], "names": ["LATIN CAPITAL LETTER ENG"]}, {"text": "\u014b", "entities": ["&eng;"], "points": ["U+014B"], "names": ["LATIN SMALL LETTER ENG"]}]}
 {"index": "U+014D", "entries": [{"text": "\u014c", "entities": ["&Omacr;"], "points": ["U+014C"], "names": ["LATIN CAPITAL LETTER O WITH MACRON"]}, {"text": "\u014d", "entities": ["&omacr;"], "points": ["U+014D"], "names": ["LATIN SMALL LETTER O WITH MACRON"]}]}
+{"index": "U+0151", "entries": [{"text": "\u0150", "entities": ["&Odblac;"], "points": ["U+0150"], "names": ["LATIN CAPITAL LETTER O WITH DOUBLE ACUTE"]}, {"text": "\u0151", "entities": ["&odblac;"], "points": ["U+0151"], "names": ["LATIN SMALL LETTER O WITH DOUBLE ACUTE"]}]}
