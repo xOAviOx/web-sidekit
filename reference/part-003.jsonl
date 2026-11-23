@@ -28,3 +28,4 @@
 {"index": "U+0135", "entries": [{"text": "\u0134", "entities": ["&Jcirc;"], "points": ["U+0134"], "names": ["LATIN CAPITAL LETTER J WITH CIRCUMFLEX"]}, {"text": "\u0135", "entities": ["&jcirc;"], "points": ["U+0135"], "names": ["LATIN SMALL LETTER J WITH CIRCUMFLEX"]}]}
 {"index": "U+0137", "entries": [{"text": "\u0136", "entities": ["&Kcedil;"], "points": ["U+0136"], "names": ["LATIN CAPITAL LETTER K WITH CEDILLA"]}, {"text": "\u0137", "entities": ["&kcedil;"], "points": ["U+0137"], "names": ["LATIN SMALL LETTER K WITH CEDILLA"]}]}
 {"index": "U+0138", "entries": [{"text": "\u0138", "entities": ["&kgreen;"], "points": ["U+0138"], "names": ["LATIN SMALL LETTER KRA"]}]}
+{"index": "U+013A", "entries": [{"text": "\u0139", "entities": ["&Lacute;"], "points": ["U+0139"], "names": ["LATIN CAPITAL LETTER L WITH ACUTE"]}, {"text": "\u013a", "entities": ["&lacute;"], "points": ["U+013A"], "names": ["LATIN SMALL LETTER L WITH ACUTE"]}]}
