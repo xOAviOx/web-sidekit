@@ -36,3 +36,4 @@
 {"media_type": "application/x-hdf5", "extensions": [".h5"]}
 {"media_type": "application/x-httpd-php", "extensions": [".php"]}
 {"media_type": "application/x-latex", "extensions": [".latex"]}
+{"media_type": "application/x-mif", "extensions": [".mif"]}
