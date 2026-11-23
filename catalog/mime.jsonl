@@ -4,3 +4,4 @@
 {"media_type": "application/manifest+json", "extensions": [".webmanifest"]}
 {"media_type": "application/msword", "extensions": [".doc", ".dot", ".wiz"]}
 {"media_type": "application/n-quads", "extensions": [".nq"]}
+{"media_type": "application/n-triples", "extensions": [".nt"]}
