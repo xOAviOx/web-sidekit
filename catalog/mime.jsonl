@@ -57,3 +57,4 @@
 {"media_type": "application/x-troff-ms", "extensions": [".ms"]}
 {"media_type": "application/x-ustar", "extensions": [".ustar"]}
 {"media_type": "application/x-wais-source", "extensions": [".src"]}
+{"media_type": "application/xml", "extensions": [".rdf", ".wsdl", ".xpdl", ".xsl"]}
