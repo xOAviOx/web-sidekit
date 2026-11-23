@@ -67,3 +67,4 @@
 {"media_type": "audio/flac", "extensions": [".flac"]}
 {"media_type": "audio/matroska", "extensions": [".mka"]}
 {"media_type": "audio/mp4", "extensions": [".m4a"]}
+{"media_type": "audio/mpeg", "extensions": [".mp2", ".mp3"]}
