@@ -11,3 +11,4 @@
 {"index": "U+00B8", "entries": [{"text": "\u00b8", "entities": ["&Cedilla;", "&cedil;"], "points": ["U+00B8"], "names": ["CEDILLA"]}]}
 {"index": "U+00B9", "entries": [{"text": "\u00b9", "entities": ["&sup1;"], "points": ["U+00B9"], "names": ["SUPERSCRIPT ONE"]}]}
 {"index": "U+00BA", "entries": [{"text": "\u00ba", "entities": ["&ordm;"], "points": ["U+00BA"], "names": ["MASCULINE ORDINAL INDICATOR"]}]}
+{"index": "U+00BB", "entries": [{"text": "\u00bb", "entities": ["&raquo;"], "points": ["U+00BB"], "names": ["RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK"]}]}
