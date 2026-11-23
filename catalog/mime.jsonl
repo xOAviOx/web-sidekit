@@ -13,3 +13,4 @@
 {"media_type": "application/postscript", "extensions": [".ai", ".eps", ".ps"]}
 {"media_type": "application/trig", "extensions": [".trig"]}
 {"media_type": "application/vnd.apple.mpegurl", "extensions": [".m3u", ".m3u8"]}
+{"media_type": "application/vnd.ms-excel", "extensions": [".xlb", ".xls"]}
