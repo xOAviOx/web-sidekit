@@ -105,5 +105,13 @@
       "slug": "a-b-c",
       "path": "/a-b-c"
     }
+  },
+  "empty": {
+    "input": "",
+    "output": {
+      "words": [],
+      "slug": "",
+      "path": "/"
+    }
   }
 }
