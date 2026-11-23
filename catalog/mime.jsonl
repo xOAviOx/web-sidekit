@@ -75,3 +75,4 @@
 {"media_type": "audio/x-aiff", "extensions": [".aif", ".aifc", ".aiff"]}
 {"media_type": "audio/x-pn-realaudio", "extensions": [".ra"]}
 {"media_type": "font/otf", "extensions": [".otf"]}
+{"media_type": "font/ttf", "extensions": [".ttf"]}
