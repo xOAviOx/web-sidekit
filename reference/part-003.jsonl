@@ -38,3 +38,4 @@
 {"index": "U+0148", "entries": [{"text": "\u0147", "entities": ["&Ncaron;"], "points": ["U+0147"], "names": ["LATIN CAPITAL LETTER N WITH CARON"]}, {"text": "\u0148", "entities": ["&ncaron;"], "points": ["U+0148"], "names": ["LATIN SMALL LETTER N WITH CARON"]}]}
 {"index": "U+02BC U+006E", "entries": [{"text": "\u0149", "entities": ["&napos;"], "points": ["U+0149"], "names": ["LATIN SMALL LETTER N PRECEDED BY APOSTROPHE"]}]}
 {"index": "U+014B", "entries": [{"text": "\u014a", "entities": ["&ENG;"], "points": ["U+014A"], "names": ["LATIN CAPITAL LETTER ENG"]}, {"text": "\u014b", "entities": ["&eng;"], "points": ["U+014B"], "names": ["LATIN SMALL LETTER ENG"]}]}
+{"index": "U+014D", "entries": [{"text": "\u014c", "entities": ["&Omacr;"], "points": ["U+014C"], "names": ["LATIN CAPITAL LETTER O WITH MACRON"]}, {"text": "\u014d", "entities": ["&omacr;"], "points": ["U+014D"], "names": ["LATIN SMALL LETTER O WITH MACRON"]}]}
