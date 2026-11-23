@@ -47,3 +47,4 @@
 {"media_type": "application/x-shockwave-flash", "extensions": [".swf"]}
 {"media_type": "application/x-sv4cpio", "extensions": [".sv4cpio"]}
 {"media_type": "application/x-sv4crc", "extensions": [".sv4crc"]}
+{"media_type": "application/x-tar", "extensions": [".tar"]}
