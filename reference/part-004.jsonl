@@ -12,3 +12,4 @@
 {"index": "U+017A", "entries": [{"text": "\u0179", "entities": ["&Zacute;"], "points": ["U+0179"], "names": ["LATIN CAPITAL LETTER Z WITH ACUTE"]}, {"text": "\u017a", "entities": ["&zacute;"], "points": ["U+017A"], "names": ["LATIN SMALL LETTER Z WITH ACUTE"]}]}
 {"index": "U+017C", "entries": [{"text": "\u017b", "entities": ["&Zdot;"], "points": ["U+017B"], "names": ["LATIN CAPITAL LETTER Z WITH DOT ABOVE"]}, {"text": "\u017c", "entities": ["&zdot;"], "points": ["U+017C"], "names": ["LATIN SMALL LETTER Z WITH DOT ABOVE"]}]}
 {"index": "U+017E", "entries": [{"text": "\u017d", "entities": ["&Zcaron;"], "points": ["U+017D"], "names": ["LATIN CAPITAL LETTER Z WITH CARON"]}, {"text": "\u017e", "entities": ["&zcaron;"], "points": ["U+017E"], "names": ["LATIN SMALL LETTER Z WITH CARON"]}]}
+{"index": "U+0192", "entries": [{"text": "\u0192", "entities": ["&fnof;"], "points": ["U+0192"], "names": ["LATIN SMALL LETTER F WITH HOOK"]}]}
