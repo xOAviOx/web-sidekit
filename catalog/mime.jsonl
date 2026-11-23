@@ -29,3 +29,4 @@
 {"media_type": "application/x-bcpio", "extensions": [".bcpio"]}
 {"media_type": "application/x-cpio", "extensions": [".cpio"]}
 {"media_type": "application/x-csh", "extensions": [".csh"]}
+{"media_type": "application/x-debian-package", "extensions": [".deb"]}
