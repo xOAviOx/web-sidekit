@@ -79,3 +79,4 @@
 {"media_type": "font/woff", "extensions": [".woff"]}
 {"media_type": "font/woff2", "extensions": [".woff2"]}
 {"media_type": "image/avif", "extensions": [".avif"]}
+{"media_type": "image/bmp", "extensions": [".bmp"]}
