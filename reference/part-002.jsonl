@@ -40,3 +40,4 @@
 {"index": "U+00F5", "entries": [{"text": "\u00d5", "entities": ["&Otilde;"], "points": ["U+00D5"], "names": ["LATIN CAPITAL LETTER O WITH TILDE"]}, {"text": "\u00f5", "entities": ["&otilde;"], "points": ["U+00F5"], "names": ["LATIN SMALL LETTER O WITH TILDE"]}]}
 {"index": "U+00F6", "entries": [{"text": "\u00d6", "entities": ["&Ouml;"], "points": ["U+00D6"], "names": ["LATIN CAPITAL LETTER O WITH DIAERESIS"]}, {"text": "\u00f6", "entities": ["&ouml;"], "points": ["U+00F6"], "names": ["LATIN SMALL LETTER O WITH DIAERESIS"]}]}
 {"index": "U+00D7", "entries": [{"text": "\u00d7", "entities": ["&times;"], "points": ["U+00D7"], "names": ["MULTIPLICATION SIGN"]}]}
+{"index": "U+00F8", "entries": [{"text": "\u00d8", "entities": ["&Oslash;"], "points": ["U+00D8"], "names": ["LATIN CAPITAL LETTER O WITH STROKE"]}, {"text": "\u00f8", "entities": ["&oslash;"], "points": ["U+00F8"], "names": ["LATIN SMALL LETTER O WITH STROKE"]}]}
