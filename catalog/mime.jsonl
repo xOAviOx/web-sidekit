@@ -6,3 +6,4 @@
 {"media_type": "application/n-quads", "extensions": [".nq"]}
 {"media_type": "application/n-triples", "extensions": [".nt"]}
 {"media_type": "application/octet-stream", "extensions": [".a", ".bin", ".dll", ".exe", ".o", ".obj", ".so"]}
+{"media_type": "application/oda", "extensions": [".oda"]}
