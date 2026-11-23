@@ -44,3 +44,4 @@
 {"media_type": "application/x-rpm", "extensions": [".rpm"]}
 {"media_type": "application/x-sh", "extensions": [".sh"]}
 {"media_type": "application/x-shar", "extensions": [".shar"]}
+{"media_type": "application/x-shockwave-flash", "extensions": [".swf"]}
