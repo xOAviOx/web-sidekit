@@ -88,3 +88,4 @@
 {"media_type": "image/heif", "extensions": [".heif"]}
 {"media_type": "image/ief", "extensions": [".ief"]}
 {"media_type": "image/jp2", "extensions": [".jp2"]}
+{"media_type": "image/jpeg", "extensions": [".jpe", ".jpeg", ".jpg"]}
