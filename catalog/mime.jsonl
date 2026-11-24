@@ -121,3 +121,4 @@
 {"media_type": "text/plain", "extensions": [".bat", ".c", ".h", ".ksh", ".pl", ".srt", ".txt"]}
 {"media_type": "text/richtext", "extensions": [".rtx"]}
 {"media_type": "text/rtf", "extensions": [".rtf"]}
+{"media_type": "text/tab-separated-values", "extensions": [".tsv"]}
