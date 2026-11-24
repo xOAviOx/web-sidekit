@@ -138,3 +138,4 @@
 {"media_type": "video/vnd.avi", "extensions": [".avi"]}
 {"media_type": "video/webm", "extensions": [".webm"]}
 {"media_type": "video/x-m4v", "extensions": [".m4v"]}
+{"media_type": "video/x-ms-wmv", "extensions": [".wmv"]}
