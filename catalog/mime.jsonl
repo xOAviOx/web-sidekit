@@ -118,3 +118,4 @@
 {"media_type": "text/javascript", "extensions": [".js", ".mjs"]}
 {"media_type": "text/markdown", "extensions": [".markdown", ".md"]}
 {"media_type": "text/n3", "extensions": [".n3"]}
+{"media_type": "text/plain", "extensions": [".bat", ".c", ".h", ".ksh", ".pl", ".srt", ".txt"]}
