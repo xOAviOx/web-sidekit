@@ -43,3 +43,4 @@
 {"alias": "&aring", "text": "\u00e5", "canonical": "&aring;"}
 {"alias": "&atilde", "text": "\u00e3", "canonical": "&atilde;"}
 {"alias": "&auml", "text": "\u00e4", "canonical": "&auml;"}
+{"alias": "&brvbar", "text": "\u00a6", "canonical": "&brvbar;"}
