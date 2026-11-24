@@ -39,3 +39,4 @@
 {"alias": "&acute", "text": "\u00b4", "canonical": "&acute;"}
 {"alias": "&aelig", "text": "\u00e6", "canonical": "&aelig;"}
 {"alias": "&agrave", "text": "\u00e0", "canonical": "&agrave;"}
+{"alias": "&amp", "text": "&", "canonical": "&amp;"}
