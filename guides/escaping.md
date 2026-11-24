@@ -13,3 +13,15 @@ python3 run.py escaping content '"a & b"'
 ```json
 "a &amp; b"
 ```
+
+## `attribute`
+
+Escape content inside quoted HTML attributes.
+
+```sh
+python3 run.py escaping attribute '"a & b"'
+```
+
+```json
+"a &amp; b"
+```
