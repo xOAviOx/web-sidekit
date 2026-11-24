@@ -21,3 +21,4 @@
 {"index": "U+02D8", "entries": [{"text": "\u02d8", "entities": ["&Breve;", "&breve;"], "points": ["U+02D8"], "names": ["BREVE"]}]}
 {"index": "U+02D9", "entries": [{"text": "\u02d9", "entities": ["&DiacriticalDot;", "&dot;"], "points": ["U+02D9"], "names": ["DOT ABOVE"]}]}
 {"index": "U+02DA", "entries": [{"text": "\u02da", "entities": ["&ring;"], "points": ["U+02DA"], "names": ["RING ABOVE"]}]}
+{"index": "U+02DB", "entries": [{"text": "\u02db", "entities": ["&ogon;"], "points": ["U+02DB"], "names": ["OGONEK"]}]}
