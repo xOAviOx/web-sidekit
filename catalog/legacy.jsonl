@@ -28,3 +28,4 @@
 {"alias": "&Ouml", "text": "\u00d6", "canonical": "&Ouml;"}
 {"alias": "&QUOT", "text": "\"", "canonical": "&QUOT;"}
 {"alias": "&REG", "text": "\u00ae", "canonical": "&REG;"}
+{"alias": "&THORN", "text": "\u00de", "canonical": "&THORN;"}
