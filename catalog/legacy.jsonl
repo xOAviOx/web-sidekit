@@ -30,3 +30,4 @@
 {"alias": "&REG", "text": "\u00ae", "canonical": "&REG;"}
 {"alias": "&THORN", "text": "\u00de", "canonical": "&THORN;"}
 {"alias": "&Uacute", "text": "\u00da", "canonical": "&Uacute;"}
+{"alias": "&Ucirc", "text": "\u00db", "canonical": "&Ucirc;"}
