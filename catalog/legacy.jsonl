@@ -16,3 +16,4 @@
 {"alias": "&GT", "text": ">", "canonical": "&GT;"}
 {"alias": "&Iacute", "text": "\u00cd", "canonical": "&Iacute;"}
 {"alias": "&Icirc", "text": "\u00ce", "canonical": "&Icirc;"}
+{"alias": "&Igrave", "text": "\u00cc", "canonical": "&Igrave;"}
