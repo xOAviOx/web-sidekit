@@ -129,3 +129,4 @@
 {"media_type": "text/x-sgml", "extensions": [".sgm", ".sgml"]}
 {"media_type": "text/x-vcard", "extensions": [".vcf"]}
 {"media_type": "text/xml", "extensions": [".xml"]}
+{"media_type": "video/matroska", "extensions": [".mkv"]}
