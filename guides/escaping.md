@@ -25,3 +25,15 @@ python3 run.py escaping attribute '"a & b"'
 ```json
 "a &amp; b"
 ```
+
+## `component`
+
+Encode a single URL component.
+
+```sh
+python3 run.py escaping component '"a & b"'
+```
+
+```json
+"a%20%26%20b"
+```
