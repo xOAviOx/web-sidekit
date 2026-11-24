@@ -3,3 +3,4 @@
 {"index": "U+03F6", "entries": [{"text": "\u03f6", "entities": ["&backepsilon;", "&bepsi;"], "points": ["U+03F6"], "names": ["GREEK REVERSED LUNATE EPSILON SYMBOL"]}]}
 {"index": "U+0451", "entries": [{"text": "\u0401", "entities": ["&IOcy;"], "points": ["U+0401"], "names": ["CYRILLIC CAPITAL LETTER IO"]}, {"text": "\u0451", "entities": ["&iocy;"], "points": ["U+0451"], "names": ["CYRILLIC SMALL LETTER IO"]}]}
 {"index": "U+0452", "entries": [{"text": "\u0402", "entities": ["&DJcy;"], "points": ["U+0402"], "names": ["CYRILLIC CAPITAL LETTER DJE"]}, {"text": "\u0452", "entities": ["&djcy;"], "points": ["U+0452"], "names": ["CYRILLIC SMALL LETTER DJE"]}]}
+{"index": "U+0453", "entries": [{"text": "\u0403", "entities": ["&GJcy;"], "points": ["U+0403"], "names": ["CYRILLIC CAPITAL LETTER GJE"]}, {"text": "\u0453", "entities": ["&gjcy;"], "points": ["U+0453"], "names": ["CYRILLIC SMALL LETTER GJE"]}]}
