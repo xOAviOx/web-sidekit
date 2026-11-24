@@ -6,3 +6,8 @@ import html
 def content(text):
     """Escape HTML text nodes."""
     return html.escape(text, quote=False)
+
+
+def attribute(text):
+    """Escape content inside quoted HTML attributes."""
+    return html.escape(text, quote=True)
