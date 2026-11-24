@@ -28,3 +28,4 @@
 {"index": "U+043A", "entries": [{"text": "\u041a", "entities": ["&Kcy;"], "points": ["U+041A"], "names": ["CYRILLIC CAPITAL LETTER KA"]}, {"text": "\u043a", "entities": ["&kcy;"], "points": ["U+043A"], "names": ["CYRILLIC SMALL LETTER KA"]}]}
 {"index": "U+043B", "entries": [{"text": "\u041b", "entities": ["&Lcy;"], "points": ["U+041B"], "names": ["CYRILLIC CAPITAL LETTER EL"]}, {"text": "\u043b", "entities": ["&lcy;"], "points": ["U+043B"], "names": ["CYRILLIC SMALL LETTER EL"]}]}
 {"index": "U+043C", "entries": [{"text": "\u041c", "entities": ["&Mcy;"], "points": ["U+041C"], "names": ["CYRILLIC CAPITAL LETTER EM"]}, {"text": "\u043c", "entities": ["&mcy;"], "points": ["U+043C"], "names": ["CYRILLIC SMALL LETTER EM"]}]}
+{"index": "U+043D", "entries": [{"text": "\u041d", "entities": ["&Ncy;"], "points": ["U+041D"], "names": ["CYRILLIC CAPITAL LETTER EN"]}, {"text": "\u043d", "entities": ["&ncy;"], "points": ["U+043D"], "names": ["CYRILLIC SMALL LETTER EN"]}]}
