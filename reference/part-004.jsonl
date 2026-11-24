@@ -14,3 +14,4 @@
 {"index": "U+017E", "entries": [{"text": "\u017d", "entities": ["&Zcaron;"], "points": ["U+017D"], "names": ["LATIN CAPITAL LETTER Z WITH CARON"]}, {"text": "\u017e", "entities": ["&zcaron;"], "points": ["U+017E"], "names": ["LATIN SMALL LETTER Z WITH CARON"]}]}
 {"index": "U+0192", "entries": [{"text": "\u0192", "entities": ["&fnof;"], "points": ["U+0192"], "names": ["LATIN SMALL LETTER F WITH HOOK"]}]}
 {"index": "U+01B6", "entries": [{"text": "\u01b5", "entities": ["&imped;"], "points": ["U+01B5"], "names": ["LATIN CAPITAL LETTER Z WITH STROKE"]}]}
+{"index": "U+01F5", "entries": [{"text": "\u01f5", "entities": ["&gacute;"], "points": ["U+01F5"], "names": ["LATIN SMALL LETTER G WITH ACUTE"]}]}
