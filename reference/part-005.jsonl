@@ -47,3 +47,4 @@
 {"index": "U+044D", "entries": [{"text": "\u042d", "entities": ["&Ecy;"], "points": ["U+042D"], "names": ["CYRILLIC CAPITAL LETTER E"]}, {"text": "\u044d", "entities": ["&ecy;"], "points": ["U+044D"], "names": ["CYRILLIC SMALL LETTER E"]}]}
 {"index": "U+044E", "entries": [{"text": "\u042e", "entities": ["&YUcy;"], "points": ["U+042E"], "names": ["CYRILLIC CAPITAL LETTER YU"]}, {"text": "\u044e", "entities": ["&yucy;"], "points": ["U+044E"], "names": ["CYRILLIC SMALL LETTER YU"]}]}
 {"index": "U+044F", "entries": [{"text": "\u042f", "entities": ["&YAcy;"], "points": ["U+042F"], "names": ["CYRILLIC CAPITAL LETTER YA"]}, {"text": "\u044f", "entities": ["&yacy;"], "points": ["U+044F"], "names": ["CYRILLIC SMALL LETTER YA"]}]}
+{"index": "U+2002", "entries": [{"text": "\u2002", "entities": ["&ensp;"], "points": ["U+2002"], "names": ["EN SPACE"]}]}
