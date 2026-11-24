@@ -122,3 +122,4 @@
 {"media_type": "text/richtext", "extensions": [".rtx"]}
 {"media_type": "text/rtf", "extensions": [".rtf"]}
 {"media_type": "text/tab-separated-values", "extensions": [".tsv"]}
+{"media_type": "text/vtt", "extensions": [".vtt"]}
