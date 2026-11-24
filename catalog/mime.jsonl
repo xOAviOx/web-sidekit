@@ -136,3 +136,4 @@
 {"media_type": "video/ogg", "extensions": [".ogv"]}
 {"media_type": "video/quicktime", "extensions": [".mov", ".qt"]}
 {"media_type": "video/vnd.avi", "extensions": [".avi"]}
+{"media_type": "video/webm", "extensions": [".webm"]}
