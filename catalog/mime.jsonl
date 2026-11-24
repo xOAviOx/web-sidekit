@@ -134,3 +134,4 @@
 {"media_type": "video/mp4", "extensions": [".mp4"]}
 {"media_type": "video/mpeg", "extensions": [".m1v", ".mpa", ".mpe", ".mpeg", ".mpg"]}
 {"media_type": "video/ogg", "extensions": [".ogv"]}
+{"media_type": "video/quicktime", "extensions": [".mov", ".qt"]}
