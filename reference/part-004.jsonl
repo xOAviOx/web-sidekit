@@ -25,3 +25,4 @@
 {"index": "U+02DC", "entries": [{"text": "\u02dc", "entities": ["&DiacriticalTilde;", "&tilde;"], "points": ["U+02DC"], "names": ["SMALL TILDE"]}]}
 {"index": "U+02DD", "entries": [{"text": "\u02dd", "entities": ["&DiacriticalDoubleAcute;", "&dblac;"], "points": ["U+02DD"], "names": ["DOUBLE ACUTE ACCENT"]}]}
 {"index": "U+0311", "entries": [{"text": "\u0311", "entities": ["&DownBreve;"], "points": ["U+0311"], "names": ["COMBINING INVERTED BREVE"]}]}
+{"index": "U+03B1", "entries": [{"text": "\u0391", "entities": ["&Alpha;"], "points": ["U+0391"], "names": ["GREEK CAPITAL LETTER ALPHA"]}, {"text": "\u03b1", "entities": ["&alpha;"], "points": ["U+03B1"], "names": ["GREEK SMALL LETTER ALPHA"]}]}
