@@ -139,3 +139,4 @@
 {"media_type": "video/webm", "extensions": [".webm"]}
 {"media_type": "video/x-m4v", "extensions": [".m4v"]}
 {"media_type": "video/x-ms-wmv", "extensions": [".wmv"]}
+{"media_type": "video/x-sgi-movie", "extensions": [".movie"]}
