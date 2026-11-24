@@ -26,3 +26,4 @@
 {"index": "U+02DD", "entries": [{"text": "\u02dd", "entities": ["&DiacriticalDoubleAcute;", "&dblac;"], "points": ["U+02DD"], "names": ["DOUBLE ACUTE ACCENT"]}]}
 {"index": "U+0311", "entries": [{"text": "\u0311", "entities": ["&DownBreve;"], "points": ["U+0311"], "names": ["COMBINING INVERTED BREVE"]}]}
 {"index": "U+03B1", "entries": [{"text": "\u0391", "entities": ["&Alpha;"], "points": ["U+0391"], "names": ["GREEK CAPITAL LETTER ALPHA"]}, {"text": "\u03b1", "entities": ["&alpha;"], "points": ["U+03B1"], "names": ["GREEK SMALL LETTER ALPHA"]}]}
+{"index": "U+03B2", "entries": [{"text": "\u0392", "entities": ["&Beta;"], "points": ["U+0392"], "names": ["GREEK CAPITAL LETTER BETA"]}, {"text": "\u03b2", "entities": ["&beta;"], "points": ["U+03B2"], "names": ["GREEK SMALL LETTER BETA"]}]}
