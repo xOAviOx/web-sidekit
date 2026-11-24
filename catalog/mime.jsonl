@@ -127,3 +127,4 @@
 {"media_type": "text/x-rst", "extensions": [".rst"]}
 {"media_type": "text/x-setext", "extensions": [".etx"]}
 {"media_type": "text/x-sgml", "extensions": [".sgm", ".sgml"]}
+{"media_type": "text/x-vcard", "extensions": [".vcf"]}
