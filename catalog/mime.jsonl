@@ -114,3 +114,4 @@
 {"media_type": "model/stl", "extensions": [".stl"]}
 {"media_type": "text/css", "extensions": [".css"]}
 {"media_type": "text/csv", "extensions": [".csv"]}
+{"media_type": "text/html", "extensions": [".htm", ".html"]}
