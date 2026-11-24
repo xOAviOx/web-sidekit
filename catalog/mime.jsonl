@@ -101,3 +101,4 @@
 {"media_type": "image/wmf", "extensions": [".wmf"]}
 {"media_type": "image/x-cmu-raster", "extensions": [".ras"]}
 {"media_type": "image/x-portable-anymap", "extensions": [".pnm"]}
+{"media_type": "image/x-portable-bitmap", "extensions": [".pbm"]}
