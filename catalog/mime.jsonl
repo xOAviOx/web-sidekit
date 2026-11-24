@@ -131,3 +131,4 @@
 {"media_type": "text/xml", "extensions": [".xml"]}
 {"media_type": "video/matroska", "extensions": [".mkv"]}
 {"media_type": "video/matroska-3d", "extensions": [".mk3d"]}
+{"media_type": "video/mp4", "extensions": [".mp4"]}
