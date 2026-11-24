@@ -92,3 +92,4 @@
 {"media_type": "image/jpm", "extensions": [".jpm"]}
 {"media_type": "image/jpx", "extensions": [".jpx"]}
 {"media_type": "image/png", "extensions": [".png"]}
+{"media_type": "image/svg+xml", "extensions": [".svg"]}
