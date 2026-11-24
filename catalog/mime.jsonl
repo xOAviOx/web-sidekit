@@ -123,3 +123,4 @@
 {"media_type": "text/rtf", "extensions": [".rtf"]}
 {"media_type": "text/tab-separated-values", "extensions": [".tsv"]}
 {"media_type": "text/vtt", "extensions": [".vtt"]}
+{"media_type": "text/x-python", "extensions": [".py"]}
