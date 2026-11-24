@@ -98,3 +98,4 @@
 {"media_type": "image/tiff-fx", "extensions": [".tfx"]}
 {"media_type": "image/vnd.microsoft.icon", "extensions": [".ico"]}
 {"media_type": "image/webp", "extensions": [".webp"]}
+{"media_type": "image/wmf", "extensions": [".wmf"]}
