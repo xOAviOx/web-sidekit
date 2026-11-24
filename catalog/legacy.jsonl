@@ -26,3 +26,4 @@
 {"alias": "&Oslash", "text": "\u00d8", "canonical": "&Oslash;"}
 {"alias": "&Otilde", "text": "\u00d5", "canonical": "&Otilde;"}
 {"alias": "&Ouml", "text": "\u00d6", "canonical": "&Ouml;"}
+{"alias": "&QUOT", "text": "\"", "canonical": "&QUOT;"}
