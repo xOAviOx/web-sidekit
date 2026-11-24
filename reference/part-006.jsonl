@@ -5,3 +5,4 @@
 {"index": "U+2008", "entries": [{"text": "\u2008", "entities": ["&puncsp;"], "points": ["U+2008"], "names": ["PUNCTUATION SPACE"]}]}
 {"index": "U+2009", "entries": [{"text": "\u2009", "entities": ["&ThinSpace;", "&thinsp;"], "points": ["U+2009"], "names": ["THIN SPACE"]}]}
 {"index": "U+200A", "entries": [{"text": "\u200a", "entities": ["&VeryThinSpace;", "&hairsp;"], "points": ["U+200A"], "names": ["HAIR SPACE"]}]}
+{"index": "U+200B", "entries": [{"text": "\u200b", "entities": ["&NegativeMediumSpace;", "&NegativeThickSpace;", "&NegativeThinSpace;", "&NegativeVeryThinSpace;", "&ZeroWidthSpace;"], "points": ["U+200B"], "names": ["ZERO WIDTH SPACE"]}]}
