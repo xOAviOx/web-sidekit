@@ -99,3 +99,4 @@
 {"media_type": "image/vnd.microsoft.icon", "extensions": [".ico"]}
 {"media_type": "image/webp", "extensions": [".webp"]}
 {"media_type": "image/wmf", "extensions": [".wmf"]}
+{"media_type": "image/x-cmu-raster", "extensions": [".ras"]}
