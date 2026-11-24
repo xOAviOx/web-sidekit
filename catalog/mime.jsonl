@@ -110,3 +110,4 @@
 {"media_type": "image/x-xwindowdump", "extensions": [".xwd"]}
 {"media_type": "message/rfc822", "extensions": [".eml", ".mht", ".mhtml", ".nws"]}
 {"media_type": "model/gltf+json", "extensions": [".gltf"]}
+{"media_type": "model/gltf-binary", "extensions": [".glb"]}
