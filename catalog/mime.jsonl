@@ -108,3 +108,4 @@
 {"media_type": "image/x-xbitmap", "extensions": [".xbm"]}
 {"media_type": "image/x-xpixmap", "extensions": [".xpm"]}
 {"media_type": "image/x-xwindowdump", "extensions": [".xwd"]}
+{"media_type": "message/rfc822", "extensions": [".eml", ".mht", ".mhtml", ".nws"]}
