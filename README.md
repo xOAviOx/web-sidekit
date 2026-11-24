@@ -30,3 +30,4 @@ when the commits were created.
 | [query](guides/query.md) | Inspect a raw form query without a question mark |
 | [links](guides/links.md) | Resolve relative document links |
 | [slugs](guides/slugs.md) | Create readable page identifiers |
+| [escaping](guides/escaping.md) | Escape text for HTML and URLs |
