@@ -95,3 +95,4 @@
 {"media_type": "image/svg+xml", "extensions": [".svg"]}
 {"media_type": "image/t38", "extensions": [".t38"]}
 {"media_type": "image/tiff", "extensions": [".tif", ".tiff"]}
+{"media_type": "image/tiff-fx", "extensions": [".tfx"]}
