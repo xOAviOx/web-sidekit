@@ -7,3 +7,4 @@
 {"index": "U+200A", "entries": [{"text": "\u200a", "entities": ["&VeryThinSpace;", "&hairsp;"], "points": ["U+200A"], "names": ["HAIR SPACE"]}]}
 {"index": "U+200B", "entries": [{"text": "\u200b", "entities": ["&NegativeMediumSpace;", "&NegativeThickSpace;", "&NegativeThinSpace;", "&NegativeVeryThinSpace;", "&ZeroWidthSpace;"], "points": ["U+200B"], "names": ["ZERO WIDTH SPACE"]}]}
 {"index": "U+200C", "entries": [{"text": "\u200c", "entities": ["&zwnj;"], "points": ["U+200C"], "names": ["ZERO WIDTH NON-JOINER"]}]}
+{"index": "U+200D", "entries": [{"text": "\u200d", "entities": ["&zwj;"], "points": ["U+200D"], "names": ["ZERO WIDTH JOINER"]}]}
