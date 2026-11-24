@@ -21,3 +21,4 @@
 {"alias": "&LT", "text": "<", "canonical": "&LT;"}
 {"alias": "&Ntilde", "text": "\u00d1", "canonical": "&Ntilde;"}
 {"alias": "&Oacute", "text": "\u00d3", "canonical": "&Oacute;"}
+{"alias": "&Ocirc", "text": "\u00d4", "canonical": "&Ocirc;"}
