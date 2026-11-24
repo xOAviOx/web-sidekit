@@ -70,5 +70,13 @@
       "attribute": "A\nB\nC",
       "component": "A%0AB%0AC"
     }
+  },
+  "empty": {
+    "input": "",
+    "output": {
+      "content": "",
+      "attribute": "",
+      "component": ""
+    }
   }
 }
