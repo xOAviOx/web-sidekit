@@ -90,3 +90,4 @@
 {"media_type": "image/jp2", "extensions": [".jp2"]}
 {"media_type": "image/jpeg", "extensions": [".jpe", ".jpeg", ".jpg"]}
 {"media_type": "image/jpm", "extensions": [".jpm"]}
+{"media_type": "image/jpx", "extensions": [".jpx"]}
