@@ -36,3 +36,4 @@
 {"alias": "&Yacute", "text": "\u00dd", "canonical": "&Yacute;"}
 {"alias": "&aacute", "text": "\u00e1", "canonical": "&aacute;"}
 {"alias": "&acirc", "text": "\u00e2", "canonical": "&acirc;"}
+{"alias": "&acute", "text": "\u00b4", "canonical": "&acute;"}
