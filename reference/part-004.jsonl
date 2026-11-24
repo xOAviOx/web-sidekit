@@ -19,3 +19,4 @@
 {"index": "U+02C6", "entries": [{"text": "\u02c6", "entities": ["&circ;"], "points": ["U+02C6"], "names": ["MODIFIER LETTER CIRCUMFLEX ACCENT"]}]}
 {"index": "U+02C7", "entries": [{"text": "\u02c7", "entities": ["&Hacek;", "&caron;"], "points": ["U+02C7"], "names": ["CARON"]}]}
 {"index": "U+02D8", "entries": [{"text": "\u02d8", "entities": ["&Breve;", "&breve;"], "points": ["U+02D8"], "names": ["BREVE"]}]}
+{"index": "U+02D9", "entries": [{"text": "\u02d9", "entities": ["&DiacriticalDot;", "&dot;"], "points": ["U+02D9"], "names": ["DOT ABOVE"]}]}
