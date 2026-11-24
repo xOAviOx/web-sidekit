@@ -6,3 +6,4 @@
 {"alias": "&Aring", "text": "\u00c5", "canonical": "&Aring;"}
 {"alias": "&Atilde", "text": "\u00c3", "canonical": "&Atilde;"}
 {"alias": "&Auml", "text": "\u00c4", "canonical": "&Auml;"}
+{"alias": "&COPY", "text": "\u00a9", "canonical": "&COPY;"}
