@@ -104,3 +104,4 @@
 {"media_type": "image/x-portable-bitmap", "extensions": [".pbm"]}
 {"media_type": "image/x-portable-graymap", "extensions": [".pgm"]}
 {"media_type": "image/x-portable-pixmap", "extensions": [".ppm"]}
+{"media_type": "image/x-rgb", "extensions": [".rgb"]}
