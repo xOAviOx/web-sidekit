@@ -24,3 +24,4 @@
 {"index": "U+02DB", "entries": [{"text": "\u02db", "entities": ["&ogon;"], "points": ["U+02DB"], "names": ["OGONEK"]}]}
 {"index": "U+02DC", "entries": [{"text": "\u02dc", "entities": ["&DiacriticalTilde;", "&tilde;"], "points": ["U+02DC"], "names": ["SMALL TILDE"]}]}
 {"index": "U+02DD", "entries": [{"text": "\u02dd", "entities": ["&DiacriticalDoubleAcute;", "&dblac;"], "points": ["U+02DD"], "names": ["DOUBLE ACUTE ACCENT"]}]}
+{"index": "U+0311", "entries": [{"text": "\u0311", "entities": ["&DownBreve;"], "points": ["U+0311"], "names": ["COMBINING INVERTED BREVE"]}]}
