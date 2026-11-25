@@ -65,3 +65,4 @@
 {"alias": "&iexcl", "text": "\u00a1", "canonical": "&iexcl;"}
 {"alias": "&igrave", "text": "\u00ec", "canonical": "&igrave;"}
 {"alias": "&iquest", "text": "\u00bf", "canonical": "&iquest;"}
+{"alias": "&iuml", "text": "\u00ef", "canonical": "&iuml;"}
