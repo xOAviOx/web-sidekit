@@ -21,3 +21,4 @@
 {"index": "U+211C", "entries": [{"text": "\u211c", "entities": ["&Re;", "&Rfr;", "&real;", "&realpart;"], "points": ["U+211C"], "names": ["BLACK-LETTER CAPITAL R"]}]}
 {"index": "U+211D", "entries": [{"text": "\u211d", "entities": ["&Ropf;", "&reals;"], "points": ["U+211D"], "names": ["DOUBLE-STRUCK CAPITAL R"]}]}
 {"index": "U+211E", "entries": [{"text": "\u211e", "entities": ["&rx;"], "points": ["U+211E"], "names": ["PRESCRIPTION TAKE"]}]}
+{"index": "U+2122", "entries": [{"text": "\u2122", "entities": ["&TRADE;", "&trade;"], "points": ["U+2122"], "names": ["TRADE MARK SIGN"]}]}
