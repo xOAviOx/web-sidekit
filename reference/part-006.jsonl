@@ -35,3 +35,4 @@
 {"index": "U+2039", "entries": [{"text": "\u2039", "entities": ["&lsaquo;"], "points": ["U+2039"], "names": ["SINGLE LEFT-POINTING ANGLE QUOTATION MARK"]}]}
 {"index": "U+203A", "entries": [{"text": "\u203a", "entities": ["&rsaquo;"], "points": ["U+203A"], "names": ["SINGLE RIGHT-POINTING ANGLE QUOTATION MARK"]}]}
 {"index": "U+203E", "entries": [{"text": "\u203e", "entities": ["&OverBar;", "&oline;"], "points": ["U+203E"], "names": ["OVERLINE"]}]}
+{"index": "U+2041", "entries": [{"text": "\u2041", "entities": ["&caret;"], "points": ["U+2041"], "names": ["CARET INSERTION POINT"]}]}
