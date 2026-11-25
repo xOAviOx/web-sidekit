@@ -7,3 +7,4 @@
 {"index": "U+210D", "entries": [{"text": "\u210d", "entities": ["&Hopf;", "&quaternions;"], "points": ["U+210D"], "names": ["DOUBLE-STRUCK CAPITAL H"]}]}
 {"index": "U+210E", "entries": [{"text": "\u210e", "entities": ["&planckh;"], "points": ["U+210E"], "names": ["PLANCK CONSTANT"]}]}
 {"index": "U+210F", "entries": [{"text": "\u210f", "entities": ["&hbar;", "&hslash;", "&planck;", "&plankv;"], "points": ["U+210F"], "names": ["PLANCK CONSTANT OVER TWO PI"]}]}
+{"index": "U+2110", "entries": [{"text": "\u2110", "entities": ["&Iscr;", "&imagline;"], "points": ["U+2110"], "names": ["SCRIPT CAPITAL I"]}]}
