@@ -42,3 +42,4 @@
 {"index": "U+2057", "entries": [{"text": "\u2057", "entities": ["&qprime;"], "points": ["U+2057"], "names": ["QUADRUPLE PRIME"]}]}
 {"index": "U+205F", "entries": [{"text": "\u205f", "entities": ["&MediumSpace;"], "points": ["U+205F"], "names": ["MEDIUM MATHEMATICAL SPACE"]}]}
 {"index": "U+205F U+200A", "entries": [{"text": "\u205f\u200a", "entities": ["&ThickSpace;"], "points": ["U+205F", "U+200A"], "names": ["MEDIUM MATHEMATICAL SPACE", "HAIR SPACE"]}]}
+{"index": "U+2060", "entries": [{"text": "\u2060", "entities": ["&NoBreak;"], "points": ["U+2060"], "names": ["WORD JOINER"]}]}
