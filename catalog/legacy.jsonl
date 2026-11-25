@@ -97,3 +97,4 @@
 {"alias": "&thorn", "text": "\u00fe", "canonical": "&thorn;"}
 {"alias": "&times", "text": "\u00d7", "canonical": "&times;"}
 {"alias": "&uacute", "text": "\u00fa", "canonical": "&uacute;"}
+{"alias": "&ucirc", "text": "\u00fb", "canonical": "&ucirc;"}
