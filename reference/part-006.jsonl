@@ -27,3 +27,4 @@
 {"index": "U+2025", "entries": [{"text": "\u2025", "entities": ["&nldr;"], "points": ["U+2025"], "names": ["TWO DOT LEADER"]}]}
 {"index": "U+2026", "entries": [{"text": "\u2026", "entities": ["&hellip;", "&mldr;"], "points": ["U+2026"], "names": ["HORIZONTAL ELLIPSIS"]}]}
 {"index": "U+2030", "entries": [{"text": "\u2030", "entities": ["&permil;"], "points": ["U+2030"], "names": ["PER MILLE SIGN"]}]}
+{"index": "U+2031", "entries": [{"text": "\u2031", "entities": ["&pertenk;"], "points": ["U+2031"], "names": ["PER TEN THOUSAND SIGN"]}]}
