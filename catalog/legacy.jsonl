@@ -94,3 +94,4 @@
 {"alias": "&sup2", "text": "\u00b2", "canonical": "&sup2;"}
 {"alias": "&sup3", "text": "\u00b3", "canonical": "&sup3;"}
 {"alias": "&szlig", "text": "\u00df", "canonical": "&szlig;"}
+{"alias": "&thorn", "text": "\u00fe", "canonical": "&thorn;"}
