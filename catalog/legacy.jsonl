@@ -85,3 +85,4 @@
 {"alias": "&para", "text": "\u00b6", "canonical": "&para;"}
 {"alias": "&plusmn", "text": "\u00b1", "canonical": "&plusmn;"}
 {"alias": "&pound", "text": "\u00a3", "canonical": "&pound;"}
+{"alias": "&quot", "text": "\"", "canonical": "&quot;"}
