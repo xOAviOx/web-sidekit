@@ -73,3 +73,4 @@
 {"alias": "&middot", "text": "\u00b7", "canonical": "&middot;"}
 {"alias": "&nbsp", "text": "\u00a0", "canonical": "&nbsp;"}
 {"alias": "&not", "text": "\u00ac", "canonical": "&not;"}
+{"alias": "&ntilde", "text": "\u00f1", "canonical": "&ntilde;"}
