@@ -20,3 +20,4 @@
 {"index": "U+201A", "entries": [{"text": "\u201a", "entities": ["&lsquor;", "&sbquo;"], "points": ["U+201A"], "names": ["SINGLE LOW-9 QUOTATION MARK"]}]}
 {"index": "U+201C", "entries": [{"text": "\u201c", "entities": ["&OpenCurlyDoubleQuote;", "&ldquo;"], "points": ["U+201C"], "names": ["LEFT DOUBLE QUOTATION MARK"]}]}
 {"index": "U+201D", "entries": [{"text": "\u201d", "entities": ["&CloseCurlyDoubleQuote;", "&rdquo;", "&rdquor;"], "points": ["U+201D"], "names": ["RIGHT DOUBLE QUOTATION MARK"]}]}
+{"index": "U+201E", "entries": [{"text": "\u201e", "entities": ["&bdquo;", "&ldquor;"], "points": ["U+201E"], "names": ["DOUBLE LOW-9 QUOTATION MARK"]}]}
