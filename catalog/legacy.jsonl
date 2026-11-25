@@ -87,3 +87,4 @@
 {"alias": "&pound", "text": "\u00a3", "canonical": "&pound;"}
 {"alias": "&quot", "text": "\"", "canonical": "&quot;"}
 {"alias": "&raquo", "text": "\u00bb", "canonical": "&raquo;"}
+{"alias": "&reg", "text": "\u00ae", "canonical": "&reg;"}
