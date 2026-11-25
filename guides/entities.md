@@ -1,0 +1,15 @@
+# Explain encoded HTML snippets
+
+[All projects](../README.md) · [Source](../tools/entities.py) · [Tests](../tests/test_entities.py)
+
+## `decode`
+
+Decode HTML character references once.
+
+```sh
+python3 run.py entities decode '"&lt;em&gt;Hi&lt;/em&gt;"'
+```
+
+```json
+"<em>Hi</em>"
+```

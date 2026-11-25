@@ -31,3 +31,4 @@ when the commits were created.
 | [links](guides/links.md) | Resolve relative document links |
 | [slugs](guides/slugs.md) | Create readable page identifiers |
 | [escaping](guides/escaping.md) | Escape text for HTML and URLs |
+| [entities](guides/entities.md) | Explain encoded HTML snippets |
