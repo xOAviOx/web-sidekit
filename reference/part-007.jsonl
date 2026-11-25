@@ -18,3 +18,4 @@
 {"index": "U+2119", "entries": [{"text": "\u2119", "entities": ["&Popf;", "&primes;"], "points": ["U+2119"], "names": ["DOUBLE-STRUCK CAPITAL P"]}]}
 {"index": "U+211A", "entries": [{"text": "\u211a", "entities": ["&Qopf;", "&rationals;"], "points": ["U+211A"], "names": ["DOUBLE-STRUCK CAPITAL Q"]}]}
 {"index": "U+211B", "entries": [{"text": "\u211b", "entities": ["&Rscr;", "&realine;"], "points": ["U+211B"], "names": ["SCRIPT CAPITAL R"]}]}
+{"index": "U+211C", "entries": [{"text": "\u211c", "entities": ["&Re;", "&Rfr;", "&real;", "&realpart;"], "points": ["U+211C"], "names": ["BLACK-LETTER CAPITAL R"]}]}
