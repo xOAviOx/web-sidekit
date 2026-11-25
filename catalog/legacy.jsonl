@@ -62,3 +62,4 @@
 {"alias": "&gt", "text": ">", "canonical": "&gt;"}
 {"alias": "&iacute", "text": "\u00ed", "canonical": "&iacute;"}
 {"alias": "&icirc", "text": "\u00ee", "canonical": "&icirc;"}
+{"alias": "&iexcl", "text": "\u00a1", "canonical": "&iexcl;"}
