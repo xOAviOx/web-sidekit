@@ -25,3 +25,15 @@ python3 run.py entities references '"&lt;em&gt;Hi&lt;/em&gt;"'
 ```json
 ["&lt;", "&gt;", "&lt;", "&gt;"]
 ```
+
+## `frequency`
+
+Count references by spelling.
+
+```sh
+python3 run.py entities frequency '"&lt;em&gt;Hi&lt;/em&gt;"'
+```
+
+```json
+{"&lt;": 2, "&gt;": 2}
+```
