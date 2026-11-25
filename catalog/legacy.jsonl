@@ -89,3 +89,4 @@
 {"alias": "&raquo", "text": "\u00bb", "canonical": "&raquo;"}
 {"alias": "&reg", "text": "\u00ae", "canonical": "&reg;"}
 {"alias": "&sect", "text": "\u00a7", "canonical": "&sect;"}
+{"alias": "&shy", "text": "\u00ad", "canonical": "&shy;"}
