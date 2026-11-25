@@ -11,3 +11,4 @@
 {"index": "U+200E", "entries": [{"text": "\u200e", "entities": ["&lrm;"], "points": ["U+200E"], "names": ["LEFT-TO-RIGHT MARK"]}]}
 {"index": "U+200F", "entries": [{"text": "\u200f", "entities": ["&rlm;"], "points": ["U+200F"], "names": ["RIGHT-TO-LEFT MARK"]}]}
 {"index": "U+2010", "entries": [{"text": "\u2010", "entities": ["&dash;", "&hyphen;"], "points": ["U+2010"], "names": ["HYPHEN"]}]}
+{"index": "U+2013", "entries": [{"text": "\u2013", "entities": ["&ndash;"], "points": ["U+2013"], "names": ["EN DASH"]}]}
