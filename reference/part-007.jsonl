@@ -13,3 +13,4 @@
 {"index": "U+2113", "entries": [{"text": "\u2113", "entities": ["&ell;"], "points": ["U+2113"], "names": ["SCRIPT SMALL L"]}]}
 {"index": "U+2115", "entries": [{"text": "\u2115", "entities": ["&Nopf;", "&naturals;"], "points": ["U+2115"], "names": ["DOUBLE-STRUCK CAPITAL N"]}]}
 {"index": "U+2116", "entries": [{"text": "\u2116", "entities": ["&numero;"], "points": ["U+2116"], "names": ["NUMERO SIGN"]}]}
+{"index": "U+2117", "entries": [{"text": "\u2117", "entities": ["&copysr;"], "points": ["U+2117"], "names": ["SOUND RECORDING COPYRIGHT"]}]}
