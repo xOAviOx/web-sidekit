@@ -50,3 +50,4 @@
 {"alias": "&copy", "text": "\u00a9", "canonical": "&copy;"}
 {"alias": "&curren", "text": "\u00a4", "canonical": "&curren;"}
 {"alias": "&deg", "text": "\u00b0", "canonical": "&deg;"}
+{"alias": "&divide", "text": "\u00f7", "canonical": "&divide;"}
