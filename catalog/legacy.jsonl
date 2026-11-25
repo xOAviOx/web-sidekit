@@ -77,3 +77,4 @@
 {"alias": "&oacute", "text": "\u00f3", "canonical": "&oacute;"}
 {"alias": "&ocirc", "text": "\u00f4", "canonical": "&ocirc;"}
 {"alias": "&ograve", "text": "\u00f2", "canonical": "&ograve;"}
+{"alias": "&ordf", "text": "\u00aa", "canonical": "&ordf;"}
