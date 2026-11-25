@@ -6,3 +6,4 @@
 {"index": "U+210C", "entries": [{"text": "\u210c", "entities": ["&Hfr;", "&Poincareplane;"], "points": ["U+210C"], "names": ["BLACK-LETTER CAPITAL H"]}]}
 {"index": "U+210D", "entries": [{"text": "\u210d", "entities": ["&Hopf;", "&quaternions;"], "points": ["U+210D"], "names": ["DOUBLE-STRUCK CAPITAL H"]}]}
 {"index": "U+210E", "entries": [{"text": "\u210e", "entities": ["&planckh;"], "points": ["U+210E"], "names": ["PLANCK CONSTANT"]}]}
+{"index": "U+210F", "entries": [{"text": "\u210f", "entities": ["&hbar;", "&hslash;", "&planck;", "&plankv;"], "points": ["U+210F"], "names": ["PLANCK CONSTANT OVER TWO PI"]}]}
