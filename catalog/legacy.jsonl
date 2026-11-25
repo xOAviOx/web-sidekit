@@ -56,3 +56,4 @@
 {"alias": "&egrave", "text": "\u00e8", "canonical": "&egrave;"}
 {"alias": "&eth", "text": "\u00f0", "canonical": "&eth;"}
 {"alias": "&euml", "text": "\u00eb", "canonical": "&euml;"}
+{"alias": "&frac12", "text": "\u00bd", "canonical": "&frac12;"}
