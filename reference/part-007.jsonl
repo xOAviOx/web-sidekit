@@ -10,3 +10,4 @@
 {"index": "U+2110", "entries": [{"text": "\u2110", "entities": ["&Iscr;", "&imagline;"], "points": ["U+2110"], "names": ["SCRIPT CAPITAL I"]}]}
 {"index": "U+2111", "entries": [{"text": "\u2111", "entities": ["&Ifr;", "&Im;", "&image;", "&imagpart;"], "points": ["U+2111"], "names": ["BLACK-LETTER CAPITAL I"]}]}
 {"index": "U+2112", "entries": [{"text": "\u2112", "entities": ["&Laplacetrf;", "&Lscr;", "&lagran;"], "points": ["U+2112"], "names": ["SCRIPT CAPITAL L"]}]}
+{"index": "U+2113", "entries": [{"text": "\u2113", "entities": ["&ell;"], "points": ["U+2113"], "names": ["SCRIPT SMALL L"]}]}
