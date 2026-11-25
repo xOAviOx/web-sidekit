@@ -69,3 +69,4 @@
 {"alias": "&laquo", "text": "\u00ab", "canonical": "&laquo;"}
 {"alias": "&lt", "text": "<", "canonical": "&lt;"}
 {"alias": "&macr", "text": "\u00af", "canonical": "&macr;"}
+{"alias": "&micro", "text": "\u00b5", "canonical": "&micro;"}
