@@ -1,3 +1,4 @@
 {"index": "U+20DC", "entries": [{"text": "\u20dc", "entities": ["&DotDot;"], "points": ["U+20DC"], "names": ["COMBINING FOUR DOTS ABOVE"]}]}
 {"index": "U+2102", "entries": [{"text": "\u2102", "entities": ["&Copf;", "&complexes;"], "points": ["U+2102"], "names": ["DOUBLE-STRUCK CAPITAL C"]}]}
 {"index": "U+2105", "entries": [{"text": "\u2105", "entities": ["&incare;"], "points": ["U+2105"], "names": ["CARE OF"]}]}
+{"index": "U+210A", "entries": [{"text": "\u210a", "entities": ["&gscr;"], "points": ["U+210A"], "names": ["SCRIPT SMALL G"]}]}
