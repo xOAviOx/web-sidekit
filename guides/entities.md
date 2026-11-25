@@ -13,3 +13,15 @@ python3 run.py entities decode '"&lt;em&gt;Hi&lt;/em&gt;"'
 ```json
 "<em>Hi</em>"
 ```
+
+## `references`
+
+List semicolon terminated entity spellings.
+
+```sh
+python3 run.py entities references '"&lt;em&gt;Hi&lt;/em&gt;"'
+```
+
+```json
+["&lt;", "&gt;", "&lt;", "&gt;"]
+```
