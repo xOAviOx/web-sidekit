@@ -80,3 +80,4 @@
 {"alias": "&ordf", "text": "\u00aa", "canonical": "&ordf;"}
 {"alias": "&ordm", "text": "\u00ba", "canonical": "&ordm;"}
 {"alias": "&oslash", "text": "\u00f8", "canonical": "&oslash;"}
+{"alias": "&otilde", "text": "\u00f5", "canonical": "&otilde;"}
