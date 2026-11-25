@@ -102,3 +102,4 @@
 {"alias": "&uml", "text": "\u00a8", "canonical": "&uml;"}
 {"alias": "&uuml", "text": "\u00fc", "canonical": "&uuml;"}
 {"alias": "&yacute", "text": "\u00fd", "canonical": "&yacute;"}
+{"alias": "&yen", "text": "\u00a5", "canonical": "&yen;"}
