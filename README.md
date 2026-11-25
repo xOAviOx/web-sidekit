@@ -57,6 +57,23 @@ spread across earlier calendar dates for the profile graph. These dates
 do not represent separate work sessions. The committer timestamps record
 the actual import date.
 
+## HTTP and encoding catalog
+
+Search the frozen Python 3.14 standard library tables for HTTP reason phrases,
+filename suffixes and legacy HTML references. The MIME table covers the
+built-in mappings before system overrides. Legacy references are
+case-sensitive. Prefer the semicolon-terminated spelling when writing HTML.
+
+```sh
+python3 catalog.py status 404
+python3 catalog.py mime .png
+python3 catalog.py legacy '&copy'
+```
+
+These records were generated from `http.HTTPStatus`, `mimetypes.types_map`
+and `html.entities.html5` under the [Python license](PYTHON-LICENSE).
+The same retrospective import convention applies to this catalog.
+
 ## History
 
 This collection was generated with Codex on December 17, 2026. Earlier Git author
