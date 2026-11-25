@@ -31,3 +31,4 @@
 {"index": "U+2032", "entries": [{"text": "\u2032", "entities": ["&prime;"], "points": ["U+2032"], "names": ["PRIME"]}]}
 {"index": "U+2033", "entries": [{"text": "\u2033", "entities": ["&Prime;"], "points": ["U+2033"], "names": ["DOUBLE PRIME"]}]}
 {"index": "U+2034", "entries": [{"text": "\u2034", "entities": ["&tprime;"], "points": ["U+2034"], "names": ["TRIPLE PRIME"]}]}
+{"index": "U+2035", "entries": [{"text": "\u2035", "entities": ["&backprime;", "&bprime;"], "points": ["U+2035"], "names": ["REVERSED PRIME"]}]}
