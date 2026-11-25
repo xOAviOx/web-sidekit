@@ -33,3 +33,4 @@
 {"index": "U+2034", "entries": [{"text": "\u2034", "entities": ["&tprime;"], "points": ["U+2034"], "names": ["TRIPLE PRIME"]}]}
 {"index": "U+2035", "entries": [{"text": "\u2035", "entities": ["&backprime;", "&bprime;"], "points": ["U+2035"], "names": ["REVERSED PRIME"]}]}
 {"index": "U+2039", "entries": [{"text": "\u2039", "entities": ["&lsaquo;"], "points": ["U+2039"], "names": ["SINGLE LEFT-POINTING ANGLE QUOTATION MARK"]}]}
+{"index": "U+203A", "entries": [{"text": "\u203a", "entities": ["&rsaquo;"], "points": ["U+203A"], "names": ["SINGLE RIGHT-POINTING ANGLE QUOTATION MARK"]}]}
