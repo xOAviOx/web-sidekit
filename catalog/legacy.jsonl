@@ -55,3 +55,4 @@
 {"alias": "&ecirc", "text": "\u00ea", "canonical": "&ecirc;"}
 {"alias": "&egrave", "text": "\u00e8", "canonical": "&egrave;"}
 {"alias": "&eth", "text": "\u00f0", "canonical": "&eth;"}
+{"alias": "&euml", "text": "\u00eb", "canonical": "&euml;"}
