@@ -49,3 +49,4 @@
 {"alias": "&cent", "text": "\u00a2", "canonical": "&cent;"}
 {"alias": "&copy", "text": "\u00a9", "canonical": "&copy;"}
 {"alias": "&curren", "text": "\u00a4", "canonical": "&curren;"}
+{"alias": "&deg", "text": "\u00b0", "canonical": "&deg;"}
