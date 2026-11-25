@@ -52,3 +52,4 @@
 {"alias": "&deg", "text": "\u00b0", "canonical": "&deg;"}
 {"alias": "&divide", "text": "\u00f7", "canonical": "&divide;"}
 {"alias": "&eacute", "text": "\u00e9", "canonical": "&eacute;"}
+{"alias": "&ecirc", "text": "\u00ea", "canonical": "&ecirc;"}
