@@ -13,3 +13,4 @@
 {"index": "U+2010", "entries": [{"text": "\u2010", "entities": ["&dash;", "&hyphen;"], "points": ["U+2010"], "names": ["HYPHEN"]}]}
 {"index": "U+2013", "entries": [{"text": "\u2013", "entities": ["&ndash;"], "points": ["U+2013"], "names": ["EN DASH"]}]}
 {"index": "U+2014", "entries": [{"text": "\u2014", "entities": ["&mdash;"], "points": ["U+2014"], "names": ["EM DASH"]}]}
+{"index": "U+2015", "entries": [{"text": "\u2015", "entities": ["&horbar;"], "points": ["U+2015"], "names": ["HORIZONTAL BAR"]}]}
