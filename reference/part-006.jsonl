@@ -46,3 +46,4 @@
 {"index": "U+2061", "entries": [{"text": "\u2061", "entities": ["&ApplyFunction;", "&af;"], "points": ["U+2061"], "names": ["FUNCTION APPLICATION"]}]}
 {"index": "U+2062", "entries": [{"text": "\u2062", "entities": ["&InvisibleTimes;", "&it;"], "points": ["U+2062"], "names": ["INVISIBLE TIMES"]}]}
 {"index": "U+2063", "entries": [{"text": "\u2063", "entities": ["&InvisibleComma;", "&ic;"], "points": ["U+2063"], "names": ["INVISIBLE SEPARATOR"]}]}
+{"index": "U+20AC", "entries": [{"text": "\u20ac", "entities": ["&euro;"], "points": ["U+20AC"], "names": ["EURO SIGN"]}]}
