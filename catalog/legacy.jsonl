@@ -58,3 +58,4 @@
 {"alias": "&euml", "text": "\u00eb", "canonical": "&euml;"}
 {"alias": "&frac12", "text": "\u00bd", "canonical": "&frac12;"}
 {"alias": "&frac14", "text": "\u00bc", "canonical": "&frac14;"}
+{"alias": "&frac34", "text": "\u00be", "canonical": "&frac34;"}
