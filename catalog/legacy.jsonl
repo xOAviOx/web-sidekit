@@ -67,3 +67,4 @@
 {"alias": "&iquest", "text": "\u00bf", "canonical": "&iquest;"}
 {"alias": "&iuml", "text": "\u00ef", "canonical": "&iuml;"}
 {"alias": "&laquo", "text": "\u00ab", "canonical": "&laquo;"}
+{"alias": "&lt", "text": "<", "canonical": "&lt;"}
