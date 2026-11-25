@@ -40,3 +40,4 @@
 {"index": "U+2044", "entries": [{"text": "\u2044", "entities": ["&frasl;"], "points": ["U+2044"], "names": ["FRACTION SLASH"]}]}
 {"index": "U+204F", "entries": [{"text": "\u204f", "entities": ["&bsemi;"], "points": ["U+204F"], "names": ["REVERSED SEMICOLON"]}]}
 {"index": "U+2057", "entries": [{"text": "\u2057", "entities": ["&qprime;"], "points": ["U+2057"], "names": ["QUADRUPLE PRIME"]}]}
+{"index": "U+205F", "entries": [{"text": "\u205f", "entities": ["&MediumSpace;"], "points": ["U+205F"], "names": ["MEDIUM MATHEMATICAL SPACE"]}]}
