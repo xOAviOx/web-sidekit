@@ -98,3 +98,4 @@
 {"alias": "&times", "text": "\u00d7", "canonical": "&times;"}
 {"alias": "&uacute", "text": "\u00fa", "canonical": "&uacute;"}
 {"alias": "&ucirc", "text": "\u00fb", "canonical": "&ucirc;"}
+{"alias": "&ugrave", "text": "\u00f9", "canonical": "&ugrave;"}
