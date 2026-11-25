@@ -47,3 +47,4 @@
 {"index": "U+2062", "entries": [{"text": "\u2062", "entities": ["&InvisibleTimes;", "&it;"], "points": ["U+2062"], "names": ["INVISIBLE TIMES"]}]}
 {"index": "U+2063", "entries": [{"text": "\u2063", "entities": ["&InvisibleComma;", "&ic;"], "points": ["U+2063"], "names": ["INVISIBLE SEPARATOR"]}]}
 {"index": "U+20AC", "entries": [{"text": "\u20ac", "entities": ["&euro;"], "points": ["U+20AC"], "names": ["EURO SIGN"]}]}
+{"index": "U+20DB", "entries": [{"text": "\u20db", "entities": ["&TripleDot;", "&tdot;"], "points": ["U+20DB"], "names": ["COMBINING THREE DOTS ABOVE"]}]}
