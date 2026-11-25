@@ -90,3 +90,4 @@
 {"alias": "&reg", "text": "\u00ae", "canonical": "&reg;"}
 {"alias": "&sect", "text": "\u00a7", "canonical": "&sect;"}
 {"alias": "&shy", "text": "\u00ad", "canonical": "&shy;"}
+{"alias": "&sup1", "text": "\u00b9", "canonical": "&sup1;"}
