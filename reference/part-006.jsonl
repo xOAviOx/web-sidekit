@@ -14,3 +14,4 @@
 {"index": "U+2013", "entries": [{"text": "\u2013", "entities": ["&ndash;"], "points": ["U+2013"], "names": ["EN DASH"]}]}
 {"index": "U+2014", "entries": [{"text": "\u2014", "entities": ["&mdash;"], "points": ["U+2014"], "names": ["EM DASH"]}]}
 {"index": "U+2015", "entries": [{"text": "\u2015", "entities": ["&horbar;"], "points": ["U+2015"], "names": ["HORIZONTAL BAR"]}]}
+{"index": "U+2016", "entries": [{"text": "\u2016", "entities": ["&Verbar;", "&Vert;"], "points": ["U+2016"], "names": ["DOUBLE VERTICAL LINE"]}]}
