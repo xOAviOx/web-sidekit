@@ -72,3 +72,4 @@
 {"alias": "&micro", "text": "\u00b5", "canonical": "&micro;"}
 {"alias": "&middot", "text": "\u00b7", "canonical": "&middot;"}
 {"alias": "&nbsp", "text": "\u00a0", "canonical": "&nbsp;"}
+{"alias": "&not", "text": "\u00ac", "canonical": "&not;"}
