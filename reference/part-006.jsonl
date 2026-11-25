@@ -23,3 +23,4 @@
 {"index": "U+201E", "entries": [{"text": "\u201e", "entities": ["&bdquo;", "&ldquor;"], "points": ["U+201E"], "names": ["DOUBLE LOW-9 QUOTATION MARK"]}]}
 {"index": "U+2020", "entries": [{"text": "\u2020", "entities": ["&dagger;"], "points": ["U+2020"], "names": ["DAGGER"]}]}
 {"index": "U+2021", "entries": [{"text": "\u2021", "entities": ["&Dagger;", "&ddagger;"], "points": ["U+2021"], "names": ["DOUBLE DAGGER"]}]}
+{"index": "U+2022", "entries": [{"text": "\u2022", "entities": ["&bull;", "&bullet;"], "points": ["U+2022"], "names": ["BULLET"]}]}
