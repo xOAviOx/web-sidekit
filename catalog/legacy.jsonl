@@ -82,3 +82,4 @@
 {"alias": "&oslash", "text": "\u00f8", "canonical": "&oslash;"}
 {"alias": "&otilde", "text": "\u00f5", "canonical": "&otilde;"}
 {"alias": "&ouml", "text": "\u00f6", "canonical": "&ouml;"}
+{"alias": "&para", "text": "\u00b6", "canonical": "&para;"}
