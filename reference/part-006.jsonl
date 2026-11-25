@@ -45,3 +45,4 @@
 {"index": "U+2060", "entries": [{"text": "\u2060", "entities": ["&NoBreak;"], "points": ["U+2060"], "names": ["WORD JOINER"]}]}
 {"index": "U+2061", "entries": [{"text": "\u2061", "entities": ["&ApplyFunction;", "&af;"], "points": ["U+2061"], "names": ["FUNCTION APPLICATION"]}]}
 {"index": "U+2062", "entries": [{"text": "\u2062", "entities": ["&InvisibleTimes;", "&it;"], "points": ["U+2062"], "names": ["INVISIBLE TIMES"]}]}
+{"index": "U+2063", "entries": [{"text": "\u2063", "entities": ["&InvisibleComma;", "&ic;"], "points": ["U+2063"], "names": ["INVISIBLE SEPARATOR"]}]}
