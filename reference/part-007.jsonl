@@ -12,3 +12,4 @@
 {"index": "U+2112", "entries": [{"text": "\u2112", "entities": ["&Laplacetrf;", "&Lscr;", "&lagran;"], "points": ["U+2112"], "names": ["SCRIPT CAPITAL L"]}]}
 {"index": "U+2113", "entries": [{"text": "\u2113", "entities": ["&ell;"], "points": ["U+2113"], "names": ["SCRIPT SMALL L"]}]}
 {"index": "U+2115", "entries": [{"text": "\u2115", "entities": ["&Nopf;", "&naturals;"], "points": ["U+2115"], "names": ["DOUBLE-STRUCK CAPITAL N"]}]}
+{"index": "U+2116", "entries": [{"text": "\u2116", "entities": ["&numero;"], "points": ["U+2116"], "names": ["NUMERO SIGN"]}]}
