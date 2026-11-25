@@ -99,3 +99,4 @@
 {"alias": "&uacute", "text": "\u00fa", "canonical": "&uacute;"}
 {"alias": "&ucirc", "text": "\u00fb", "canonical": "&ucirc;"}
 {"alias": "&ugrave", "text": "\u00f9", "canonical": "&ugrave;"}
+{"alias": "&uml", "text": "\u00a8", "canonical": "&uml;"}
