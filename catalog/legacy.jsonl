@@ -71,3 +71,4 @@
 {"alias": "&macr", "text": "\u00af", "canonical": "&macr;"}
 {"alias": "&micro", "text": "\u00b5", "canonical": "&micro;"}
 {"alias": "&middot", "text": "\u00b7", "canonical": "&middot;"}
+{"alias": "&nbsp", "text": "\u00a0", "canonical": "&nbsp;"}
