@@ -13,3 +13,15 @@ python3 run.py copy words '"Small pages load quickly."'
 ```json
 4
 ```
+
+## `seconds`
+
+Estimate reading seconds at 200 words per minute.
+
+```sh
+python3 run.py copy seconds '"Small pages load quickly."'
+```
+
+```json
+2
+```
