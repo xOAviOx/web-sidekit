@@ -14,5 +14,13 @@
       "seconds": 1,
       "bytes_utf8": 3
     }
+  },
+  "two": {
+    "input": "two words",
+    "output": {
+      "words": 2,
+      "seconds": 1,
+      "bytes_utf8": 9
+    }
   }
 }
