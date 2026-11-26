@@ -32,3 +32,4 @@ when the commits were created.
 | [slugs](guides/slugs.md) | Create readable page identifiers |
 | [escaping](guides/escaping.md) | Escape text for HTML and URLs |
 | [entities](guides/entities.md) | Explain encoded HTML snippets |
+| [copy](guides/copy.md) | Estimate space and reading effort for page copy |
