@@ -22,5 +22,13 @@
       "seconds": 1,
       "bytes_utf8": 9
     }
+  },
+  "repeated": {
+    "input": "a a a a",
+    "output": {
+      "words": 4,
+      "seconds": 2,
+      "bytes_utf8": 7
+    }
   }
 }
