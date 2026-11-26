@@ -6,5 +6,13 @@
       "seconds": 0,
       "bytes_utf8": 0
     }
+  },
+  "single": {
+    "input": "one",
+    "output": {
+      "words": 1,
+      "seconds": 1,
+      "bytes_utf8": 3
+    }
   }
 }
