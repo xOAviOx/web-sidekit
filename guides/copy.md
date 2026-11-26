@@ -25,3 +25,15 @@ python3 run.py copy seconds '"Small pages load quickly."'
 ```json
 2
 ```
+
+## `bytes_utf8`
+
+Measure uncompressed UTF8 bytes.
+
+```sh
+python3 run.py copy bytes_utf8 '"Small pages load quickly."'
+```
+
+```json
+25
+```
