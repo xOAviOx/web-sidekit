@@ -1,0 +1,10 @@
+{
+  "empty": {
+    "input": "",
+    "output": {
+      "words": 0,
+      "seconds": 0,
+      "bytes_utf8": 0
+    }
+  }
+}
