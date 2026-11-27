@@ -30,5 +30,13 @@
       "seconds": 2,
       "bytes_utf8": 7
     }
+  },
+  "punctuation": {
+    "input": "A, B! C?",
+    "output": {
+      "words": 3,
+      "seconds": 1,
+      "bytes_utf8": 8
+    }
   }
 }
