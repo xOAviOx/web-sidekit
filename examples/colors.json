@@ -181,5 +181,16 @@
       },
       "foreground": "black"
     }
+  },
+  "luminance-cool": {
+    "input": "#0099cc",
+    "output": {
+      "luminance": 0.27142098958042105,
+      "contrast": {
+        "black": 6.428,
+        "white": 3.267
+      },
+      "foreground": "black"
+    }
   }
 }
