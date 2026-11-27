@@ -14,5 +14,21 @@
       ],
       "inverse": "#ff00ff"
     }
+  },
+  "rgb-blue": {
+    "input": "#00f",
+    "output": {
+      "rgb": [
+        0,
+        0,
+        255
+      ],
+      "hsl": [
+        240.0,
+        100.0,
+        50.0
+      ],
+      "inverse": "#ffff00"
+    }
   }
 }
