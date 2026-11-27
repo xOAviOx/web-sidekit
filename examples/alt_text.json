@@ -38,5 +38,19 @@
       ],
       "filenames": []
     }
+  },
+  "filename": {
+    "input": [
+      {
+        "alt": "bird.jpg"
+      }
+    ],
+    "output": {
+      "missing": [],
+      "empty": [],
+      "filenames": [
+        0
+      ]
+    }
   }
 }
