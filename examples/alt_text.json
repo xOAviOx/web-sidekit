@@ -10,5 +10,19 @@
       "empty": [],
       "filenames": []
     }
+  },
+  "blank": {
+    "input": [
+      {
+        "alt": ""
+      }
+    ],
+    "output": {
+      "missing": [],
+      "empty": [
+        0
+      ],
+      "filenames": []
+    }
   }
 }
