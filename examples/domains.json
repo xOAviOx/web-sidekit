@@ -31,5 +31,19 @@
         "xn--caf-dma"
       ]
     }
+  },
+  "many": {
+    "input": "a.b.c.d.test",
+    "output": {
+      "ascii_host": "a.b.c.d.test",
+      "unicode_host": "a.b.c.d.test",
+      "labels": [
+        "test",
+        "d",
+        "c",
+        "b",
+        "a"
+      ]
+    }
   }
 }
