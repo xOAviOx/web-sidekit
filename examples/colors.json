@@ -148,5 +148,16 @@
       },
       "foreground": "black"
     }
+  },
+  "luminance-navy": {
+    "input": "#000080",
+    "output": {
+      "luminance": 0.015585128108223528,
+      "contrast": {
+        "black": 1.312,
+        "white": 16.01
+      },
+      "foreground": "white"
+    }
   }
 }
