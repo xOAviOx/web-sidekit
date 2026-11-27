@@ -6,5 +6,13 @@
       "references": [],
       "frequency": {}
     }
+  },
+  "simple": {
+    "input": "One",
+    "output": {
+      "decode": "One",
+      "references": [],
+      "frequency": {}
+    }
   }
 }
