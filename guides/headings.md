@@ -25,3 +25,15 @@ python3 run.py headings roots '[1,2,4,2]'
 ```json
 [0]
 ```
+
+## `outline`
+
+Render a plain text indent preview.
+
+```sh
+python3 run.py headings outline '[1,2,4,2]'
+```
+
+```json
+["h1", "  h2", "      h4", "  h2"]
+```
