@@ -76,5 +76,32 @@
         "--size-3: 1.9531rem;"
       ]
     }
+  },
+  "double": {
+    "input": {
+      "base": 12,
+      "ratio": 2,
+      "steps": 4
+    },
+    "output": {
+      "pixels": [
+        12,
+        24,
+        48,
+        96
+      ],
+      "rem": [
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "variables": [
+        "--size-0: 1rem;",
+        "--size-1: 2rem;",
+        "--size-2: 4rem;",
+        "--size-3: 8rem;"
+      ]
+    }
   }
 }
