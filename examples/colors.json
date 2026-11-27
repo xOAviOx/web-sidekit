@@ -192,5 +192,16 @@
       },
       "foreground": "black"
     }
+  },
+  "luminance-amber": {
+    "input": "#fa0",
+    "output": {
+      "luminance": 0.5000945081359864,
+      "contrast": {
+        "black": 11.002,
+        "white": 1.909
+      },
+      "foreground": "black"
+    }
   }
 }
