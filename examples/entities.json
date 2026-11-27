@@ -66,5 +66,13 @@
       "references": [],
       "frequency": {}
     }
+  },
+  "symbols": {
+    "input": "<tag> & >",
+    "output": {
+      "decode": "<tag> & >",
+      "references": [],
+      "frequency": {}
+    }
   }
 }
