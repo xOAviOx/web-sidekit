@@ -126,5 +126,16 @@
       ],
       "inverse": "#00ff00"
     }
+  },
+  "luminance-light": {
+    "input": "#eee",
+    "output": {
+      "luminance": 0.8549926081242338,
+      "contrast": {
+        "black": 18.1,
+        "white": 1.16
+      },
+      "foreground": "black"
+    }
   }
 }
