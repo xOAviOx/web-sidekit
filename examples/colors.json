@@ -170,5 +170,16 @@
       },
       "foreground": "black"
     }
+  },
+  "luminance-warm": {
+    "input": "#ffe0ca",
+    "output": {
+      "luminance": 0.7883557709776612,
+      "contrast": {
+        "black": 16.767,
+        "white": 1.252
+      },
+      "foreground": "black"
+    }
   }
 }
