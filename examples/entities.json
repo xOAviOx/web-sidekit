@@ -58,5 +58,13 @@
       "references": [],
       "frequency": {}
     }
+  },
+  "spaces": {
+    "input": " a   b ",
+    "output": {
+      "decode": " a   b ",
+      "references": [],
+      "frequency": {}
+    }
   }
 }
