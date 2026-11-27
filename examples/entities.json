@@ -50,5 +50,13 @@
       "references": [],
       "frequency": {}
     }
+  },
+  "unicode": {
+    "input": "École 東京",
+    "output": {
+      "decode": "École 東京",
+      "references": [],
+      "frequency": {}
+    }
   }
 }
