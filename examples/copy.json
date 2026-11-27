@@ -62,5 +62,13 @@
       "seconds": 1,
       "bytes_utf8": 14
     }
+  },
+  "unicode": {
+    "input": "東京 大阪 京都",
+    "output": {
+      "words": 3,
+      "seconds": 1,
+      "bytes_utf8": 20
+    }
   }
 }
