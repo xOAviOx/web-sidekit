@@ -43,5 +43,24 @@
       "similarity": 0.0,
       "added": []
     }
+  },
+  "duplicate": {
+    "input": [
+      "x",
+      "x\nx"
+    ],
+    "output": {
+      "changes": [
+        "--- before",
+        "+++ after",
+        "@@ -1 +1,2 @@",
+        " x",
+        "+x"
+      ],
+      "similarity": 0.6666666666666666,
+      "added": [
+        "x"
+      ]
+    }
   }
 }
