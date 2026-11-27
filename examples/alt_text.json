@@ -66,5 +66,17 @@
         0
       ]
     }
+  },
+  "descriptive": {
+    "input": [
+      {
+        "alt": "A bird flying"
+      }
+    ],
+    "output": {
+      "missing": [],
+      "empty": [],
+      "filenames": []
+    }
   }
 }
