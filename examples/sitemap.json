@@ -44,5 +44,19 @@
         "<url><loc>https://x.test/?a=1&amp;b=2</loc></url>"
       ]
     }
+  },
+  "encoded": {
+    "input": [
+      "https://x.test/a%20b"
+    ],
+    "output": {
+      "unique": [
+        "https://x.test/a%20b"
+      ],
+      "invalid": [],
+      "entries": [
+        "<url><loc>https://x.test/a%20b</loc></url>"
+      ]
+    }
   }
 }
