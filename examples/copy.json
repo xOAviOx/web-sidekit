@@ -38,5 +38,13 @@
       "seconds": 1,
       "bytes_utf8": 8
     }
+  },
+  "multiline": {
+    "input": "New\nYork City",
+    "output": {
+      "words": 3,
+      "seconds": 1,
+      "bytes_utf8": 13
+    }
   }
 }
