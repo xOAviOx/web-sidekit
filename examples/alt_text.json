@@ -78,5 +78,17 @@
       "empty": [],
       "filenames": []
     }
+  },
+  "unicode": {
+    "input": [
+      {
+        "alt": "京都"
+      }
+    ],
+    "output": {
+      "missing": [],
+      "empty": [],
+      "filenames": []
+    }
   }
 }
