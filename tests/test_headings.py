@@ -7,3 +7,7 @@ class TestHeadings(unittest.TestCase):
     def test_skips(self):
         result = headings.skips([1, 3, 2, 1])
         self.assertEqual(result, [1])
+
+    def test_roots(self):
+        result = headings.roots([1, 3, 2, 1])
+        self.assertEqual(result, [0, 3])
