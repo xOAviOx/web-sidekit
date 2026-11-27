@@ -54,5 +54,13 @@
       "seconds": 1,
       "bytes_utf8": 13
     }
+  },
+  "identifiers": {
+    "input": "foo_bar x-2 42",
+    "output": {
+      "words": 3,
+      "seconds": 1,
+      "bytes_utf8": 14
+    }
   }
 }
