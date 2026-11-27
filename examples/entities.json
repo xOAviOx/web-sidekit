@@ -82,5 +82,13 @@
       "references": [],
       "frequency": {}
     }
+  },
+  "multiline": {
+    "input": "A\nB\nC",
+    "output": {
+      "decode": "A\nB\nC",
+      "references": [],
+      "frequency": {}
+    }
   }
 }
