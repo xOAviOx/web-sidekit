@@ -90,5 +90,28 @@
       "empty": [],
       "filenames": []
     }
+  },
+  "multiple": {
+    "input": [
+      {
+        "alt": ""
+      },
+      {
+        "alt": "a.avif"
+      },
+      {
+        "alt": "b.svg"
+      }
+    ],
+    "output": {
+      "missing": [],
+      "empty": [
+        0
+      ],
+      "filenames": [
+        1,
+        2
+      ]
+    }
   }
 }
