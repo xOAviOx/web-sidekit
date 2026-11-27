@@ -6,5 +6,13 @@
       "encoded": "data:text/plain;charset=utf-8;base64,YQpi",
       "shortest": "data:text/plain;charset=utf-8,a%0Ab"
     }
+  },
+  "emoji": {
+    "input": "🌍",
+    "output": {
+      "percent": "data:text/plain;charset=utf-8,%F0%9F%8C%8D",
+      "encoded": "data:text/plain;charset=utf-8;base64,8J+MjQ==",
+      "shortest": "data:text/plain;charset=utf-8,%F0%9F%8C%8D"
+    }
   }
 }
