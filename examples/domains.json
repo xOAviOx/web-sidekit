@@ -20,5 +20,16 @@
         "x"
       ]
     }
+  },
+  "international": {
+    "input": "café.test",
+    "output": {
+      "ascii_host": "xn--caf-dma.test",
+      "unicode_host": "café.test",
+      "labels": [
+        "test",
+        "xn--caf-dma"
+      ]
+    }
   }
 }
