@@ -42,5 +42,13 @@
         "&#x1F600;": 1
       }
     }
+  },
+  "punctuation": {
+    "input": "Hi!! A_B C-D",
+    "output": {
+      "decode": "Hi!! A_B C-D",
+      "references": [],
+      "frequency": {}
+    }
   }
 }
