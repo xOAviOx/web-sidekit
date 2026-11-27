@@ -22,5 +22,25 @@
       "references": [],
       "frequency": {}
     }
+  },
+  "entities": {
+    "input": "&lt;A&gt; &copy; &#38; &#x1F600;",
+    "output": {
+      "decode": "<A> © & 😀",
+      "references": [
+        "&lt;",
+        "&gt;",
+        "&copy;",
+        "&#38;",
+        "&#x1F600;"
+      ],
+      "frequency": {
+        "&lt;": 1,
+        "&gt;": 1,
+        "&copy;": 1,
+        "&#38;": 1,
+        "&#x1F600;": 1
+      }
+    }
   }
 }
