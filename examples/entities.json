@@ -74,5 +74,13 @@
       "references": [],
       "frequency": {}
     }
+  },
+  "path": {
+    "input": "a/b?x=y",
+    "output": {
+      "decode": "a/b?x=y",
+      "references": [],
+      "frequency": {}
+    }
   }
 }
