@@ -214,5 +214,16 @@
       },
       "foreground": "white"
     }
+  },
+  "luminance-threshold": {
+    "input": "#757575",
+    "output": {
+      "luminance": 0.17788841598362912,
+      "contrast": {
+        "black": 4.558,
+        "white": 4.608
+      },
+      "foreground": "white"
+    }
   }
 }
