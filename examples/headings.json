@@ -6,5 +6,19 @@
       "roots": [],
       "outline": []
     }
+  },
+  "single": {
+    "input": [
+      1
+    ],
+    "output": {
+      "skips": [],
+      "roots": [
+        0
+      ],
+      "outline": [
+        "h1"
+      ]
+    }
   }
 }
