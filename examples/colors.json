@@ -137,5 +137,16 @@
       },
       "foreground": "black"
     }
+  },
+  "luminance-red": {
+    "input": "#f00",
+    "output": {
+      "luminance": 0.2126,
+      "contrast": {
+        "black": 5.252,
+        "white": 3.998
+      },
+      "foreground": "black"
+    }
   }
 }
