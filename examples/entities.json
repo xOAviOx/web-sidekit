@@ -14,5 +14,13 @@
       "references": [],
       "frequency": {}
     }
+  },
+  "quotes": {
+    "input": "\"Hi\" & 'Bye'",
+    "output": {
+      "decode": "\"Hi\" & 'Bye'",
+      "references": [],
+      "frequency": {}
+    }
   }
 }
