@@ -113,5 +113,25 @@
         2
       ]
     }
+  },
+  "mixed": {
+    "input": [
+      {
+        "alt": "Logo"
+      },
+      {},
+      {
+        "alt": ""
+      }
+    ],
+    "output": {
+      "missing": [
+        1
+      ],
+      "empty": [
+        2
+      ],
+      "filenames": []
+    }
   }
 }
