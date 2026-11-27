@@ -27,5 +27,21 @@
       "similarity": 1.0,
       "added": []
     }
+  },
+  "delete": {
+    "input": [
+      "a",
+      ""
+    ],
+    "output": {
+      "changes": [
+        "--- before",
+        "+++ after",
+        "@@ -1 +0,0 @@",
+        "-a"
+      ],
+      "similarity": 0.0,
+      "added": []
+    }
   }
 }
