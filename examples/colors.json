@@ -159,5 +159,16 @@
       },
       "foreground": "white"
     }
+  },
+  "luminance-midpoint": {
+    "input": "#808080",
+    "output": {
+      "luminance": 0.21586050011389926,
+      "contrast": {
+        "black": 5.317,
+        "white": 3.949
+      },
+      "foreground": "black"
+    }
   }
 }
