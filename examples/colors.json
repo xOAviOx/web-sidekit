@@ -203,5 +203,16 @@
       },
       "foreground": "black"
     }
+  },
+  "luminance-slate": {
+    "input": "#475569",
+    "output": {
+      "luminance": 0.08856513121176422,
+      "contrast": {
+        "black": 2.771,
+        "white": 7.578
+      },
+      "foreground": "white"
+    }
   }
 }
