@@ -13,3 +13,15 @@ python3 run.py alt_text missing '[{"src":"x.png"},{"alt":"logo"},{"alt":""}]'
 ```json
 [0]
 ```
+
+## `empty`
+
+Locate intentionally blank or whitespace only alternatives.
+
+```sh
+python3 run.py alt_text empty '[{"src":"x.png"},{"alt":"logo"},{"alt":""}]'
+```
+
+```json
+[2]
+```
