@@ -25,3 +25,15 @@ python3 run.py alt_text empty '[{"src":"x.png"},{"alt":"logo"},{"alt":""}]'
 ```json
 [2]
 ```
+
+## `filenames`
+
+Flag alternative text ending in an image extension.
+
+```sh
+python3 run.py alt_text filenames '[{"src":"x.png"},{"alt":"logo"},{"alt":""}]'
+```
+
+```json
+[]
+```
