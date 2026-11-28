@@ -11,3 +11,7 @@ class TestAltText(unittest.TestCase):
     def test_empty(self):
         result = alt_text.empty([{}, {"alt": "cat.jpg"}, {"alt": ""}])
         self.assertEqual(result, [2])
+
+    def test_filenames(self):
+        result = alt_text.filenames([{}, {"alt": "cat.jpg"}, {"alt": ""}])
+        self.assertEqual(result, [1])
