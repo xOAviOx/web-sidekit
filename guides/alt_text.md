@@ -1,0 +1,15 @@
+# Review image alternative text fields
+
+[All projects](../README.md) · [Source](../tools/alt_text.py) · [Tests](../tests/test_alt_text.py)
+
+## `missing`
+
+Locate images without an alt key.
+
+```sh
+python3 run.py alt_text missing '[{"src":"x.png"},{"alt":"logo"},{"alt":""}]'
+```
+
+```json
+[0]
+```

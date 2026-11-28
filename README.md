@@ -34,3 +34,4 @@ when the commits were created.
 | [entities](guides/entities.md) | Explain encoded HTML snippets |
 | [copy](guides/copy.md) | Estimate space and reading effort for page copy |
 | [headings](guides/headings.md) | Audit ordered heading levels |
+| [alt_text](guides/alt_text.md) | Review image alternative text fields |
