@@ -28,3 +28,4 @@
 {"index": "U+21A6", "entries": [{"text": "\u21a6", "entities": ["&RightTeeArrow;", "&map;", "&mapsto;"], "points": ["U+21A6"], "names": ["RIGHTWARDS ARROW FROM BAR"]}]}
 {"index": "U+21A7", "entries": [{"text": "\u21a7", "entities": ["&DownTeeArrow;", "&mapstodown;"], "points": ["U+21A7"], "names": ["DOWNWARDS ARROW FROM BAR"]}]}
 {"index": "U+21A9", "entries": [{"text": "\u21a9", "entities": ["&hookleftarrow;", "&larrhk;"], "points": ["U+21A9"], "names": ["LEFTWARDS ARROW WITH HOOK"]}]}
+{"index": "U+21AA", "entries": [{"text": "\u21aa", "entities": ["&hookrightarrow;", "&rarrhk;"], "points": ["U+21AA"], "names": ["RIGHTWARDS ARROW WITH HOOK"]}]}
