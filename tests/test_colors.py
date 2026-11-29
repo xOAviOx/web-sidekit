@@ -11,3 +11,7 @@ class TestColors(unittest.TestCase):
     def test_hsl(self):
         result = colors.hsl("#f00")
         self.assertEqual(result, [0, 100, 50])
+
+    def test_inverse(self):
+        result = colors.inverse("#f00")
+        self.assertEqual(result, "#00ffff")
