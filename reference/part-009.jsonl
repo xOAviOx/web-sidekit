@@ -2,3 +2,4 @@
 {"index": "U+21C3", "entries": [{"text": "\u21c3", "entities": ["&LeftDownVector;", "&dharl;", "&downharpoonleft;"], "points": ["U+21C3"], "names": ["DOWNWARDS HARPOON WITH BARB LEFTWARDS"]}]}
 {"index": "U+21C4", "entries": [{"text": "\u21c4", "entities": ["&RightArrowLeftArrow;", "&rightleftarrows;", "&rlarr;"], "points": ["U+21C4"], "names": ["RIGHTWARDS ARROW OVER LEFTWARDS ARROW"]}]}
 {"index": "U+21C5", "entries": [{"text": "\u21c5", "entities": ["&UpArrowDownArrow;", "&udarr;"], "points": ["U+21C5"], "names": ["UPWARDS ARROW LEFTWARDS OF DOWNWARDS ARROW"]}]}
+{"index": "U+21C6", "entries": [{"text": "\u21c6", "entities": ["&LeftArrowRightArrow;", "&leftrightarrows;", "&lrarr;"], "points": ["U+21C6"], "names": ["LEFTWARDS ARROW OVER RIGHTWARDS ARROW"]}]}
