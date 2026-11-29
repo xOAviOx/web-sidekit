@@ -32,3 +32,4 @@
 {"index": "U+2130", "entries": [{"text": "\u2130", "entities": ["&Escr;", "&expectation;"], "points": ["U+2130"], "names": ["SCRIPT CAPITAL E"]}]}
 {"index": "U+2131", "entries": [{"text": "\u2131", "entities": ["&Fouriertrf;", "&Fscr;"], "points": ["U+2131"], "names": ["SCRIPT CAPITAL F"]}]}
 {"index": "U+2133", "entries": [{"text": "\u2133", "entities": ["&Mellintrf;", "&Mscr;", "&phmmat;"], "points": ["U+2133"], "names": ["SCRIPT CAPITAL M"]}]}
+{"index": "U+2134", "entries": [{"text": "\u2134", "entities": ["&order;", "&orderof;", "&oscr;"], "points": ["U+2134"], "names": ["SCRIPT SMALL O"]}]}
