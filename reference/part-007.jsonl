@@ -39,3 +39,4 @@
 {"index": "U+2138", "entries": [{"text": "\u2138", "entities": ["&daleth;"], "points": ["U+2138"], "names": ["DALET SYMBOL"]}]}
 {"index": "U+2145", "entries": [{"text": "\u2145", "entities": ["&CapitalDifferentialD;", "&DD;"], "points": ["U+2145"], "names": ["DOUBLE-STRUCK ITALIC CAPITAL D"]}]}
 {"index": "U+2146", "entries": [{"text": "\u2146", "entities": ["&DifferentialD;", "&dd;"], "points": ["U+2146"], "names": ["DOUBLE-STRUCK ITALIC SMALL D"]}]}
+{"index": "U+2147", "entries": [{"text": "\u2147", "entities": ["&ExponentialE;", "&ee;", "&exponentiale;"], "points": ["U+2147"], "names": ["DOUBLE-STRUCK ITALIC SMALL E"]}]}
