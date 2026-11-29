@@ -225,5 +225,21 @@
       },
       "foreground": "white"
     }
+  },
+  "rgb-black": {
+    "input": "#000",
+    "output": {
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "hsl": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inverse": "#ffffff"
+    }
   }
 }
