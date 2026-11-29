@@ -20,3 +20,4 @@
 {"index": "U+219E", "entries": [{"text": "\u219e", "entities": ["&Larr;", "&twoheadleftarrow;"], "points": ["U+219E"], "names": ["LEFTWARDS TWO HEADED ARROW"]}]}
 {"index": "U+219F", "entries": [{"text": "\u219f", "entities": ["&Uarr;"], "points": ["U+219F"], "names": ["UPWARDS TWO HEADED ARROW"]}]}
 {"index": "U+21A0", "entries": [{"text": "\u21a0", "entities": ["&Rarr;", "&twoheadrightarrow;"], "points": ["U+21A0"], "names": ["RIGHTWARDS TWO HEADED ARROW"]}]}
+{"index": "U+21A1", "entries": [{"text": "\u21a1", "entities": ["&Darr;"], "points": ["U+21A1"], "names": ["DOWNWARDS TWO HEADED ARROW"]}]}
