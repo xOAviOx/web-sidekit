@@ -7,3 +7,7 @@ class TestColors(unittest.TestCase):
     def test_rgb(self):
         result = colors.rgb("#f00")
         self.assertEqual(result, [255, 0, 0])
+
+    def test_hsl(self):
+        result = colors.hsl("#f00")
+        self.assertEqual(result, [0, 100, 50])
