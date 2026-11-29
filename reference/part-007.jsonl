@@ -45,3 +45,4 @@
 {"index": "U+2154", "entries": [{"text": "\u2154", "entities": ["&frac23;"], "points": ["U+2154"], "names": ["VULGAR FRACTION TWO THIRDS"]}]}
 {"index": "U+2155", "entries": [{"text": "\u2155", "entities": ["&frac15;"], "points": ["U+2155"], "names": ["VULGAR FRACTION ONE FIFTH"]}]}
 {"index": "U+2156", "entries": [{"text": "\u2156", "entities": ["&frac25;"], "points": ["U+2156"], "names": ["VULGAR FRACTION TWO FIFTHS"]}]}
+{"index": "U+2157", "entries": [{"text": "\u2157", "entities": ["&frac35;"], "points": ["U+2157"], "names": ["VULGAR FRACTION THREE FIFTHS"]}]}
