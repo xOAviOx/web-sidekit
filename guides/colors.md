@@ -13,3 +13,15 @@ python3 run.py colors rgb '"#336699"'
 ```json
 [51, 102, 153]
 ```
+
+## `hsl`
+
+Convert to degrees and percentage HSL components.
+
+```sh
+python3 run.py colors hsl '"#336699"'
+```
+
+```json
+[210.0, 50.0, 40.0]
+```
