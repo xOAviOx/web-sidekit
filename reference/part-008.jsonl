@@ -23,3 +23,4 @@
 {"index": "U+21A1", "entries": [{"text": "\u21a1", "entities": ["&Darr;"], "points": ["U+21A1"], "names": ["DOWNWARDS TWO HEADED ARROW"]}]}
 {"index": "U+21A2", "entries": [{"text": "\u21a2", "entities": ["&larrtl;", "&leftarrowtail;"], "points": ["U+21A2"], "names": ["LEFTWARDS ARROW WITH TAIL"]}]}
 {"index": "U+21A3", "entries": [{"text": "\u21a3", "entities": ["&rarrtl;", "&rightarrowtail;"], "points": ["U+21A3"], "names": ["RIGHTWARDS ARROW WITH TAIL"]}]}
+{"index": "U+21A4", "entries": [{"text": "\u21a4", "entities": ["&LeftTeeArrow;", "&mapstoleft;"], "points": ["U+21A4"], "names": ["LEFTWARDS ARROW FROM BAR"]}]}
