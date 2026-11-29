@@ -4,3 +4,4 @@
 {"index": "U+215D", "entries": [{"text": "\u215d", "entities": ["&frac58;"], "points": ["U+215D"], "names": ["VULGAR FRACTION FIVE EIGHTHS"]}]}
 {"index": "U+215E", "entries": [{"text": "\u215e", "entities": ["&frac78;"], "points": ["U+215E"], "names": ["VULGAR FRACTION SEVEN EIGHTHS"]}]}
 {"index": "U+2190", "entries": [{"text": "\u2190", "entities": ["&LeftArrow;", "&ShortLeftArrow;", "&larr;", "&leftarrow;", "&slarr;"], "points": ["U+2190"], "names": ["LEFTWARDS ARROW"]}]}
+{"index": "U+2191", "entries": [{"text": "\u2191", "entities": ["&ShortUpArrow;", "&UpArrow;", "&uarr;", "&uparrow;"], "points": ["U+2191"], "names": ["UPWARDS ARROW"]}]}
