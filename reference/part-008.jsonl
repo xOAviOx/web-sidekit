@@ -38,3 +38,4 @@
 {"index": "U+21B2", "entries": [{"text": "\u21b2", "entities": ["&ldsh;"], "points": ["U+21B2"], "names": ["DOWNWARDS ARROW WITH TIP LEFTWARDS"]}]}
 {"index": "U+21B3", "entries": [{"text": "\u21b3", "entities": ["&rdsh;"], "points": ["U+21B3"], "names": ["DOWNWARDS ARROW WITH TIP RIGHTWARDS"]}]}
 {"index": "U+21B5", "entries": [{"text": "\u21b5", "entities": ["&crarr;"], "points": ["U+21B5"], "names": ["DOWNWARDS ARROW WITH CORNER LEFTWARDS"]}]}
+{"index": "U+21B6", "entries": [{"text": "\u21b6", "entities": ["&cularr;", "&curvearrowleft;"], "points": ["U+21B6"], "names": ["ANTICLOCKWISE TOP SEMICIRCLE ARROW"]}]}
