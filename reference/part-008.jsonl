@@ -40,3 +40,4 @@
 {"index": "U+21B5", "entries": [{"text": "\u21b5", "entities": ["&crarr;"], "points": ["U+21B5"], "names": ["DOWNWARDS ARROW WITH CORNER LEFTWARDS"]}]}
 {"index": "U+21B6", "entries": [{"text": "\u21b6", "entities": ["&cularr;", "&curvearrowleft;"], "points": ["U+21B6"], "names": ["ANTICLOCKWISE TOP SEMICIRCLE ARROW"]}]}
 {"index": "U+21B7", "entries": [{"text": "\u21b7", "entities": ["&curarr;", "&curvearrowright;"], "points": ["U+21B7"], "names": ["CLOCKWISE TOP SEMICIRCLE ARROW"]}]}
+{"index": "U+21BA", "entries": [{"text": "\u21ba", "entities": ["&circlearrowleft;", "&olarr;"], "points": ["U+21BA"], "names": ["ANTICLOCKWISE OPEN CIRCLE ARROW"]}]}
