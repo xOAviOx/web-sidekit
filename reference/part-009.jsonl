@@ -10,3 +10,4 @@
 {"index": "U+21CB", "entries": [{"text": "\u21cb", "entities": ["&ReverseEquilibrium;", "&leftrightharpoons;", "&lrhar;"], "points": ["U+21CB"], "names": ["LEFTWARDS HARPOON OVER RIGHTWARDS HARPOON"]}]}
 {"index": "U+21CC", "entries": [{"text": "\u21cc", "entities": ["&Equilibrium;", "&rightleftharpoons;", "&rlhar;"], "points": ["U+21CC"], "names": ["RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON"]}]}
 {"index": "U+21CD", "entries": [{"text": "\u21cd", "entities": ["&nLeftarrow;", "&nlArr;"], "points": ["U+21CD"], "names": ["LEFTWARDS DOUBLE ARROW WITH STROKE"]}]}
+{"index": "U+21CE", "entries": [{"text": "\u21ce", "entities": ["&nLeftrightarrow;", "&nhArr;"], "points": ["U+21CE"], "names": ["LEFT RIGHT DOUBLE ARROW WITH STROKE"]}]}
