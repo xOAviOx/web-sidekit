@@ -14,3 +14,4 @@
 {"index": "U+2198", "entries": [{"text": "\u2198", "entities": ["&LowerRightArrow;", "&searr;", "&searrow;"], "points": ["U+2198"], "names": ["SOUTH EAST ARROW"]}]}
 {"index": "U+2199", "entries": [{"text": "\u2199", "entities": ["&LowerLeftArrow;", "&swarr;", "&swarrow;"], "points": ["U+2199"], "names": ["SOUTH WEST ARROW"]}]}
 {"index": "U+219A", "entries": [{"text": "\u219a", "entities": ["&nlarr;", "&nleftarrow;"], "points": ["U+219A"], "names": ["LEFTWARDS ARROW WITH STROKE"]}]}
+{"index": "U+219B", "entries": [{"text": "\u219b", "entities": ["&nrarr;", "&nrightarrow;"], "points": ["U+219B"], "names": ["RIGHTWARDS ARROW WITH STROKE"]}]}
