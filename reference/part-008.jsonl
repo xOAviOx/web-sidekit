@@ -10,3 +10,4 @@
 {"index": "U+2194", "entries": [{"text": "\u2194", "entities": ["&LeftRightArrow;", "&harr;", "&leftrightarrow;"], "points": ["U+2194"], "names": ["LEFT RIGHT ARROW"]}]}
 {"index": "U+2195", "entries": [{"text": "\u2195", "entities": ["&UpDownArrow;", "&updownarrow;", "&varr;"], "points": ["U+2195"], "names": ["UP DOWN ARROW"]}]}
 {"index": "U+2196", "entries": [{"text": "\u2196", "entities": ["&UpperLeftArrow;", "&nwarr;", "&nwarrow;"], "points": ["U+2196"], "names": ["NORTH WEST ARROW"]}]}
+{"index": "U+2197", "entries": [{"text": "\u2197", "entities": ["&UpperRightArrow;", "&nearr;", "&nearrow;"], "points": ["U+2197"], "names": ["NORTH EAST ARROW"]}]}
