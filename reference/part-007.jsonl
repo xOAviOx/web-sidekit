@@ -42,3 +42,4 @@
 {"index": "U+2147", "entries": [{"text": "\u2147", "entities": ["&ExponentialE;", "&ee;", "&exponentiale;"], "points": ["U+2147"], "names": ["DOUBLE-STRUCK ITALIC SMALL E"]}]}
 {"index": "U+2148", "entries": [{"text": "\u2148", "entities": ["&ImaginaryI;", "&ii;"], "points": ["U+2148"], "names": ["DOUBLE-STRUCK ITALIC SMALL I"]}]}
 {"index": "U+2153", "entries": [{"text": "\u2153", "entities": ["&frac13;"], "points": ["U+2153"], "names": ["VULGAR FRACTION ONE THIRD"]}]}
+{"index": "U+2154", "entries": [{"text": "\u2154", "entities": ["&frac23;"], "points": ["U+2154"], "names": ["VULGAR FRACTION TWO THIRDS"]}]}
