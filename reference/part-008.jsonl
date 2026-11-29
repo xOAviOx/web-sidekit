@@ -18,3 +18,4 @@
 {"index": "U+219D", "entries": [{"text": "\u219d", "entities": ["&rarrw;", "&rightsquigarrow;"], "points": ["U+219D"], "names": ["RIGHTWARDS WAVE ARROW"]}]}
 {"index": "U+219D U+0338", "entries": [{"text": "\u219d\u0338", "entities": ["&nrarrw;"], "points": ["U+219D", "U+0338"], "names": ["RIGHTWARDS WAVE ARROW", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+219E", "entries": [{"text": "\u219e", "entities": ["&Larr;", "&twoheadleftarrow;"], "points": ["U+219E"], "names": ["LEFTWARDS TWO HEADED ARROW"]}]}
+{"index": "U+219F", "entries": [{"text": "\u219f", "entities": ["&Uarr;"], "points": ["U+219F"], "names": ["UPWARDS TWO HEADED ARROW"]}]}
