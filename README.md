@@ -35,3 +35,4 @@ when the commits were created.
 | [copy](guides/copy.md) | Estimate space and reading effort for page copy |
 | [headings](guides/headings.md) | Audit ordered heading levels |
 | [alt_text](guides/alt_text.md) | Review image alternative text fields |
+| [colors](guides/colors.md) | Convert CSS hex colors without alpha |
