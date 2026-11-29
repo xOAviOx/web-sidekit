@@ -12,3 +12,4 @@
 {"index": "U+21CD", "entries": [{"text": "\u21cd", "entities": ["&nLeftarrow;", "&nlArr;"], "points": ["U+21CD"], "names": ["LEFTWARDS DOUBLE ARROW WITH STROKE"]}]}
 {"index": "U+21CE", "entries": [{"text": "\u21ce", "entities": ["&nLeftrightarrow;", "&nhArr;"], "points": ["U+21CE"], "names": ["LEFT RIGHT DOUBLE ARROW WITH STROKE"]}]}
 {"index": "U+21CF", "entries": [{"text": "\u21cf", "entities": ["&nRightarrow;", "&nrArr;"], "points": ["U+21CF"], "names": ["RIGHTWARDS DOUBLE ARROW WITH STROKE"]}]}
+{"index": "U+21D0", "entries": [{"text": "\u21d0", "entities": ["&DoubleLeftArrow;", "&Leftarrow;", "&lArr;"], "points": ["U+21D0"], "names": ["LEFTWARDS DOUBLE ARROW"]}]}
