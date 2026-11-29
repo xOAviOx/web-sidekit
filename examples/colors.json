@@ -241,5 +241,21 @@
       ],
       "inverse": "#ffffff"
     }
+  },
+  "rgb-white": {
+    "input": "#ffffff",
+    "output": {
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "hsl": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "inverse": "#000000"
+    }
   }
 }
