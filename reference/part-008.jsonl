@@ -8,3 +8,4 @@
 {"index": "U+2192", "entries": [{"text": "\u2192", "entities": ["&RightArrow;", "&ShortRightArrow;", "&rarr;", "&rightarrow;", "&srarr;"], "points": ["U+2192"], "names": ["RIGHTWARDS ARROW"]}]}
 {"index": "U+2193", "entries": [{"text": "\u2193", "entities": ["&DownArrow;", "&ShortDownArrow;", "&darr;", "&downarrow;"], "points": ["U+2193"], "names": ["DOWNWARDS ARROW"]}]}
 {"index": "U+2194", "entries": [{"text": "\u2194", "entities": ["&LeftRightArrow;", "&harr;", "&leftrightarrow;"], "points": ["U+2194"], "names": ["LEFT RIGHT ARROW"]}]}
+{"index": "U+2195", "entries": [{"text": "\u2195", "entities": ["&UpDownArrow;", "&updownarrow;", "&varr;"], "points": ["U+2195"], "names": ["UP DOWN ARROW"]}]}
