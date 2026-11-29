@@ -34,3 +34,4 @@
 {"index": "U+2133", "entries": [{"text": "\u2133", "entities": ["&Mellintrf;", "&Mscr;", "&phmmat;"], "points": ["U+2133"], "names": ["SCRIPT CAPITAL M"]}]}
 {"index": "U+2134", "entries": [{"text": "\u2134", "entities": ["&order;", "&orderof;", "&oscr;"], "points": ["U+2134"], "names": ["SCRIPT SMALL O"]}]}
 {"index": "U+2135", "entries": [{"text": "\u2135", "entities": ["&alefsym;", "&aleph;"], "points": ["U+2135"], "names": ["ALEF SYMBOL"]}]}
+{"index": "U+2136", "entries": [{"text": "\u2136", "entities": ["&beth;"], "points": ["U+2136"], "names": ["BET SYMBOL"]}]}
