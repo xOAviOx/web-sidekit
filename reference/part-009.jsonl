@@ -8,3 +8,4 @@
 {"index": "U+21C9", "entries": [{"text": "\u21c9", "entities": ["&rightrightarrows;", "&rrarr;"], "points": ["U+21C9"], "names": ["RIGHTWARDS PAIRED ARROWS"]}]}
 {"index": "U+21CA", "entries": [{"text": "\u21ca", "entities": ["&ddarr;", "&downdownarrows;"], "points": ["U+21CA"], "names": ["DOWNWARDS PAIRED ARROWS"]}]}
 {"index": "U+21CB", "entries": [{"text": "\u21cb", "entities": ["&ReverseEquilibrium;", "&leftrightharpoons;", "&lrhar;"], "points": ["U+21CB"], "names": ["LEFTWARDS HARPOON OVER RIGHTWARDS HARPOON"]}]}
+{"index": "U+21CC", "entries": [{"text": "\u21cc", "entities": ["&Equilibrium;", "&rightleftharpoons;", "&rlhar;"], "points": ["U+21CC"], "names": ["RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON"]}]}
