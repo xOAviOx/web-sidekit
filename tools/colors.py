@@ -16,3 +16,8 @@ def hsl(color):
     """Convert to degrees and percentage HSL components."""
     h, l, s = colorsys.rgb_to_hls(*(v / 255 for v in rgb(color)))
     return [round(h * 360, 3), round(s * 100, 3), round(l * 100, 3)]
+
+
+def inverse(color):
+    """Invert RGB channels and output full hex."""
+    return "#" + bytes(255 - x for x in rgb(color)).hex()
