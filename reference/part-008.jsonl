@@ -44,3 +44,4 @@
 {"index": "U+21BB", "entries": [{"text": "\u21bb", "entities": ["&circlearrowright;", "&orarr;"], "points": ["U+21BB"], "names": ["CLOCKWISE OPEN CIRCLE ARROW"]}]}
 {"index": "U+21BC", "entries": [{"text": "\u21bc", "entities": ["&LeftVector;", "&leftharpoonup;", "&lharu;"], "points": ["U+21BC"], "names": ["LEFTWARDS HARPOON WITH BARB UPWARDS"]}]}
 {"index": "U+21BD", "entries": [{"text": "\u21bd", "entities": ["&DownLeftVector;", "&leftharpoondown;", "&lhard;"], "points": ["U+21BD"], "names": ["LEFTWARDS HARPOON WITH BARB DOWNWARDS"]}]}
+{"index": "U+21BE", "entries": [{"text": "\u21be", "entities": ["&RightUpVector;", "&uharr;", "&upharpoonright;"], "points": ["U+21BE"], "names": ["UPWARDS HARPOON WITH BARB RIGHTWARDS"]}]}
