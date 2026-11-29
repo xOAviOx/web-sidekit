@@ -5,3 +5,4 @@
 {"index": "U+21C6", "entries": [{"text": "\u21c6", "entities": ["&LeftArrowRightArrow;", "&leftrightarrows;", "&lrarr;"], "points": ["U+21C6"], "names": ["LEFTWARDS ARROW OVER RIGHTWARDS ARROW"]}]}
 {"index": "U+21C7", "entries": [{"text": "\u21c7", "entities": ["&leftleftarrows;", "&llarr;"], "points": ["U+21C7"], "names": ["LEFTWARDS PAIRED ARROWS"]}]}
 {"index": "U+21C8", "entries": [{"text": "\u21c8", "entities": ["&upuparrows;", "&uuarr;"], "points": ["U+21C8"], "names": ["UPWARDS PAIRED ARROWS"]}]}
+{"index": "U+21C9", "entries": [{"text": "\u21c9", "entities": ["&rightrightarrows;", "&rrarr;"], "points": ["U+21C9"], "names": ["RIGHTWARDS PAIRED ARROWS"]}]}
