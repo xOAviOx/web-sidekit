@@ -25,3 +25,15 @@ python3 run.py colors hsl '"#336699"'
 ```json
 [210.0, 50.0, 40.0]
 ```
+
+## `inverse`
+
+Invert RGB channels and output full hex.
+
+```sh
+python3 run.py colors inverse '"#336699"'
+```
+
+```json
+"#cc9966"
+```
