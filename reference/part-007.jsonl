@@ -27,3 +27,4 @@
 {"index": "U+2128", "entries": [{"text": "\u2128", "entities": ["&Zfr;", "&zeetrf;"], "points": ["U+2128"], "names": ["BLACK-LETTER CAPITAL Z"]}]}
 {"index": "U+2129", "entries": [{"text": "\u2129", "entities": ["&iiota;"], "points": ["U+2129"], "names": ["TURNED GREEK SMALL LETTER IOTA"]}]}
 {"index": "U+212C", "entries": [{"text": "\u212c", "entities": ["&Bernoullis;", "&Bscr;", "&bernou;"], "points": ["U+212C"], "names": ["SCRIPT CAPITAL B"]}]}
+{"index": "U+212D", "entries": [{"text": "\u212d", "entities": ["&Cayleys;", "&Cfr;"], "points": ["U+212D"], "names": ["BLACK-LETTER CAPITAL C"]}]}
