@@ -24,3 +24,4 @@
 {"index": "U+2122", "entries": [{"text": "\u2122", "entities": ["&TRADE;", "&trade;"], "points": ["U+2122"], "names": ["TRADE MARK SIGN"]}]}
 {"index": "U+2124", "entries": [{"text": "\u2124", "entities": ["&Zopf;", "&integers;"], "points": ["U+2124"], "names": ["DOUBLE-STRUCK CAPITAL Z"]}]}
 {"index": "U+2127", "entries": [{"text": "\u2127", "entities": ["&mho;"], "points": ["U+2127"], "names": ["INVERTED OHM SIGN"]}]}
+{"index": "U+2128", "entries": [{"text": "\u2128", "entities": ["&Zfr;", "&zeetrf;"], "points": ["U+2128"], "names": ["BLACK-LETTER CAPITAL Z"]}]}
