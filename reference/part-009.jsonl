@@ -1,2 +1,3 @@
 {"index": "U+21C2", "entries": [{"text": "\u21c2", "entities": ["&RightDownVector;", "&dharr;", "&downharpoonright;"], "points": ["U+21C2"], "names": ["DOWNWARDS HARPOON WITH BARB RIGHTWARDS"]}]}
 {"index": "U+21C3", "entries": [{"text": "\u21c3", "entities": ["&LeftDownVector;", "&dharl;", "&downharpoonleft;"], "points": ["U+21C3"], "names": ["DOWNWARDS HARPOON WITH BARB LEFTWARDS"]}]}
+{"index": "U+21C4", "entries": [{"text": "\u21c4", "entities": ["&RightArrowLeftArrow;", "&rightleftarrows;", "&rlarr;"], "points": ["U+21C4"], "names": ["RIGHTWARDS ARROW OVER LEFTWARDS ARROW"]}]}
