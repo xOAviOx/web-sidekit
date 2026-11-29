@@ -36,3 +36,4 @@
 {"index": "U+2135", "entries": [{"text": "\u2135", "entities": ["&alefsym;", "&aleph;"], "points": ["U+2135"], "names": ["ALEF SYMBOL"]}]}
 {"index": "U+2136", "entries": [{"text": "\u2136", "entities": ["&beth;"], "points": ["U+2136"], "names": ["BET SYMBOL"]}]}
 {"index": "U+2137", "entries": [{"text": "\u2137", "entities": ["&gimel;"], "points": ["U+2137"], "names": ["GIMEL SYMBOL"]}]}
+{"index": "U+2138", "entries": [{"text": "\u2138", "entities": ["&daleth;"], "points": ["U+2138"], "names": ["DALET SYMBOL"]}]}
