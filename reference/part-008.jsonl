@@ -33,3 +33,4 @@
 {"index": "U+21AC", "entries": [{"text": "\u21ac", "entities": ["&looparrowright;", "&rarrlp;"], "points": ["U+21AC"], "names": ["RIGHTWARDS ARROW WITH LOOP"]}]}
 {"index": "U+21AD", "entries": [{"text": "\u21ad", "entities": ["&harrw;", "&leftrightsquigarrow;"], "points": ["U+21AD"], "names": ["LEFT RIGHT WAVE ARROW"]}]}
 {"index": "U+21AE", "entries": [{"text": "\u21ae", "entities": ["&nharr;", "&nleftrightarrow;"], "points": ["U+21AE"], "names": ["LEFT RIGHT ARROW WITH STROKE"]}]}
+{"index": "U+21B0", "entries": [{"text": "\u21b0", "entities": ["&Lsh;", "&lsh;"], "points": ["U+21B0"], "names": ["UPWARDS ARROW WITH TIP LEFTWARDS"]}]}
