@@ -33,3 +33,4 @@
 {"index": "U+21FF", "entries": [{"text": "\u21ff", "entities": ["&hoarr;"], "points": ["U+21FF"], "names": ["LEFT RIGHT OPEN-HEADED ARROW"]}]}
 {"index": "U+2200", "entries": [{"text": "\u2200", "entities": ["&ForAll;", "&forall;"], "points": ["U+2200"], "names": ["FOR ALL"]}]}
 {"index": "U+2201", "entries": [{"text": "\u2201", "entities": ["&comp;", "&complement;"], "points": ["U+2201"], "names": ["COMPLEMENT"]}]}
+{"index": "U+2202", "entries": [{"text": "\u2202", "entities": ["&PartialD;", "&part;"], "points": ["U+2202"], "names": ["PARTIAL DIFFERENTIAL"]}]}
