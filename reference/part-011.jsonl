@@ -46,3 +46,4 @@
 {"index": "U+226A", "entries": [{"text": "\u226a", "entities": ["&Lt;", "&NestedLessLess;", "&ll;"], "points": ["U+226A"], "names": ["MUCH LESS-THAN"]}]}
 {"index": "U+226A U+0338", "entries": [{"text": "\u226a\u0338", "entities": ["&NotLessLess;", "&nLtv;"], "points": ["U+226A", "U+0338"], "names": ["MUCH LESS-THAN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+226A U+20D2", "entries": [{"text": "\u226a\u20d2", "entities": ["&nLt;"], "points": ["U+226A", "U+20D2"], "names": ["MUCH LESS-THAN", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
+{"index": "U+226B", "entries": [{"text": "\u226b", "entities": ["&Gt;", "&NestedGreaterGreater;", "&gg;"], "points": ["U+226B"], "names": ["MUCH GREATER-THAN"]}]}
