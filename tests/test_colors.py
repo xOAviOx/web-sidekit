@@ -19,3 +19,7 @@ class TestColors(unittest.TestCase):
     def test_luminance(self):
         result = colors.luminance("#fff")
         self.assertAlmostEqual(result, 1.0)
+
+    def test_contrast(self):
+        result = colors.contrast("#fff")
+        self.assertEqual(result, {"black": 21, "white": 1})
