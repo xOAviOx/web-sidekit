@@ -21,3 +21,4 @@
 {"index": "U+21D6", "entries": [{"text": "\u21d6", "entities": ["&nwArr;"], "points": ["U+21D6"], "names": ["NORTH WEST DOUBLE ARROW"]}]}
 {"index": "U+21D7", "entries": [{"text": "\u21d7", "entities": ["&neArr;"], "points": ["U+21D7"], "names": ["NORTH EAST DOUBLE ARROW"]}]}
 {"index": "U+21D8", "entries": [{"text": "\u21d8", "entities": ["&seArr;"], "points": ["U+21D8"], "names": ["SOUTH EAST DOUBLE ARROW"]}]}
+{"index": "U+21D9", "entries": [{"text": "\u21d9", "entities": ["&swArr;"], "points": ["U+21D9"], "names": ["SOUTH WEST DOUBLE ARROW"]}]}
