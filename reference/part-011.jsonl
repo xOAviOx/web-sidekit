@@ -27,3 +27,4 @@
 {"index": "U+225A", "entries": [{"text": "\u225a", "entities": ["&veeeq;"], "points": ["U+225A"], "names": ["EQUIANGULAR TO"]}]}
 {"index": "U+225C", "entries": [{"text": "\u225c", "entities": ["&triangleq;", "&trie;"], "points": ["U+225C"], "names": ["DELTA EQUAL TO"]}]}
 {"index": "U+225F", "entries": [{"text": "\u225f", "entities": ["&equest;", "&questeq;"], "points": ["U+225F"], "names": ["QUESTIONED EQUAL TO"]}]}
+{"index": "U+2260", "entries": [{"text": "\u2260", "entities": ["&NotEqual;", "&ne;"], "points": ["U+2260"], "names": ["NOT EQUAL TO"]}]}
