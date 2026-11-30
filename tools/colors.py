@@ -30,3 +30,9 @@ def luminance(color):
         w * (v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4)
         for w, v in zip((0.2126, 0.7152, 0.0722), c)
     )
+
+
+def contrast(color):
+    """Compute contrast ratios against black and white."""
+    l = luminance(color)
+    return {"black": round((l + 0.05) / 0.05, 3), "white": round(1.05 / (l + 0.05), 3)}
