@@ -27,3 +27,4 @@
 {"index": "U+222F", "entries": [{"text": "\u222f", "entities": ["&Conint;", "&DoubleContourIntegral;"], "points": ["U+222F"], "names": ["SURFACE INTEGRAL"]}]}
 {"index": "U+2230", "entries": [{"text": "\u2230", "entities": ["&Cconint;"], "points": ["U+2230"], "names": ["VOLUME INTEGRAL"]}]}
 {"index": "U+2231", "entries": [{"text": "\u2231", "entities": ["&cwint;"], "points": ["U+2231"], "names": ["CLOCKWISE INTEGRAL"]}]}
+{"index": "U+2232", "entries": [{"text": "\u2232", "entities": ["&ClockwiseContourIntegral;", "&cwconint;"], "points": ["U+2232"], "names": ["CLOCKWISE CONTOUR INTEGRAL"]}]}
