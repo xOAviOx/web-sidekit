@@ -5,3 +5,4 @@
 {"index": "U+221A", "entries": [{"text": "\u221a", "entities": ["&Sqrt;", "&radic;"], "points": ["U+221A"], "names": ["SQUARE ROOT"]}]}
 {"index": "U+221D", "entries": [{"text": "\u221d", "entities": ["&Proportional;", "&prop;", "&propto;", "&varpropto;", "&vprop;"], "points": ["U+221D"], "names": ["PROPORTIONAL TO"]}]}
 {"index": "U+221E", "entries": [{"text": "\u221e", "entities": ["&infin;"], "points": ["U+221E"], "names": ["INFINITY"]}]}
+{"index": "U+221F", "entries": [{"text": "\u221f", "entities": ["&angrt;"], "points": ["U+221F"], "names": ["RIGHT ANGLE"]}]}
