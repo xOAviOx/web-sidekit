@@ -5,3 +5,4 @@
 {"index": "U+2248", "entries": [{"text": "\u2248", "entities": ["&TildeTilde;", "&ap;", "&approx;", "&asymp;", "&thickapprox;", "&thkap;"], "points": ["U+2248"], "names": ["ALMOST EQUAL TO"]}]}
 {"index": "U+2249", "entries": [{"text": "\u2249", "entities": ["&NotTildeTilde;", "&nap;", "&napprox;"], "points": ["U+2249"], "names": ["NOT ALMOST EQUAL TO"]}]}
 {"index": "U+224A", "entries": [{"text": "\u224a", "entities": ["&ape;", "&approxeq;"], "points": ["U+224A"], "names": ["ALMOST EQUAL OR EQUAL TO"]}]}
+{"index": "U+224B", "entries": [{"text": "\u224b", "entities": ["&apid;"], "points": ["U+224B"], "names": ["TRIPLE TILDE"]}]}
