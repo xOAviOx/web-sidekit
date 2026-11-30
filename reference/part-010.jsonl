@@ -31,3 +31,4 @@
 {"index": "U+2233", "entries": [{"text": "\u2233", "entities": ["&CounterClockwiseContourIntegral;", "&awconint;"], "points": ["U+2233"], "names": ["ANTICLOCKWISE CONTOUR INTEGRAL"]}]}
 {"index": "U+2234", "entries": [{"text": "\u2234", "entities": ["&Therefore;", "&there4;", "&therefore;"], "points": ["U+2234"], "names": ["THEREFORE"]}]}
 {"index": "U+2235", "entries": [{"text": "\u2235", "entities": ["&Because;", "&becaus;", "&because;"], "points": ["U+2235"], "names": ["BECAUSE"]}]}
+{"index": "U+2236", "entries": [{"text": "\u2236", "entities": ["&ratio;"], "points": ["U+2236"], "names": ["RATIO"]}]}
