@@ -21,3 +21,12 @@ def hsl(color):
 def inverse(color):
     """Invert RGB channels and output full hex."""
     return "#" + bytes(255 - x for x in rgb(color)).hex()
+
+
+def luminance(color):
+    """Compute relative luminance in sRGB."""
+    c = [v / 255 for v in rgb(color)]
+    return sum(
+        w * (v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4)
+        for w, v in zip((0.2126, 0.7152, 0.0722), c)
+    )
