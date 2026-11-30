@@ -8,3 +8,4 @@
 {"index": "U+224B", "entries": [{"text": "\u224b", "entities": ["&apid;"], "points": ["U+224B"], "names": ["TRIPLE TILDE"]}]}
 {"index": "U+224B U+0338", "entries": [{"text": "\u224b\u0338", "entities": ["&napid;"], "points": ["U+224B", "U+0338"], "names": ["TRIPLE TILDE", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+224C", "entries": [{"text": "\u224c", "entities": ["&backcong;", "&bcong;"], "points": ["U+224C"], "names": ["ALL EQUAL TO"]}]}
+{"index": "U+224D", "entries": [{"text": "\u224d", "entities": ["&CupCap;", "&asympeq;"], "points": ["U+224D"], "names": ["EQUIVALENT TO"]}]}
