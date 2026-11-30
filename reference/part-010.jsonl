@@ -2,3 +2,4 @@
 {"index": "U+2216", "entries": [{"text": "\u2216", "entities": ["&Backslash;", "&setminus;", "&setmn;", "&smallsetminus;", "&ssetmn;"], "points": ["U+2216"], "names": ["SET MINUS"]}]}
 {"index": "U+2217", "entries": [{"text": "\u2217", "entities": ["&lowast;"], "points": ["U+2217"], "names": ["ASTERISK OPERATOR"]}]}
 {"index": "U+2218", "entries": [{"text": "\u2218", "entities": ["&SmallCircle;", "&compfn;"], "points": ["U+2218"], "names": ["RING OPERATOR"]}]}
+{"index": "U+221A", "entries": [{"text": "\u221a", "entities": ["&Sqrt;", "&radic;"], "points": ["U+221A"], "names": ["SQUARE ROOT"]}]}
