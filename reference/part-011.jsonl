@@ -42,3 +42,4 @@
 {"index": "U+2268", "entries": [{"text": "\u2268", "entities": ["&lnE;", "&lneqq;"], "points": ["U+2268"], "names": ["LESS-THAN BUT NOT EQUAL TO"]}]}
 {"index": "U+2268 U+FE00", "entries": [{"text": "\u2268\ufe00", "entities": ["&lvertneqq;", "&lvnE;"], "points": ["U+2268", "U+FE00"], "names": ["LESS-THAN BUT NOT EQUAL TO", "VARIATION SELECTOR-1"]}]}
 {"index": "U+2269", "entries": [{"text": "\u2269", "entities": ["&gnE;", "&gneqq;"], "points": ["U+2269"], "names": ["GREATER-THAN BUT NOT EQUAL TO"]}]}
+{"index": "U+2269 U+FE00", "entries": [{"text": "\u2269\ufe00", "entities": ["&gvertneqq;", "&gvnE;"], "points": ["U+2269", "U+FE00"], "names": ["GREATER-THAN BUT NOT EQUAL TO", "VARIATION SELECTOR-1"]}]}
