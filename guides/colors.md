@@ -61,3 +61,15 @@ python3 run.py colors contrast '"#1c3855"'
 ```json
 {"black": 1.746, "white": 12.026}
 ```
+
+## `foreground`
+
+Choose black or white text by higher contrast.
+
+```sh
+python3 run.py colors foreground '"#1c3855"'
+```
+
+```json
+"white"
+```
