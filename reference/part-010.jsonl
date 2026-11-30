@@ -17,3 +17,4 @@
 {"index": "U+2227", "entries": [{"text": "\u2227", "entities": ["&and;", "&wedge;"], "points": ["U+2227"], "names": ["LOGICAL AND"]}]}
 {"index": "U+2228", "entries": [{"text": "\u2228", "entities": ["&or;", "&vee;"], "points": ["U+2228"], "names": ["LOGICAL OR"]}]}
 {"index": "U+2229", "entries": [{"text": "\u2229", "entities": ["&cap;"], "points": ["U+2229"], "names": ["INTERSECTION"]}]}
+{"index": "U+2229 U+FE00", "entries": [{"text": "\u2229\ufe00", "entities": ["&caps;"], "points": ["U+2229", "U+FE00"], "names": ["INTERSECTION", "VARIATION SELECTOR-1"]}]}
