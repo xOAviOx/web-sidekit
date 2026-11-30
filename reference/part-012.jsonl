@@ -4,3 +4,4 @@
 {"index": "U+226E", "entries": [{"text": "\u226e", "entities": ["&NotLess;", "&nless;", "&nlt;"], "points": ["U+226E"], "names": ["NOT LESS-THAN"]}]}
 {"index": "U+226F", "entries": [{"text": "\u226f", "entities": ["&NotGreater;", "&ngt;", "&ngtr;"], "points": ["U+226F"], "names": ["NOT GREATER-THAN"]}]}
 {"index": "U+2270", "entries": [{"text": "\u2270", "entities": ["&NotLessEqual;", "&nle;", "&nleq;"], "points": ["U+2270"], "names": ["NEITHER LESS-THAN NOR EQUAL TO"]}]}
+{"index": "U+2271", "entries": [{"text": "\u2271", "entities": ["&NotGreaterEqual;", "&nge;", "&ngeq;"], "points": ["U+2271"], "names": ["NEITHER GREATER-THAN NOR EQUAL TO"]}]}
