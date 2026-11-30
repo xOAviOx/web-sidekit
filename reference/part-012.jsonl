@@ -2,3 +2,4 @@
 {"index": "U+226C", "entries": [{"text": "\u226c", "entities": ["&between;", "&twixt;"], "points": ["U+226C"], "names": ["BETWEEN"]}]}
 {"index": "U+226D", "entries": [{"text": "\u226d", "entities": ["&NotCupCap;"], "points": ["U+226D"], "names": ["NOT EQUIVALENT TO"]}]}
 {"index": "U+226E", "entries": [{"text": "\u226e", "entities": ["&NotLess;", "&nless;", "&nlt;"], "points": ["U+226E"], "names": ["NOT LESS-THAN"]}]}
+{"index": "U+226F", "entries": [{"text": "\u226f", "entities": ["&NotGreater;", "&ngt;", "&ngtr;"], "points": ["U+226F"], "names": ["NOT GREATER-THAN"]}]}
