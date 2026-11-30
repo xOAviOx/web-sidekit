@@ -29,3 +29,4 @@
 {"index": "U+21E5", "entries": [{"text": "\u21e5", "entities": ["&RightArrowBar;", "&rarrb;"], "points": ["U+21E5"], "names": ["RIGHTWARDS ARROW TO BAR"]}]}
 {"index": "U+21F5", "entries": [{"text": "\u21f5", "entities": ["&DownArrowUpArrow;", "&duarr;"], "points": ["U+21F5"], "names": ["DOWNWARDS ARROW LEFTWARDS OF UPWARDS ARROW"]}]}
 {"index": "U+21FD", "entries": [{"text": "\u21fd", "entities": ["&loarr;"], "points": ["U+21FD"], "names": ["LEFTWARDS OPEN-HEADED ARROW"]}]}
+{"index": "U+21FE", "entries": [{"text": "\u21fe", "entities": ["&roarr;"], "points": ["U+21FE"], "names": ["RIGHTWARDS OPEN-HEADED ARROW"]}]}
