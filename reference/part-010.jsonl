@@ -8,3 +8,4 @@
 {"index": "U+221F", "entries": [{"text": "\u221f", "entities": ["&angrt;"], "points": ["U+221F"], "names": ["RIGHT ANGLE"]}]}
 {"index": "U+2220", "entries": [{"text": "\u2220", "entities": ["&ang;", "&angle;"], "points": ["U+2220"], "names": ["ANGLE"]}]}
 {"index": "U+2220 U+20D2", "entries": [{"text": "\u2220\u20d2", "entities": ["&nang;"], "points": ["U+2220", "U+20D2"], "names": ["ANGLE", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
+{"index": "U+2221", "entries": [{"text": "\u2221", "entities": ["&angmsd;", "&measuredangle;"], "points": ["U+2221"], "names": ["MEASURED ANGLE"]}]}
