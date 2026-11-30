@@ -35,3 +35,4 @@
 {"index": "U+2201", "entries": [{"text": "\u2201", "entities": ["&comp;", "&complement;"], "points": ["U+2201"], "names": ["COMPLEMENT"]}]}
 {"index": "U+2202", "entries": [{"text": "\u2202", "entities": ["&PartialD;", "&part;"], "points": ["U+2202"], "names": ["PARTIAL DIFFERENTIAL"]}]}
 {"index": "U+2202 U+0338", "entries": [{"text": "\u2202\u0338", "entities": ["&npart;"], "points": ["U+2202", "U+0338"], "names": ["PARTIAL DIFFERENTIAL", "COMBINING LONG SOLIDUS OVERLAY"]}]}
+{"index": "U+2203", "entries": [{"text": "\u2203", "entities": ["&Exists;", "&exist;"], "points": ["U+2203"], "names": ["THERE EXISTS"]}]}
