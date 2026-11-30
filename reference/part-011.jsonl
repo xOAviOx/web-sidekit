@@ -30,3 +30,4 @@
 {"index": "U+2260", "entries": [{"text": "\u2260", "entities": ["&NotEqual;", "&ne;"], "points": ["U+2260"], "names": ["NOT EQUAL TO"]}]}
 {"index": "U+2261", "entries": [{"text": "\u2261", "entities": ["&Congruent;", "&equiv;"], "points": ["U+2261"], "names": ["IDENTICAL TO"]}]}
 {"index": "U+2261 U+20E5", "entries": [{"text": "\u2261\u20e5", "entities": ["&bnequiv;"], "points": ["U+2261", "U+20E5"], "names": ["IDENTICAL TO", "COMBINING REVERSE SOLIDUS OVERLAY"]}]}
+{"index": "U+2262", "entries": [{"text": "\u2262", "entities": ["&NotCongruent;", "&nequiv;"], "points": ["U+2262"], "names": ["NOT IDENTICAL TO"]}]}
