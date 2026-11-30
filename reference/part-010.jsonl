@@ -21,3 +21,4 @@
 {"index": "U+222A", "entries": [{"text": "\u222a", "entities": ["&cup;"], "points": ["U+222A"], "names": ["UNION"]}]}
 {"index": "U+222A U+FE00", "entries": [{"text": "\u222a\ufe00", "entities": ["&cups;"], "points": ["U+222A", "U+FE00"], "names": ["UNION", "VARIATION SELECTOR-1"]}]}
 {"index": "U+222B", "entries": [{"text": "\u222b", "entities": ["&Integral;", "&int;"], "points": ["U+222B"], "names": ["INTEGRAL"]}]}
+{"index": "U+222C", "entries": [{"text": "\u222c", "entities": ["&Int;"], "points": ["U+222C"], "names": ["DOUBLE INTEGRAL"]}]}
