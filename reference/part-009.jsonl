@@ -47,3 +47,4 @@
 {"index": "U+2210", "entries": [{"text": "\u2210", "entities": ["&Coproduct;", "&coprod;"], "points": ["U+2210"], "names": ["N-ARY COPRODUCT"]}]}
 {"index": "U+2211", "entries": [{"text": "\u2211", "entities": ["&Sum;", "&sum;"], "points": ["U+2211"], "names": ["N-ARY SUMMATION"]}]}
 {"index": "U+2212", "entries": [{"text": "\u2212", "entities": ["&minus;"], "points": ["U+2212"], "names": ["MINUS SIGN"]}]}
+{"index": "U+2213", "entries": [{"text": "\u2213", "entities": ["&MinusPlus;", "&mnplus;", "&mp;"], "points": ["U+2213"], "names": ["MINUS-OR-PLUS SIGN"]}]}
