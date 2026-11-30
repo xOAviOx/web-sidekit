@@ -40,3 +40,4 @@
 {"index": "U+2205", "entries": [{"text": "\u2205", "entities": ["&empty;", "&emptyset;", "&emptyv;", "&varnothing;"], "points": ["U+2205"], "names": ["EMPTY SET"]}]}
 {"index": "U+2207", "entries": [{"text": "\u2207", "entities": ["&Del;", "&nabla;"], "points": ["U+2207"], "names": ["NABLA"]}]}
 {"index": "U+2208", "entries": [{"text": "\u2208", "entities": ["&Element;", "&in;", "&isin;", "&isinv;"], "points": ["U+2208"], "names": ["ELEMENT OF"]}]}
+{"index": "U+2209", "entries": [{"text": "\u2209", "entities": ["&NotElement;", "&notin;", "&notinva;"], "points": ["U+2209"], "names": ["NOT AN ELEMENT OF"]}]}
