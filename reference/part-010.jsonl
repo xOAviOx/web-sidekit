@@ -40,3 +40,4 @@
 {"index": "U+223C U+20D2", "entries": [{"text": "\u223c\u20d2", "entities": ["&nvsim;"], "points": ["U+223C", "U+20D2"], "names": ["TILDE OPERATOR", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
 {"index": "U+223D", "entries": [{"text": "\u223d", "entities": ["&backsim;", "&bsim;"], "points": ["U+223D"], "names": ["REVERSED TILDE"]}]}
 {"index": "U+223D U+0331", "entries": [{"text": "\u223d\u0331", "entities": ["&race;"], "points": ["U+223D", "U+0331"], "names": ["REVERSED TILDE", "COMBINING MACRON BELOW"]}]}
+{"index": "U+223E", "entries": [{"text": "\u223e", "entities": ["&ac;", "&mstpos;"], "points": ["U+223E"], "names": ["INVERTED LAZY S"]}]}
