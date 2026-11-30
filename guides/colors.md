@@ -37,3 +37,15 @@ python3 run.py colors inverse '"#336699"'
 ```json
 "#cc9966"
 ```
+
+## `luminance`
+
+Compute relative luminance in sRGB.
+
+```sh
+python3 run.py colors luminance '"#1c3855"'
+```
+
+```json
+0.03731100234257491
+```
