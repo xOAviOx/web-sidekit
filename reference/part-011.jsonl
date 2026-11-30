@@ -21,3 +21,4 @@
 {"index": "U+2253", "entries": [{"text": "\u2253", "entities": ["&erDot;", "&risingdotseq;"], "points": ["U+2253"], "names": ["IMAGE OF OR APPROXIMATELY EQUAL TO"]}]}
 {"index": "U+2254", "entries": [{"text": "\u2254", "entities": ["&Assign;", "&colone;", "&coloneq;"], "points": ["U+2254"], "names": ["COLON EQUALS"]}]}
 {"index": "U+2255", "entries": [{"text": "\u2255", "entities": ["&ecolon;", "&eqcolon;"], "points": ["U+2255"], "names": ["EQUALS COLON"]}]}
+{"index": "U+2256", "entries": [{"text": "\u2256", "entities": ["&ecir;", "&eqcirc;"], "points": ["U+2256"], "names": ["RING IN EQUAL TO"]}]}
