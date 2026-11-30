@@ -7,3 +7,4 @@
 {"index": "U+2271", "entries": [{"text": "\u2271", "entities": ["&NotGreaterEqual;", "&nge;", "&ngeq;"], "points": ["U+2271"], "names": ["NEITHER GREATER-THAN NOR EQUAL TO"]}]}
 {"index": "U+2272", "entries": [{"text": "\u2272", "entities": ["&LessTilde;", "&lesssim;", "&lsim;"], "points": ["U+2272"], "names": ["LESS-THAN OR EQUIVALENT TO"]}]}
 {"index": "U+2273", "entries": [{"text": "\u2273", "entities": ["&GreaterTilde;", "&gsim;", "&gtrsim;"], "points": ["U+2273"], "names": ["GREATER-THAN OR EQUIVALENT TO"]}]}
+{"index": "U+2274", "entries": [{"text": "\u2274", "entities": ["&NotLessTilde;", "&nlsim;"], "points": ["U+2274"], "names": ["NEITHER LESS-THAN NOR EQUIVALENT TO"]}]}
