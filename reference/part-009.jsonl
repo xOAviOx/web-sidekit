@@ -30,3 +30,4 @@
 {"index": "U+21F5", "entries": [{"text": "\u21f5", "entities": ["&DownArrowUpArrow;", "&duarr;"], "points": ["U+21F5"], "names": ["DOWNWARDS ARROW LEFTWARDS OF UPWARDS ARROW"]}]}
 {"index": "U+21FD", "entries": [{"text": "\u21fd", "entities": ["&loarr;"], "points": ["U+21FD"], "names": ["LEFTWARDS OPEN-HEADED ARROW"]}]}
 {"index": "U+21FE", "entries": [{"text": "\u21fe", "entities": ["&roarr;"], "points": ["U+21FE"], "names": ["RIGHTWARDS OPEN-HEADED ARROW"]}]}
+{"index": "U+21FF", "entries": [{"text": "\u21ff", "entities": ["&hoarr;"], "points": ["U+21FF"], "names": ["LEFT RIGHT OPEN-HEADED ARROW"]}]}
