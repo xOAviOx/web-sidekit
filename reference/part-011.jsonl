@@ -11,3 +11,4 @@
 {"index": "U+224D", "entries": [{"text": "\u224d", "entities": ["&CupCap;", "&asympeq;"], "points": ["U+224D"], "names": ["EQUIVALENT TO"]}]}
 {"index": "U+224D U+20D2", "entries": [{"text": "\u224d\u20d2", "entities": ["&nvap;"], "points": ["U+224D", "U+20D2"], "names": ["EQUIVALENT TO", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
 {"index": "U+224E", "entries": [{"text": "\u224e", "entities": ["&Bumpeq;", "&HumpDownHump;", "&bump;"], "points": ["U+224E"], "names": ["GEOMETRICALLY EQUIVALENT TO"]}]}
+{"index": "U+224E U+0338", "entries": [{"text": "\u224e\u0338", "entities": ["&NotHumpDownHump;", "&nbump;"], "points": ["U+224E", "U+0338"], "names": ["GEOMETRICALLY EQUIVALENT TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
