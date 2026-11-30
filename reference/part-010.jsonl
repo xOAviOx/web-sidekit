@@ -43,3 +43,4 @@
 {"index": "U+223E", "entries": [{"text": "\u223e", "entities": ["&ac;", "&mstpos;"], "points": ["U+223E"], "names": ["INVERTED LAZY S"]}]}
 {"index": "U+223E U+0333", "entries": [{"text": "\u223e\u0333", "entities": ["&acE;"], "points": ["U+223E", "U+0333"], "names": ["INVERTED LAZY S", "COMBINING DOUBLE LOW LINE"]}]}
 {"index": "U+223F", "entries": [{"text": "\u223f", "entities": ["&acd;"], "points": ["U+223F"], "names": ["SINE WAVE"]}]}
+{"index": "U+2240", "entries": [{"text": "\u2240", "entities": ["&VerticalTilde;", "&wr;", "&wreath;"], "points": ["U+2240"], "names": ["WREATH PRODUCT"]}]}
