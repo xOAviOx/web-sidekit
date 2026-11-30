@@ -33,3 +33,4 @@
 {"index": "U+2262", "entries": [{"text": "\u2262", "entities": ["&NotCongruent;", "&nequiv;"], "points": ["U+2262"], "names": ["NOT IDENTICAL TO"]}]}
 {"index": "U+2264", "entries": [{"text": "\u2264", "entities": ["&le;", "&leq;"], "points": ["U+2264"], "names": ["LESS-THAN OR EQUAL TO"]}]}
 {"index": "U+2264 U+20D2", "entries": [{"text": "\u2264\u20d2", "entities": ["&nvle;"], "points": ["U+2264", "U+20D2"], "names": ["LESS-THAN OR EQUAL TO", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
+{"index": "U+2265", "entries": [{"text": "\u2265", "entities": ["&GreaterEqual;", "&ge;", "&geq;"], "points": ["U+2265"], "names": ["GREATER-THAN OR EQUAL TO"]}]}
