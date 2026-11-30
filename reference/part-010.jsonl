@@ -4,3 +4,4 @@
 {"index": "U+2218", "entries": [{"text": "\u2218", "entities": ["&SmallCircle;", "&compfn;"], "points": ["U+2218"], "names": ["RING OPERATOR"]}]}
 {"index": "U+221A", "entries": [{"text": "\u221a", "entities": ["&Sqrt;", "&radic;"], "points": ["U+221A"], "names": ["SQUARE ROOT"]}]}
 {"index": "U+221D", "entries": [{"text": "\u221d", "entities": ["&Proportional;", "&prop;", "&propto;", "&varpropto;", "&vprop;"], "points": ["U+221D"], "names": ["PROPORTIONAL TO"]}]}
+{"index": "U+221E", "entries": [{"text": "\u221e", "entities": ["&infin;"], "points": ["U+221E"], "names": ["INFINITY"]}]}
