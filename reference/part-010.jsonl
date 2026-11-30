@@ -46,3 +46,4 @@
 {"index": "U+2240", "entries": [{"text": "\u2240", "entities": ["&VerticalTilde;", "&wr;", "&wreath;"], "points": ["U+2240"], "names": ["WREATH PRODUCT"]}]}
 {"index": "U+2241", "entries": [{"text": "\u2241", "entities": ["&NotTilde;", "&nsim;"], "points": ["U+2241"], "names": ["NOT TILDE"]}]}
 {"index": "U+2242", "entries": [{"text": "\u2242", "entities": ["&EqualTilde;", "&eqsim;", "&esim;"], "points": ["U+2242"], "names": ["MINUS TILDE"]}]}
+{"index": "U+2242 U+0338", "entries": [{"text": "\u2242\u0338", "entities": ["&NotEqualTilde;", "&nesim;"], "points": ["U+2242", "U+0338"], "names": ["MINUS TILDE", "COMBINING LONG SOLIDUS OVERLAY"]}]}
