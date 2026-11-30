@@ -36,3 +36,9 @@ def contrast(color):
     """Compute contrast ratios against black and white."""
     l = luminance(color)
     return {"black": round((l + 0.05) / 0.05, 3), "white": round(1.05 / (l + 0.05), 3)}
+
+
+def foreground(color):
+    """Choose black or white text by higher contrast."""
+    scores = contrast(color)
+    return max(scores, key=scores.__getitem__)
