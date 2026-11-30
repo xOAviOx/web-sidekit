@@ -43,3 +43,4 @@
 {"index": "U+2209", "entries": [{"text": "\u2209", "entities": ["&NotElement;", "&notin;", "&notinva;"], "points": ["U+2209"], "names": ["NOT AN ELEMENT OF"]}]}
 {"index": "U+220B", "entries": [{"text": "\u220b", "entities": ["&ReverseElement;", "&SuchThat;", "&ni;", "&niv;"], "points": ["U+220B"], "names": ["CONTAINS AS MEMBER"]}]}
 {"index": "U+220C", "entries": [{"text": "\u220c", "entities": ["&NotReverseElement;", "&notni;", "&notniva;"], "points": ["U+220C"], "names": ["DOES NOT CONTAIN AS MEMBER"]}]}
+{"index": "U+220F", "entries": [{"text": "\u220f", "entities": ["&Product;", "&prod;"], "points": ["U+220F"], "names": ["N-ARY PRODUCT"]}]}
