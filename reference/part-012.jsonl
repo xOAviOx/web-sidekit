@@ -18,3 +18,4 @@
 {"index": "U+227C", "entries": [{"text": "\u227c", "entities": ["&PrecedesSlantEqual;", "&prcue;", "&preccurlyeq;"], "points": ["U+227C"], "names": ["PRECEDES OR EQUAL TO"]}]}
 {"index": "U+227D", "entries": [{"text": "\u227d", "entities": ["&SucceedsSlantEqual;", "&sccue;", "&succcurlyeq;"], "points": ["U+227D"], "names": ["SUCCEEDS OR EQUAL TO"]}]}
 {"index": "U+227E", "entries": [{"text": "\u227e", "entities": ["&PrecedesTilde;", "&precsim;", "&prsim;"], "points": ["U+227E"], "names": ["PRECEDES OR EQUIVALENT TO"]}]}
+{"index": "U+227F", "entries": [{"text": "\u227f", "entities": ["&SucceedsTilde;", "&scsim;", "&succsim;"], "points": ["U+227F"], "names": ["SUCCEEDS OR EQUIVALENT TO"]}]}
