@@ -15,3 +15,7 @@ class TestColors(unittest.TestCase):
     def test_inverse(self):
         result = colors.inverse("#f00")
         self.assertEqual(result, "#00ffff")
+
+    def test_luminance(self):
+        result = colors.luminance("#fff")
+        self.assertAlmostEqual(result, 1.0)
