@@ -29,3 +29,4 @@
 {"index": "U+2231", "entries": [{"text": "\u2231", "entities": ["&cwint;"], "points": ["U+2231"], "names": ["CLOCKWISE INTEGRAL"]}]}
 {"index": "U+2232", "entries": [{"text": "\u2232", "entities": ["&ClockwiseContourIntegral;", "&cwconint;"], "points": ["U+2232"], "names": ["CLOCKWISE CONTOUR INTEGRAL"]}]}
 {"index": "U+2233", "entries": [{"text": "\u2233", "entities": ["&CounterClockwiseContourIntegral;", "&awconint;"], "points": ["U+2233"], "names": ["ANTICLOCKWISE CONTOUR INTEGRAL"]}]}
+{"index": "U+2234", "entries": [{"text": "\u2234", "entities": ["&Therefore;", "&there4;", "&therefore;"], "points": ["U+2234"], "names": ["THEREFORE"]}]}
