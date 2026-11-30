@@ -16,3 +16,4 @@
 {"index": "U+227A", "entries": [{"text": "\u227a", "entities": ["&Precedes;", "&pr;", "&prec;"], "points": ["U+227A"], "names": ["PRECEDES"]}]}
 {"index": "U+227B", "entries": [{"text": "\u227b", "entities": ["&Succeeds;", "&sc;", "&succ;"], "points": ["U+227B"], "names": ["SUCCEEDS"]}]}
 {"index": "U+227C", "entries": [{"text": "\u227c", "entities": ["&PrecedesSlantEqual;", "&prcue;", "&preccurlyeq;"], "points": ["U+227C"], "names": ["PRECEDES OR EQUAL TO"]}]}
+{"index": "U+227D", "entries": [{"text": "\u227d", "entities": ["&SucceedsSlantEqual;", "&sccue;", "&succcurlyeq;"], "points": ["U+227D"], "names": ["SUCCEEDS OR EQUAL TO"]}]}
