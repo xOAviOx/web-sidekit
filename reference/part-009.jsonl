@@ -17,3 +17,4 @@
 {"index": "U+21D2", "entries": [{"text": "\u21d2", "entities": ["&DoubleRightArrow;", "&Implies;", "&Rightarrow;", "&rArr;"], "points": ["U+21D2"], "names": ["RIGHTWARDS DOUBLE ARROW"]}]}
 {"index": "U+21D3", "entries": [{"text": "\u21d3", "entities": ["&DoubleDownArrow;", "&Downarrow;", "&dArr;"], "points": ["U+21D3"], "names": ["DOWNWARDS DOUBLE ARROW"]}]}
 {"index": "U+21D4", "entries": [{"text": "\u21d4", "entities": ["&DoubleLeftRightArrow;", "&Leftrightarrow;", "&hArr;", "&iff;"], "points": ["U+21D4"], "names": ["LEFT RIGHT DOUBLE ARROW"]}]}
+{"index": "U+21D5", "entries": [{"text": "\u21d5", "entities": ["&DoubleUpDownArrow;", "&Updownarrow;", "&vArr;"], "points": ["U+21D5"], "names": ["UP DOWN DOUBLE ARROW"]}]}
