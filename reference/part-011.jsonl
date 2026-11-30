@@ -25,3 +25,4 @@
 {"index": "U+2257", "entries": [{"text": "\u2257", "entities": ["&circeq;", "&cire;"], "points": ["U+2257"], "names": ["RING EQUAL TO"]}]}
 {"index": "U+2259", "entries": [{"text": "\u2259", "entities": ["&wedgeq;"], "points": ["U+2259"], "names": ["ESTIMATES"]}]}
 {"index": "U+225A", "entries": [{"text": "\u225a", "entities": ["&veeeq;"], "points": ["U+225A"], "names": ["EQUIANGULAR TO"]}]}
+{"index": "U+225C", "entries": [{"text": "\u225c", "entities": ["&triangleq;", "&trie;"], "points": ["U+225C"], "names": ["DELTA EQUAL TO"]}]}
