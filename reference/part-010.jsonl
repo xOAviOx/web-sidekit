@@ -24,3 +24,4 @@
 {"index": "U+222C", "entries": [{"text": "\u222c", "entities": ["&Int;"], "points": ["U+222C"], "names": ["DOUBLE INTEGRAL"]}]}
 {"index": "U+222D", "entries": [{"text": "\u222d", "entities": ["&iiint;", "&tint;"], "points": ["U+222D"], "names": ["TRIPLE INTEGRAL"]}]}
 {"index": "U+222E", "entries": [{"text": "\u222e", "entities": ["&ContourIntegral;", "&conint;", "&oint;"], "points": ["U+222E"], "names": ["CONTOUR INTEGRAL"]}]}
+{"index": "U+222F", "entries": [{"text": "\u222f", "entities": ["&Conint;", "&DoubleContourIntegral;"], "points": ["U+222F"], "names": ["SURFACE INTEGRAL"]}]}
