@@ -24,3 +24,4 @@
 {"index": "U+21D9", "entries": [{"text": "\u21d9", "entities": ["&swArr;"], "points": ["U+21D9"], "names": ["SOUTH WEST DOUBLE ARROW"]}]}
 {"index": "U+21DA", "entries": [{"text": "\u21da", "entities": ["&Lleftarrow;", "&lAarr;"], "points": ["U+21DA"], "names": ["LEFTWARDS TRIPLE ARROW"]}]}
 {"index": "U+21DB", "entries": [{"text": "\u21db", "entities": ["&Rrightarrow;", "&rAarr;"], "points": ["U+21DB"], "names": ["RIGHTWARDS TRIPLE ARROW"]}]}
+{"index": "U+21DD", "entries": [{"text": "\u21dd", "entities": ["&zigrarr;"], "points": ["U+21DD"], "names": ["RIGHTWARDS SQUIGGLE ARROW"]}]}
