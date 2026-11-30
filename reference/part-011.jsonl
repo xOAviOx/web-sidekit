@@ -23,3 +23,4 @@
 {"index": "U+2255", "entries": [{"text": "\u2255", "entities": ["&ecolon;", "&eqcolon;"], "points": ["U+2255"], "names": ["EQUALS COLON"]}]}
 {"index": "U+2256", "entries": [{"text": "\u2256", "entities": ["&ecir;", "&eqcirc;"], "points": ["U+2256"], "names": ["RING IN EQUAL TO"]}]}
 {"index": "U+2257", "entries": [{"text": "\u2257", "entities": ["&circeq;", "&cire;"], "points": ["U+2257"], "names": ["RING EQUAL TO"]}]}
+{"index": "U+2259", "entries": [{"text": "\u2259", "entities": ["&wedgeq;"], "points": ["U+2259"], "names": ["ESTIMATES"]}]}
