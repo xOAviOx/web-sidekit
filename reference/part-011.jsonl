@@ -37,3 +37,4 @@
 {"index": "U+2265 U+20D2", "entries": [{"text": "\u2265\u20d2", "entities": ["&nvge;"], "points": ["U+2265", "U+20D2"], "names": ["GREATER-THAN OR EQUAL TO", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
 {"index": "U+2266", "entries": [{"text": "\u2266", "entities": ["&LessFullEqual;", "&lE;", "&leqq;"], "points": ["U+2266"], "names": ["LESS-THAN OVER EQUAL TO"]}]}
 {"index": "U+2266 U+0338", "entries": [{"text": "\u2266\u0338", "entities": ["&nlE;", "&nleqq;"], "points": ["U+2266", "U+0338"], "names": ["LESS-THAN OVER EQUAL TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
+{"index": "U+2267", "entries": [{"text": "\u2267", "entities": ["&GreaterFullEqual;", "&gE;", "&geqq;"], "points": ["U+2267"], "names": ["GREATER-THAN OVER EQUAL TO"]}]}
