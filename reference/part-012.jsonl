@@ -12,3 +12,4 @@
 {"index": "U+2276", "entries": [{"text": "\u2276", "entities": ["&LessGreater;", "&lessgtr;", "&lg;"], "points": ["U+2276"], "names": ["LESS-THAN OR GREATER-THAN"]}]}
 {"index": "U+2277", "entries": [{"text": "\u2277", "entities": ["&GreaterLess;", "&gl;", "&gtrless;"], "points": ["U+2277"], "names": ["GREATER-THAN OR LESS-THAN"]}]}
 {"index": "U+2278", "entries": [{"text": "\u2278", "entities": ["&NotLessGreater;", "&ntlg;"], "points": ["U+2278"], "names": ["NEITHER LESS-THAN NOR GREATER-THAN"]}]}
+{"index": "U+2279", "entries": [{"text": "\u2279", "entities": ["&NotGreaterLess;", "&ntgl;"], "points": ["U+2279"], "names": ["NEITHER GREATER-THAN NOR LESS-THAN"]}]}
