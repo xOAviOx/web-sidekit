@@ -36,3 +36,4 @@
 {"index": "U+2238", "entries": [{"text": "\u2238", "entities": ["&dotminus;", "&minusd;"], "points": ["U+2238"], "names": ["DOT MINUS"]}]}
 {"index": "U+223A", "entries": [{"text": "\u223a", "entities": ["&mDDot;"], "points": ["U+223A"], "names": ["GEOMETRIC PROPORTION"]}]}
 {"index": "U+223B", "entries": [{"text": "\u223b", "entities": ["&homtht;"], "points": ["U+223B"], "names": ["HOMOTHETIC"]}]}
+{"index": "U+223C", "entries": [{"text": "\u223c", "entities": ["&Tilde;", "&sim;", "&thicksim;", "&thksim;"], "points": ["U+223C"], "names": ["TILDE OPERATOR"]}]}
