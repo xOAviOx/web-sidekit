@@ -23,3 +23,7 @@ class TestColors(unittest.TestCase):
     def test_contrast(self):
         result = colors.contrast("#fff")
         self.assertEqual(result, {"black": 21, "white": 1})
+
+    def test_foreground(self):
+        result = colors.foreground("#fff")
+        self.assertEqual(result, "black")
