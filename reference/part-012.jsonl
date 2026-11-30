@@ -14,3 +14,4 @@
 {"index": "U+2278", "entries": [{"text": "\u2278", "entities": ["&NotLessGreater;", "&ntlg;"], "points": ["U+2278"], "names": ["NEITHER LESS-THAN NOR GREATER-THAN"]}]}
 {"index": "U+2279", "entries": [{"text": "\u2279", "entities": ["&NotGreaterLess;", "&ntgl;"], "points": ["U+2279"], "names": ["NEITHER GREATER-THAN NOR LESS-THAN"]}]}
 {"index": "U+227A", "entries": [{"text": "\u227a", "entities": ["&Precedes;", "&pr;", "&prec;"], "points": ["U+227A"], "names": ["PRECEDES"]}]}
+{"index": "U+227B", "entries": [{"text": "\u227b", "entities": ["&Succeeds;", "&sc;", "&succ;"], "points": ["U+227B"], "names": ["SUCCEEDS"]}]}
