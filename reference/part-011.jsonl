@@ -15,3 +15,4 @@
 {"index": "U+224F", "entries": [{"text": "\u224f", "entities": ["&HumpEqual;", "&bumpe;", "&bumpeq;"], "points": ["U+224F"], "names": ["DIFFERENCE BETWEEN"]}]}
 {"index": "U+224F U+0338", "entries": [{"text": "\u224f\u0338", "entities": ["&NotHumpEqual;", "&nbumpe;"], "points": ["U+224F", "U+0338"], "names": ["DIFFERENCE BETWEEN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2250", "entries": [{"text": "\u2250", "entities": ["&DotEqual;", "&doteq;", "&esdot;"], "points": ["U+2250"], "names": ["APPROACHES THE LIMIT"]}]}
+{"index": "U+2250 U+0338", "entries": [{"text": "\u2250\u0338", "entities": ["&nedot;"], "points": ["U+2250", "U+0338"], "names": ["APPROACHES THE LIMIT", "COMBINING LONG SOLIDUS OVERLAY"]}]}
