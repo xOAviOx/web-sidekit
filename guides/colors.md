@@ -49,3 +49,15 @@ python3 run.py colors luminance '"#1c3855"'
 ```json
 0.03731100234257491
 ```
+
+## `contrast`
+
+Compute contrast ratios against black and white.
+
+```sh
+python3 run.py colors contrast '"#1c3855"'
+```
+
+```json
+{"black": 1.746, "white": 12.026}
+```
