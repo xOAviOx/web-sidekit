@@ -14,3 +14,4 @@
 {"index": "U+2224", "entries": [{"text": "\u2224", "entities": ["&NotVerticalBar;", "&nmid;", "&nshortmid;", "&nsmid;"], "points": ["U+2224"], "names": ["DOES NOT DIVIDE"]}]}
 {"index": "U+2225", "entries": [{"text": "\u2225", "entities": ["&DoubleVerticalBar;", "&par;", "&parallel;", "&shortparallel;", "&spar;"], "points": ["U+2225"], "names": ["PARALLEL TO"]}]}
 {"index": "U+2226", "entries": [{"text": "\u2226", "entities": ["&NotDoubleVerticalBar;", "&npar;", "&nparallel;", "&nshortparallel;", "&nspar;"], "points": ["U+2226"], "names": ["NOT PARALLEL TO"]}]}
+{"index": "U+2227", "entries": [{"text": "\u2227", "entities": ["&and;", "&wedge;"], "points": ["U+2227"], "names": ["LOGICAL AND"]}]}
