@@ -44,3 +44,4 @@
 {"index": "U+2269", "entries": [{"text": "\u2269", "entities": ["&gnE;", "&gneqq;"], "points": ["U+2269"], "names": ["GREATER-THAN BUT NOT EQUAL TO"]}]}
 {"index": "U+2269 U+FE00", "entries": [{"text": "\u2269\ufe00", "entities": ["&gvertneqq;", "&gvnE;"], "points": ["U+2269", "U+FE00"], "names": ["GREATER-THAN BUT NOT EQUAL TO", "VARIATION SELECTOR-1"]}]}
 {"index": "U+226A", "entries": [{"text": "\u226a", "entities": ["&Lt;", "&NestedLessLess;", "&ll;"], "points": ["U+226A"], "names": ["MUCH LESS-THAN"]}]}
+{"index": "U+226A U+0338", "entries": [{"text": "\u226a\u0338", "entities": ["&NotLessLess;", "&nLtv;"], "points": ["U+226A", "U+0338"], "names": ["MUCH LESS-THAN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
