@@ -39,3 +39,4 @@
 {"index": "U+2266 U+0338", "entries": [{"text": "\u2266\u0338", "entities": ["&nlE;", "&nleqq;"], "points": ["U+2266", "U+0338"], "names": ["LESS-THAN OVER EQUAL TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2267", "entries": [{"text": "\u2267", "entities": ["&GreaterFullEqual;", "&gE;", "&geqq;"], "points": ["U+2267"], "names": ["GREATER-THAN OVER EQUAL TO"]}]}
 {"index": "U+2267 U+0338", "entries": [{"text": "\u2267\u0338", "entities": ["&NotGreaterFullEqual;", "&ngE;", "&ngeqq;"], "points": ["U+2267", "U+0338"], "names": ["GREATER-THAN OVER EQUAL TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
+{"index": "U+2268", "entries": [{"text": "\u2268", "entities": ["&lnE;", "&lneqq;"], "points": ["U+2268"], "names": ["LESS-THAN BUT NOT EQUAL TO"]}]}
