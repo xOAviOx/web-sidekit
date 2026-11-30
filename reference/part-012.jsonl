@@ -9,3 +9,4 @@
 {"index": "U+2273", "entries": [{"text": "\u2273", "entities": ["&GreaterTilde;", "&gsim;", "&gtrsim;"], "points": ["U+2273"], "names": ["GREATER-THAN OR EQUIVALENT TO"]}]}
 {"index": "U+2274", "entries": [{"text": "\u2274", "entities": ["&NotLessTilde;", "&nlsim;"], "points": ["U+2274"], "names": ["NEITHER LESS-THAN NOR EQUIVALENT TO"]}]}
 {"index": "U+2275", "entries": [{"text": "\u2275", "entities": ["&NotGreaterTilde;", "&ngsim;"], "points": ["U+2275"], "names": ["NEITHER GREATER-THAN NOR EQUIVALENT TO"]}]}
+{"index": "U+2276", "entries": [{"text": "\u2276", "entities": ["&LessGreater;", "&lessgtr;", "&lg;"], "points": ["U+2276"], "names": ["LESS-THAN OR GREATER-THAN"]}]}
