@@ -19,3 +19,4 @@
 {"index": "U+2229", "entries": [{"text": "\u2229", "entities": ["&cap;"], "points": ["U+2229"], "names": ["INTERSECTION"]}]}
 {"index": "U+2229 U+FE00", "entries": [{"text": "\u2229\ufe00", "entities": ["&caps;"], "points": ["U+2229", "U+FE00"], "names": ["INTERSECTION", "VARIATION SELECTOR-1"]}]}
 {"index": "U+222A", "entries": [{"text": "\u222a", "entities": ["&cup;"], "points": ["U+222A"], "names": ["UNION"]}]}
+{"index": "U+222A U+FE00", "entries": [{"text": "\u222a\ufe00", "entities": ["&cups;"], "points": ["U+222A", "U+FE00"], "names": ["UNION", "VARIATION SELECTOR-1"]}]}
