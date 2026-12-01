@@ -13,3 +13,7 @@ class TestTypeScale(unittest.TestCase):
         self.assertEqual(len(result), 2)
         for value, target in zip(result, [1.0, 2.0], strict=True):
             self.assertAlmostEqual(value, target)
+
+    def test_variables(self):
+        result = type_scale.variables({"base": 10, "ratio": 2, "steps": 2})
+        self.assertEqual(result, ["--size-0: 1rem;", "--size-1: 2rem;"])
