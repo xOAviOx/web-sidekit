@@ -13,3 +13,15 @@ python3 run.py type_scale pixels '{"base":16,"ratio":1.25,"steps":4}'
 ```json
 [16.0, 20.0, 25.0, 31.25]
 ```
+
+## `rem`
+
+Convert sizes using the base as the root font size.
+
+```sh
+python3 run.py type_scale rem '{"base":16,"ratio":1.25,"steps":4}'
+```
+
+```json
+[1.0, 1.25, 1.5625, 1.9531]
+```
