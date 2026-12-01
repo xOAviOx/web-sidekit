@@ -103,5 +103,17 @@
         "--size-3: 8rem;"
       ]
     }
+  },
+  "none": {
+    "input": {
+      "base": 16,
+      "ratio": 1.2,
+      "steps": 0
+    },
+    "output": {
+      "pixels": [],
+      "rem": [],
+      "variables": []
+    }
   }
 }
