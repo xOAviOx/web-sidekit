@@ -36,3 +36,4 @@ when the commits were created.
 | [headings](guides/headings.md) | Audit ordered heading levels |
 | [alt_text](guides/alt_text.md) | Review image alternative text fields |
 | [colors](guides/colors.md) | Convert CSS hex colors without alpha |
+| [type_scale](guides/type_scale.md) | Build a modular CSS type scale |

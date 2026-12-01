@@ -1,0 +1,15 @@
+# Build a modular CSS type scale
+
+[All projects](../README.md) · [Source](../tools/type_scale.py) · [Tests](../tests/test_type_scale.py)
+
+## `pixels`
+
+Generate sizes starting at the base.
+
+```sh
+python3 run.py type_scale pixels '{"base":16,"ratio":1.25,"steps":4}'
+```
+
+```json
+[16.0, 20.0, 25.0, 31.25]
+```
