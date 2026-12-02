@@ -13,3 +13,9 @@ def track(data):
     """Calculate actual width allowing a single column to shrink."""
     n = columns(data)
     return (data["width"] - (n - 1) * data["gap"]) / n
+
+
+def next_width(data):
+    """Find the breakpoint for an extra column."""
+    n = columns(data)
+    return (n + 1) * data["min"] + n * data["gap"]
