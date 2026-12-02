@@ -37,3 +37,4 @@ when the commits were created.
 | [alt_text](guides/alt_text.md) | Review image alternative text fields |
 | [colors](guides/colors.md) | Convert CSS hex colors without alpha |
 | [type_scale](guides/type_scale.md) | Build a modular CSS type scale |
+| [grid](guides/grid.md) | Plan a responsive equal width grid in pixels |
