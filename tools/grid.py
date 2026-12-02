@@ -7,3 +7,9 @@ def columns(data):
     if not (w > 0 and m > 0 and g >= 0):
         raise ValueError("Expected w>0 and m>0 and g>=0")
     return max(1, (w + g) // (m + g))
+
+
+def track(data):
+    """Calculate actual width allowing a single column to shrink."""
+    n = columns(data)
+    return (data["width"] - (n - 1) * data["gap"]) / n
