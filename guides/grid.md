@@ -25,3 +25,15 @@ python3 run.py grid track '{"width":1024,"min":260,"gap":24}'
 ```json
 325.3333333333333
 ```
+
+## `next_width`
+
+Find the breakpoint for an extra column.
+
+```sh
+python3 run.py grid next_width '{"width":1024,"min":260,"gap":24}'
+```
+
+```json
+1112
+```
