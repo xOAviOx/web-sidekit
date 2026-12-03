@@ -13,3 +13,15 @@ python3 run.py images ratio '{"width":1920,"height":1080,"target":640}'
 ```json
 [16, 9]
 ```
+
+## `scaled`
+
+Compute rounded dimensions for the target width.
+
+```sh
+python3 run.py images scaled '{"width":1920,"height":1080,"target":640}'
+```
+
+```json
+[640, 360]
+```
