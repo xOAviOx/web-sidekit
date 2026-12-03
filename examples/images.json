@@ -1,0 +1,20 @@
+{
+  "square": {
+    "input": {
+      "width": 200,
+      "height": 200,
+      "target": 100
+    },
+    "output": {
+      "ratio": [
+        1,
+        1
+      ],
+      "scaled": [
+        100,
+        100
+      ],
+      "raw": 40000
+    }
+  }
+}
