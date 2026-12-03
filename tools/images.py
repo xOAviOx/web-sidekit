@@ -19,3 +19,8 @@ def scaled(data):
     if not (w > 0):
         raise ValueError("Expected w>0")
     return [w, max(1, round(w * b / a))]
+
+
+def raw(data):
+    """Estimate uncompressed RGBA bytes after resizing."""
+    return math.prod(scaled(data)) * 4
