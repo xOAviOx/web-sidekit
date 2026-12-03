@@ -38,3 +38,4 @@ when the commits were created.
 | [colors](guides/colors.md) | Convert CSS hex colors without alpha |
 | [type_scale](guides/type_scale.md) | Build a modular CSS type scale |
 | [grid](guides/grid.md) | Plan a responsive equal width grid in pixels |
+| [images](guides/images.md) | Resize image dimensions while preserving aspect ratio |
