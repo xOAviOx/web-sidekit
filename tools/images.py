@@ -10,3 +10,12 @@ def ratio(data):
         raise ValueError("Expected w>0 and h>0")
     d = math.gcd(w, h)
     return [w // d, h // d]
+
+
+def scaled(data):
+    """Compute rounded dimensions for the target width."""
+    a, b = ratio(data)
+    w = data["target"]
+    if not (w > 0):
+        raise ValueError("Expected w>0")
+    return [w, max(1, round(w * b / a))]
