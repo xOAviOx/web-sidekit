@@ -1,0 +1,15 @@
+{
+  "informational": {
+    "input": [
+      100,
+      101
+    ],
+    "output": {
+      "classes": {
+        "1xx": 2
+      },
+      "errors": 0.0,
+      "redirects": []
+    }
+  }
+}
