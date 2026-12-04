@@ -46,5 +46,17 @@
       "track": 200.0,
       "next_width": 800
     }
+  },
+  "two": {
+    "input": {
+      "width": 500,
+      "min": 240,
+      "gap": 20
+    },
+    "output": {
+      "columns": 2,
+      "track": 240.0,
+      "next_width": 760
+    }
   }
 }
