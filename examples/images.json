@@ -142,5 +142,23 @@
       ],
       "raw": 300000
     }
+  },
+  "banner": {
+    "input": {
+      "width": 970,
+      "height": 90,
+      "target": 300
+    },
+    "output": {
+      "ratio": [
+        97,
+        9
+      ],
+      "scaled": [
+        300,
+        28
+      ],
+      "raw": 33600
+    }
   }
 }
