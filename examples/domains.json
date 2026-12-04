@@ -45,5 +45,16 @@
         "a"
       ]
     }
+  },
+  "punycode": {
+    "input": "xn--bcher-kva.example",
+    "output": {
+      "ascii_host": "xn--bcher-kva.example",
+      "unicode_host": "bücher.example",
+      "labels": [
+        "example",
+        "xn--bcher-kva"
+      ]
+    }
   }
 }
