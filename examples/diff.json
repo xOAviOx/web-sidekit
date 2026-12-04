@@ -82,5 +82,26 @@
         "b"
       ]
     }
+  },
+  "reordered": {
+    "input": [
+      "a\nb\nc",
+      "b\nc\na"
+    ],
+    "output": {
+      "changes": [
+        "--- before",
+        "+++ after",
+        "@@ -1,3 +1,3 @@",
+        "-a",
+        " b",
+        " c",
+        "+a"
+      ],
+      "similarity": 0.6666666666666666,
+      "added": [
+        "a"
+      ]
+    }
   }
 }
