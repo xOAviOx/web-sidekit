@@ -25,3 +25,15 @@ python3 run.py budget excess '{"limit":10000,"files":{"app.js":8500,"theme.css":
 ```json
 600
 ```
+
+## `largest`
+
+Sort paths by descending size.
+
+```sh
+python3 run.py budget largest '{"limit":10000,"files":{"app.js":8500,"theme.css":2100}}'
+```
+
+```json
+["app.js", "theme.css"]
+```
