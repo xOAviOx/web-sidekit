@@ -34,5 +34,23 @@
       ],
       "raw": 115200
     }
+  },
+  "landscape": {
+    "input": {
+      "width": 800,
+      "height": 600,
+      "target": 400
+    },
+    "output": {
+      "ratio": [
+        4,
+        3
+      ],
+      "scaled": [
+        400,
+        300
+      ],
+      "raw": 480000
+    }
   }
 }
