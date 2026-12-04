@@ -106,5 +106,23 @@
       ],
       "raw": 4
     }
+  },
+  "large": {
+    "input": {
+      "width": 10,
+      "height": 20,
+      "target": 500
+    },
+    "output": {
+      "ratio": [
+        1,
+        2
+      ],
+      "scaled": [
+        500,
+        1000
+      ],
+      "raw": 2000000
+    }
   }
 }
