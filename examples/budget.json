@@ -1,0 +1,13 @@
+{
+  "empty": {
+    "input": {
+      "limit": 100,
+      "files": {}
+    },
+    "output": {
+      "total": 0,
+      "excess": 0,
+      "largest": []
+    }
+  }
+}
