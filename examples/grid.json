@@ -94,5 +94,17 @@
       "track": 350.0,
       "next_width": 600
     }
+  },
+  "single": {
+    "input": {
+      "width": 300,
+      "min": 220,
+      "gap": 10
+    },
+    "output": {
+      "columns": 1,
+      "track": 300.0,
+      "next_width": 450
+    }
   }
 }
