@@ -34,5 +34,17 @@
       "track": 499.0,
       "next_width": 500
     }
+  },
+  "zero-gap": {
+    "input": {
+      "width": 600,
+      "min": 200,
+      "gap": 0
+    },
+    "output": {
+      "columns": 3,
+      "track": 200.0,
+      "next_width": 800
+    }
   }
 }
