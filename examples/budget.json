@@ -153,5 +153,26 @@
         "1.js"
       ]
     }
+  },
+  "nested": {
+    "input": {
+      "limit": 25,
+      "files": {
+        "0.js": 3,
+        "1.js": 4,
+        "2.js": 7,
+        "3.js": 12
+      }
+    },
+    "output": {
+      "total": 26,
+      "excess": 1,
+      "largest": [
+        "3.js",
+        "2.js",
+        "1.js",
+        "0.js"
+      ]
+    }
   }
 }
