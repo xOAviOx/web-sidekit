@@ -75,5 +75,22 @@
         "1.js"
       ]
     }
+  },
+  "tied": {
+    "input": {
+      "limit": 30,
+      "files": {
+        "0.js": 20,
+        "1.js": 20
+      }
+    },
+    "output": {
+      "total": 40,
+      "excess": 10,
+      "largest": [
+        "0.js",
+        "1.js"
+      ]
+    }
   }
 }
