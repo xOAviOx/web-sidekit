@@ -1,0 +1,20 @@
+{
+  "one": {
+    "input": [
+      [
+        "Host",
+        "a.test"
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "host",
+          "a.test"
+        ]
+      ],
+      "duplicates": [],
+      "size": 16
+    }
+  }
+}
