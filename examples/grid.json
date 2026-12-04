@@ -106,5 +106,17 @@
       "track": 300.0,
       "next_width": 450
     }
+  },
+  "tablet": {
+    "input": {
+      "width": 768,
+      "min": 240,
+      "gap": 12
+    },
+    "output": {
+      "columns": 3,
+      "track": 248.0,
+      "next_width": 996
+    }
   }
 }
