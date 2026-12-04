@@ -9,5 +9,22 @@
       "excess": 0,
       "largest": []
     }
+  },
+  "exact": {
+    "input": {
+      "limit": 10,
+      "files": {
+        "0.js": 4,
+        "1.js": 6
+      }
+    },
+    "output": {
+      "total": 10,
+      "excess": 0,
+      "largest": [
+        "1.js",
+        "0.js"
+      ]
+    }
   }
 }
