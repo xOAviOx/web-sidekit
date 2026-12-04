@@ -72,5 +72,22 @@
         "<url><loc>https://x.test:8080/</loc></url>"
       ]
     }
+  },
+  "trailing": {
+    "input": [
+      "https://x.test",
+      "https://x.test/"
+    ],
+    "output": {
+      "unique": [
+        "https://x.test",
+        "https://x.test/"
+      ],
+      "invalid": [],
+      "entries": [
+        "<url><loc>https://x.test</loc></url>",
+        "<url><loc>https://x.test/</loc></url>"
+      ]
+    }
   }
 }
