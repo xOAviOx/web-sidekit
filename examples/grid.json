@@ -70,5 +70,17 @@
       "track": 273.3333333333333,
       "next_width": 1005
     }
+  },
+  "wide": {
+    "input": {
+      "width": 1920,
+      "min": 220,
+      "gap": 24
+    },
+    "output": {
+      "columns": 7,
+      "track": 253.71428571428572,
+      "next_width": 1928
+    }
   }
 }
