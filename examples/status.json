@@ -25,5 +25,21 @@
       "errors": 0.0,
       "redirects": []
     }
+  },
+  "permanent": {
+    "input": [
+      301,
+      308
+    ],
+    "output": {
+      "classes": {
+        "3xx": 2
+      },
+      "errors": 0.0,
+      "redirects": [
+        0,
+        1
+      ]
+    }
   }
 }
