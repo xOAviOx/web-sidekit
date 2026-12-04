@@ -196,5 +196,29 @@
         "--size-4: 2.8561rem;"
       ]
     }
+  },
+  "small": {
+    "input": {
+      "base": 8,
+      "ratio": 1.1,
+      "steps": 3
+    },
+    "output": {
+      "pixels": [
+        8.0,
+        8.8,
+        9.68
+      ],
+      "rem": [
+        1.0,
+        1.1,
+        1.21
+      ],
+      "variables": [
+        "--size-0: 1rem;",
+        "--size-1: 1.1rem;",
+        "--size-2: 1.21rem;"
+      ]
+    }
   }
 }
