@@ -58,5 +58,22 @@
         "0.js"
       ]
     }
+  },
+  "heavy": {
+    "input": {
+      "limit": 100,
+      "files": {
+        "0.js": 1024,
+        "1.js": 30
+      }
+    },
+    "output": {
+      "total": 1054,
+      "excess": 954,
+      "largest": [
+        "0.js",
+        "1.js"
+      ]
+    }
   }
 }
