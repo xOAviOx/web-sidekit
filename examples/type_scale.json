@@ -115,5 +115,29 @@
       "rem": [],
       "variables": []
     }
+  },
+  "reverse": {
+    "input": {
+      "base": 18,
+      "ratio": 0.8,
+      "steps": 3
+    },
+    "output": {
+      "pixels": [
+        18.0,
+        14.4,
+        11.52
+      ],
+      "rem": [
+        1.0,
+        0.8,
+        0.64
+      ],
+      "variables": [
+        "--size-0: 1rem;",
+        "--size-1: 0.8rem;",
+        "--size-2: 0.64rem;"
+      ]
+    }
   }
 }
