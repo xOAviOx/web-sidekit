@@ -39,3 +39,4 @@ when the commits were created.
 | [type_scale](guides/type_scale.md) | Build a modular CSS type scale |
 | [grid](guides/grid.md) | Plan a responsive equal width grid in pixels |
 | [images](guides/images.md) | Resize image dimensions while preserving aspect ratio |
+| [budget](guides/budget.md) | Audit an uncompressed asset budget in bytes |
