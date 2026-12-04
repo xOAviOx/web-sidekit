@@ -44,5 +44,33 @@
       ],
       "size": 14
     }
+  },
+  "casing": {
+    "input": [
+      [
+        "X-A",
+        "y"
+      ],
+      [
+        "x-a",
+        "z"
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "x-a",
+          "y"
+        ],
+        [
+          "x-a",
+          "z"
+        ]
+      ],
+      "duplicates": [
+        "x-a"
+      ],
+      "size": 18
+    }
   }
 }
