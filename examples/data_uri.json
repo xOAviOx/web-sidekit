@@ -14,5 +14,13 @@
       "encoded": "data:text/plain;charset=utf-8;base64,8J+MjQ==",
       "shortest": "data:text/plain;charset=utf-8,%F0%9F%8C%8D"
     }
+  },
+  "xml": {
+    "input": "<p>Hello</p>",
+    "output": {
+      "percent": "data:text/plain;charset=utf-8,%3Cp%3EHello%3C%2Fp%3E",
+      "encoded": "data:text/plain;charset=utf-8;base64,PHA+SGVsbG88L3A+",
+      "shortest": "data:text/plain;charset=utf-8,%3Cp%3EHello%3C%2Fp%3E"
+    }
   }
 }
