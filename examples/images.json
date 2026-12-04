@@ -16,5 +16,23 @@
       ],
       "raw": 40000
     }
+  },
+  "portrait": {
+    "input": {
+      "width": 300,
+      "height": 600,
+      "target": 120
+    },
+    "output": {
+      "ratio": [
+        1,
+        2
+      ],
+      "scaled": [
+        120,
+        240
+      ],
+      "raw": 115200
+    }
   }
 }
