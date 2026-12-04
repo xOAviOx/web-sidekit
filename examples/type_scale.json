@@ -139,5 +139,32 @@
         "--size-2: 0.64rem;"
       ]
     }
+  },
+  "flat": {
+    "input": {
+      "base": 14,
+      "ratio": 1,
+      "steps": 4
+    },
+    "output": {
+      "pixels": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "rem": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "variables": [
+        "--size-0: 1rem;",
+        "--size-1: 1rem;",
+        "--size-2: 1rem;",
+        "--size-3: 1rem;"
+      ]
+    }
   }
 }
