@@ -56,5 +56,18 @@
         "xn--bcher-kva"
       ]
     }
+  },
+  "numeric": {
+    "input": "127.0.0.1",
+    "output": {
+      "ascii_host": "127.0.0.1",
+      "unicode_host": "127.0.0.1",
+      "labels": [
+        "1",
+        "0",
+        "0",
+        "127"
+      ]
+    }
   }
 }
