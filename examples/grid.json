@@ -58,5 +58,17 @@
       "track": 240.0,
       "next_width": 760
     }
+  },
+  "loose": {
+    "input": {
+      "width": 850,
+      "min": 240,
+      "gap": 15
+    },
+    "output": {
+      "columns": 3,
+      "track": 273.3333333333333,
+      "next_width": 1005
+    }
   }
 }
