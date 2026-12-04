@@ -22,5 +22,17 @@
       "track": 240.0,
       "next_width": 500
     }
+  },
+  "snug": {
+    "input": {
+      "width": 499,
+      "min": 240,
+      "gap": 20
+    },
+    "output": {
+      "columns": 1,
+      "track": 499.0,
+      "next_width": 500
+    }
   }
 }
