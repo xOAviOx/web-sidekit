@@ -88,5 +88,23 @@
       ],
       "raw": 96
     }
+  },
+  "tiny": {
+    "input": {
+      "width": 2000,
+      "height": 1,
+      "target": 1
+    },
+    "output": {
+      "ratio": [
+        2000,
+        1
+      ],
+      "scaled": [
+        1,
+        1
+      ],
+      "raw": 4
+    }
   }
 }
