@@ -70,5 +70,23 @@
       ],
       "raw": 3686400
     }
+  },
+  "tall": {
+    "input": {
+      "width": 1,
+      "height": 6,
+      "target": 2
+    },
+    "output": {
+      "ratio": [
+        1,
+        6
+      ],
+      "scaled": [
+        2,
+        12
+      ],
+      "raw": 96
+    }
   }
 }
