@@ -9,3 +9,8 @@ def total(data):
 def excess(data):
     """Calculate bytes above budget."""
     return max(0, total(data) - data["limit"])
+
+
+def largest(data):
+    """Sort paths by descending size."""
+    return sorted(data["files"], key=data["files"].__getitem__, reverse=True)
