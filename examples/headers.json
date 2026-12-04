@@ -16,5 +16,33 @@
       "duplicates": [],
       "size": 16
     }
+  },
+  "duplicate": {
+    "input": [
+      [
+        "X",
+        "1"
+      ],
+      [
+        "X",
+        "2"
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "x",
+          "1"
+        ],
+        [
+          "x",
+          "2"
+        ]
+      ],
+      "duplicates": [
+        "x"
+      ],
+      "size": 14
+    }
   }
 }
