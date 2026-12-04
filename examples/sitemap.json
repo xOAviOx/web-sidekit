@@ -58,5 +58,19 @@
         "<url><loc>https://x.test/a%20b</loc></url>"
       ]
     }
+  },
+  "port": {
+    "input": [
+      "https://x.test:8080/"
+    ],
+    "output": {
+      "unique": [
+        "https://x.test:8080/"
+      ],
+      "invalid": [],
+      "entries": [
+        "<url><loc>https://x.test:8080/</loc></url>"
+      ]
+    }
   }
 }
