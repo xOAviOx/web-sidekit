@@ -11,5 +11,19 @@
       "errors": 0.0,
       "redirects": []
     }
+  },
+  "cache": {
+    "input": [
+      304,
+      200
+    ],
+    "output": {
+      "classes": {
+        "3xx": 1,
+        "2xx": 1
+      },
+      "errors": 0.0,
+      "redirects": []
+    }
   }
 }
