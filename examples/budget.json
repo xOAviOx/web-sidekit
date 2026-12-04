@@ -121,5 +121,20 @@
         "0.js"
       ]
     }
+  },
+  "single": {
+    "input": {
+      "limit": 10,
+      "files": {
+        "0.js": 1
+      }
+    },
+    "output": {
+      "total": 1,
+      "excess": 0,
+      "largest": [
+        "0.js"
+      ]
+    }
   }
 }
