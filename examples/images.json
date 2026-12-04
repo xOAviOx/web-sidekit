@@ -124,5 +124,23 @@
       ],
       "raw": 2000000
     }
+  },
+  "unchanged": {
+    "input": {
+      "width": 300,
+      "height": 250,
+      "target": 300
+    },
+    "output": {
+      "ratio": [
+        6,
+        5
+      ],
+      "scaled": [
+        300,
+        250
+      ],
+      "raw": 300000
+    }
   }
 }
