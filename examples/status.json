@@ -55,5 +55,23 @@
       "errors": 0.0,
       "redirects": []
     }
+  },
+  "partial": {
+    "input": [
+      206,
+      301,
+      401
+    ],
+    "output": {
+      "classes": {
+        "2xx": 1,
+        "3xx": 1,
+        "4xx": 1
+      },
+      "errors": 0.3333333333333333,
+      "redirects": [
+        1
+      ]
+    }
   }
 }
