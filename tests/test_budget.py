@@ -11,3 +11,7 @@ class TestBudget(unittest.TestCase):
     def test_excess(self):
         result = budget.excess({"limit": 200, "files": {"a": 100, "b": 120}})
         self.assertEqual(result, 20)
+
+    def test_largest(self):
+        result = budget.largest({"limit": 200, "files": {"a": 100, "b": 120}})
+        self.assertEqual(result, ["b", "a"])
