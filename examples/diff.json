@@ -62,5 +62,25 @@
         "x"
       ]
     }
+  },
+  "swap": {
+    "input": [
+      "a\nb",
+      "b\na"
+    ],
+    "output": {
+      "changes": [
+        "--- before",
+        "+++ after",
+        "@@ -1,2 +1,2 @@",
+        "+b",
+        " a",
+        "-b"
+      ],
+      "similarity": 0.5,
+      "added": [
+        "b"
+      ]
+    }
   }
 }
