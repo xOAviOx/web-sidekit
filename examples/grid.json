@@ -10,5 +10,17 @@
       "track": 100.0,
       "next_width": 496
     }
+  },
+  "exact": {
+    "input": {
+      "width": 240,
+      "min": 240,
+      "gap": 20
+    },
+    "output": {
+      "columns": 1,
+      "track": 240.0,
+      "next_width": 500
+    }
   }
 }
