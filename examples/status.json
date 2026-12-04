@@ -41,5 +41,19 @@
         1
       ]
     }
+  },
+  "success": {
+    "input": [
+      200,
+      201,
+      204
+    ],
+    "output": {
+      "classes": {
+        "2xx": 3
+      },
+      "errors": 0.0,
+      "redirects": []
+    }
   }
 }
