@@ -106,5 +106,15 @@
       "p95": 200,
       "spread": 147.5
     }
+  },
+  "single": {
+    "input": [
+      50
+    ],
+    "output": {
+      "median": 50,
+      "p95": 50,
+      "spread": 0
+    }
   }
 }
