@@ -1,2 +1,3 @@
 {"index": "U+2295", "entries": [{"text": "\u2295", "entities": ["&CirclePlus;", "&oplus;"], "points": ["U+2295"], "names": ["CIRCLED PLUS"]}]}
 {"index": "U+2296", "entries": [{"text": "\u2296", "entities": ["&CircleMinus;", "&ominus;"], "points": ["U+2296"], "names": ["CIRCLED MINUS"]}]}
+{"index": "U+2297", "entries": [{"text": "\u2297", "entities": ["&CircleTimes;", "&otimes;"], "points": ["U+2297"], "names": ["CIRCLED TIMES"]}]}
