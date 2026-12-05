@@ -22,3 +22,4 @@
 {"index": "U+22AC", "entries": [{"text": "\u22ac", "entities": ["&nvdash;"], "points": ["U+22AC"], "names": ["DOES NOT PROVE"]}]}
 {"index": "U+22AD", "entries": [{"text": "\u22ad", "entities": ["&nvDash;"], "points": ["U+22AD"], "names": ["NOT TRUE"]}]}
 {"index": "U+22AE", "entries": [{"text": "\u22ae", "entities": ["&nVdash;"], "points": ["U+22AE"], "names": ["DOES NOT FORCE"]}]}
+{"index": "U+22AF", "entries": [{"text": "\u22af", "entities": ["&nVDash;"], "points": ["U+22AF"], "names": ["NEGATED DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE"]}]}
