@@ -2,3 +2,4 @@
 {"index": "U+2296", "entries": [{"text": "\u2296", "entities": ["&CircleMinus;", "&ominus;"], "points": ["U+2296"], "names": ["CIRCLED MINUS"]}]}
 {"index": "U+2297", "entries": [{"text": "\u2297", "entities": ["&CircleTimes;", "&otimes;"], "points": ["U+2297"], "names": ["CIRCLED TIMES"]}]}
 {"index": "U+2298", "entries": [{"text": "\u2298", "entities": ["&osol;"], "points": ["U+2298"], "names": ["CIRCLED DIVISION SLASH"]}]}
+{"index": "U+2299", "entries": [{"text": "\u2299", "entities": ["&CircleDot;", "&odot;"], "points": ["U+2299"], "names": ["CIRCLED DOT OPERATOR"]}]}
