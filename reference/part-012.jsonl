@@ -44,3 +44,4 @@
 {"index": "U+2290 U+0338", "entries": [{"text": "\u2290\u0338", "entities": ["&NotSquareSuperset;"], "points": ["U+2290", "U+0338"], "names": ["SQUARE ORIGINAL OF", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2291", "entries": [{"text": "\u2291", "entities": ["&SquareSubsetEqual;", "&sqsube;", "&sqsubseteq;"], "points": ["U+2291"], "names": ["SQUARE IMAGE OF OR EQUAL TO"]}]}
 {"index": "U+2292", "entries": [{"text": "\u2292", "entities": ["&SquareSupersetEqual;", "&sqsupe;", "&sqsupseteq;"], "points": ["U+2292"], "names": ["SQUARE ORIGINAL OF OR EQUAL TO"]}]}
+{"index": "U+2293", "entries": [{"text": "\u2293", "entities": ["&SquareIntersection;", "&sqcap;"], "points": ["U+2293"], "names": ["SQUARE CAP"]}]}
