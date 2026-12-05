@@ -33,3 +33,4 @@
 {"index": "U+2288", "entries": [{"text": "\u2288", "entities": ["&NotSubsetEqual;", "&nsube;", "&nsubseteq;"], "points": ["U+2288"], "names": ["NEITHER A SUBSET OF NOR EQUAL TO"]}]}
 {"index": "U+2289", "entries": [{"text": "\u2289", "entities": ["&NotSupersetEqual;", "&nsupe;", "&nsupseteq;"], "points": ["U+2289"], "names": ["NEITHER A SUPERSET OF NOR EQUAL TO"]}]}
 {"index": "U+228A", "entries": [{"text": "\u228a", "entities": ["&subne;", "&subsetneq;"], "points": ["U+228A"], "names": ["SUBSET OF WITH NOT EQUAL TO"]}]}
+{"index": "U+228A U+FE00", "entries": [{"text": "\u228a\ufe00", "entities": ["&varsubsetneq;", "&vsubne;"], "points": ["U+228A", "U+FE00"], "names": ["SUBSET OF WITH NOT EQUAL TO", "VARIATION SELECTOR-1"]}]}
