@@ -20,3 +20,4 @@
 {"index": "U+22AA", "entries": [{"text": "\u22aa", "entities": ["&Vvdash;"], "points": ["U+22AA"], "names": ["TRIPLE VERTICAL BAR RIGHT TURNSTILE"]}]}
 {"index": "U+22AB", "entries": [{"text": "\u22ab", "entities": ["&VDash;"], "points": ["U+22AB"], "names": ["DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE"]}]}
 {"index": "U+22AC", "entries": [{"text": "\u22ac", "entities": ["&nvdash;"], "points": ["U+22AC"], "names": ["DOES NOT PROVE"]}]}
+{"index": "U+22AD", "entries": [{"text": "\u22ad", "entities": ["&nvDash;"], "points": ["U+22AD"], "names": ["NOT TRUE"]}]}
