@@ -21,3 +21,4 @@
 {"index": "U+227F", "entries": [{"text": "\u227f", "entities": ["&SucceedsTilde;", "&scsim;", "&succsim;"], "points": ["U+227F"], "names": ["SUCCEEDS OR EQUIVALENT TO"]}]}
 {"index": "U+227F U+0338", "entries": [{"text": "\u227f\u0338", "entities": ["&NotSucceedsTilde;"], "points": ["U+227F", "U+0338"], "names": ["SUCCEEDS OR EQUIVALENT TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2280", "entries": [{"text": "\u2280", "entities": ["&NotPrecedes;", "&npr;", "&nprec;"], "points": ["U+2280"], "names": ["DOES NOT PRECEDE"]}]}
+{"index": "U+2281", "entries": [{"text": "\u2281", "entities": ["&NotSucceeds;", "&nsc;", "&nsucc;"], "points": ["U+2281"], "names": ["DOES NOT SUCCEED"]}]}
