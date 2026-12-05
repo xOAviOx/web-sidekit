@@ -13,3 +13,15 @@ python3 run.py latency median '[12,13,25,55,180]'
 ```json
 25
 ```
+
+## `p95`
+
+Compute nearest rank 95th percentile.
+
+```sh
+python3 run.py latency p95 '[12,13,25,55,180]'
+```
+
+```json
+180
+```
