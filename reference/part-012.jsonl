@@ -28,3 +28,4 @@
 {"index": "U+2283 U+20D2", "entries": [{"text": "\u2283\u20d2", "entities": ["&NotSuperset;", "&nsupset;", "&vnsup;"], "points": ["U+2283", "U+20D2"], "names": ["SUPERSET OF", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
 {"index": "U+2284", "entries": [{"text": "\u2284", "entities": ["&nsub;"], "points": ["U+2284"], "names": ["NOT A SUBSET OF"]}]}
 {"index": "U+2285", "entries": [{"text": "\u2285", "entities": ["&nsup;"], "points": ["U+2285"], "names": ["NOT A SUPERSET OF"]}]}
+{"index": "U+2286", "entries": [{"text": "\u2286", "entities": ["&SubsetEqual;", "&sube;", "&subseteq;"], "points": ["U+2286"], "names": ["SUBSET OF OR EQUAL TO"]}]}
