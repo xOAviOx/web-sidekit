@@ -25,3 +25,15 @@ python3 run.py latency p95 '[12,13,25,55,180]'
 ```json
 180
 ```
+
+## `spread`
+
+Measure distance between median and worst response.
+
+```sh
+python3 run.py latency spread '[12,13,25,55,180]'
+```
+
+```json
+155
+```
