@@ -9,3 +9,4 @@
 {"index": "U+229E", "entries": [{"text": "\u229e", "entities": ["&boxplus;", "&plusb;"], "points": ["U+229E"], "names": ["SQUARED PLUS"]}]}
 {"index": "U+229F", "entries": [{"text": "\u229f", "entities": ["&boxminus;", "&minusb;"], "points": ["U+229F"], "names": ["SQUARED MINUS"]}]}
 {"index": "U+22A0", "entries": [{"text": "\u22a0", "entities": ["&boxtimes;", "&timesb;"], "points": ["U+22A0"], "names": ["SQUARED TIMES"]}]}
+{"index": "U+22A1", "entries": [{"text": "\u22a1", "entities": ["&dotsquare;", "&sdotb;"], "points": ["U+22A1"], "names": ["SQUARED DOT OPERATOR"]}]}
