@@ -7,3 +7,4 @@
 {"index": "U+229B", "entries": [{"text": "\u229b", "entities": ["&circledast;", "&oast;"], "points": ["U+229B"], "names": ["CIRCLED ASTERISK OPERATOR"]}]}
 {"index": "U+229D", "entries": [{"text": "\u229d", "entities": ["&circleddash;", "&odash;"], "points": ["U+229D"], "names": ["CIRCLED DASH"]}]}
 {"index": "U+229E", "entries": [{"text": "\u229e", "entities": ["&boxplus;", "&plusb;"], "points": ["U+229E"], "names": ["SQUARED PLUS"]}]}
+{"index": "U+229F", "entries": [{"text": "\u229f", "entities": ["&boxminus;", "&minusb;"], "points": ["U+229F"], "names": ["SQUARED MINUS"]}]}
