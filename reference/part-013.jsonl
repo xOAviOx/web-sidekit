@@ -6,3 +6,4 @@
 {"index": "U+229A", "entries": [{"text": "\u229a", "entities": ["&circledcirc;", "&ocir;"], "points": ["U+229A"], "names": ["CIRCLED RING OPERATOR"]}]}
 {"index": "U+229B", "entries": [{"text": "\u229b", "entities": ["&circledast;", "&oast;"], "points": ["U+229B"], "names": ["CIRCLED ASTERISK OPERATOR"]}]}
 {"index": "U+229D", "entries": [{"text": "\u229d", "entities": ["&circleddash;", "&odash;"], "points": ["U+229D"], "names": ["CIRCLED DASH"]}]}
+{"index": "U+229E", "entries": [{"text": "\u229e", "entities": ["&boxplus;", "&plusb;"], "points": ["U+229E"], "names": ["SQUARED PLUS"]}]}
