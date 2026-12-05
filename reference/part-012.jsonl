@@ -39,3 +39,4 @@
 {"index": "U+228D", "entries": [{"text": "\u228d", "entities": ["&cupdot;"], "points": ["U+228D"], "names": ["MULTISET MULTIPLICATION"]}]}
 {"index": "U+228E", "entries": [{"text": "\u228e", "entities": ["&UnionPlus;", "&uplus;"], "points": ["U+228E"], "names": ["MULTISET UNION"]}]}
 {"index": "U+228F", "entries": [{"text": "\u228f", "entities": ["&SquareSubset;", "&sqsub;", "&sqsubset;"], "points": ["U+228F"], "names": ["SQUARE IMAGE OF"]}]}
+{"index": "U+228F U+0338", "entries": [{"text": "\u228f\u0338", "entities": ["&NotSquareSubset;"], "points": ["U+228F", "U+0338"], "names": ["SQUARE IMAGE OF", "COMBINING LONG SOLIDUS OVERLAY"]}]}
