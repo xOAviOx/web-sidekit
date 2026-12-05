@@ -47,3 +47,4 @@
 {"index": "U+2293", "entries": [{"text": "\u2293", "entities": ["&SquareIntersection;", "&sqcap;"], "points": ["U+2293"], "names": ["SQUARE CAP"]}]}
 {"index": "U+2293 U+FE00", "entries": [{"text": "\u2293\ufe00", "entities": ["&sqcaps;"], "points": ["U+2293", "U+FE00"], "names": ["SQUARE CAP", "VARIATION SELECTOR-1"]}]}
 {"index": "U+2294", "entries": [{"text": "\u2294", "entities": ["&SquareUnion;", "&sqcup;"], "points": ["U+2294"], "names": ["SQUARE CUP"]}]}
+{"index": "U+2294 U+FE00", "entries": [{"text": "\u2294\ufe00", "entities": ["&sqcups;"], "points": ["U+2294", "U+FE00"], "names": ["SQUARE CUP", "VARIATION SELECTOR-1"]}]}
