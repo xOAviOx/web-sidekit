@@ -23,3 +23,4 @@
 {"index": "U+2280", "entries": [{"text": "\u2280", "entities": ["&NotPrecedes;", "&npr;", "&nprec;"], "points": ["U+2280"], "names": ["DOES NOT PRECEDE"]}]}
 {"index": "U+2281", "entries": [{"text": "\u2281", "entities": ["&NotSucceeds;", "&nsc;", "&nsucc;"], "points": ["U+2281"], "names": ["DOES NOT SUCCEED"]}]}
 {"index": "U+2282", "entries": [{"text": "\u2282", "entities": ["&sub;", "&subset;"], "points": ["U+2282"], "names": ["SUBSET OF"]}]}
+{"index": "U+2282 U+20D2", "entries": [{"text": "\u2282\u20d2", "entities": ["&NotSubset;", "&nsubset;", "&vnsub;"], "points": ["U+2282", "U+20D2"], "names": ["SUBSET OF", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
