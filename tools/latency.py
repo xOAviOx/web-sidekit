@@ -12,3 +12,8 @@ def median(samples):
 def p95(samples):
     """Compute nearest rank 95th percentile."""
     return sorted(samples)[math.ceil(0.95 * len(samples)) - 1]
+
+
+def spread(samples):
+    """Measure distance between median and worst response."""
+    return max(samples) - median(samples)
