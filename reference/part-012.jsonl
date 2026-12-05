@@ -37,3 +37,4 @@
 {"index": "U+228B", "entries": [{"text": "\u228b", "entities": ["&supne;", "&supsetneq;"], "points": ["U+228B"], "names": ["SUPERSET OF WITH NOT EQUAL TO"]}]}
 {"index": "U+228B U+FE00", "entries": [{"text": "\u228b\ufe00", "entities": ["&varsupsetneq;", "&vsupne;"], "points": ["U+228B", "U+FE00"], "names": ["SUPERSET OF WITH NOT EQUAL TO", "VARIATION SELECTOR-1"]}]}
 {"index": "U+228D", "entries": [{"text": "\u228d", "entities": ["&cupdot;"], "points": ["U+228D"], "names": ["MULTISET MULTIPLICATION"]}]}
+{"index": "U+228E", "entries": [{"text": "\u228e", "entities": ["&UnionPlus;", "&uplus;"], "points": ["U+228E"], "names": ["MULTISET UNION"]}]}
