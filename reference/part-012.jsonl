@@ -25,3 +25,4 @@
 {"index": "U+2282", "entries": [{"text": "\u2282", "entities": ["&sub;", "&subset;"], "points": ["U+2282"], "names": ["SUBSET OF"]}]}
 {"index": "U+2282 U+20D2", "entries": [{"text": "\u2282\u20d2", "entities": ["&NotSubset;", "&nsubset;", "&vnsub;"], "points": ["U+2282", "U+20D2"], "names": ["SUBSET OF", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
 {"index": "U+2283", "entries": [{"text": "\u2283", "entities": ["&Superset;", "&sup;", "&supset;"], "points": ["U+2283"], "names": ["SUPERSET OF"]}]}
+{"index": "U+2283 U+20D2", "entries": [{"text": "\u2283\u20d2", "entities": ["&NotSuperset;", "&nsupset;", "&vnsup;"], "points": ["U+2283", "U+20D2"], "names": ["SUPERSET OF", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
