@@ -24,3 +24,4 @@
 {"index": "U+22AE", "entries": [{"text": "\u22ae", "entities": ["&nVdash;"], "points": ["U+22AE"], "names": ["DOES NOT FORCE"]}]}
 {"index": "U+22AF", "entries": [{"text": "\u22af", "entities": ["&nVDash;"], "points": ["U+22AF"], "names": ["NEGATED DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE"]}]}
 {"index": "U+22B0", "entries": [{"text": "\u22b0", "entities": ["&prurel;"], "points": ["U+22B0"], "names": ["PRECEDES UNDER RELATION"]}]}
+{"index": "U+22B2", "entries": [{"text": "\u22b2", "entities": ["&LeftTriangle;", "&vartriangleleft;", "&vltri;"], "points": ["U+22B2"], "names": ["NORMAL SUBGROUP OF"]}]}
