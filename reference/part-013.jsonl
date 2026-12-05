@@ -15,3 +15,4 @@
 {"index": "U+22A4", "entries": [{"text": "\u22a4", "entities": ["&DownTee;", "&top;"], "points": ["U+22A4"], "names": ["DOWN TACK"]}]}
 {"index": "U+22A5", "entries": [{"text": "\u22a5", "entities": ["&UpTee;", "&bot;", "&bottom;", "&perp;"], "points": ["U+22A5"], "names": ["UP TACK"]}]}
 {"index": "U+22A7", "entries": [{"text": "\u22a7", "entities": ["&models;"], "points": ["U+22A7"], "names": ["MODELS"]}]}
+{"index": "U+22A8", "entries": [{"text": "\u22a8", "entities": ["&DoubleRightTee;", "&vDash;"], "points": ["U+22A8"], "names": ["TRUE"]}]}
