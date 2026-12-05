@@ -32,3 +32,4 @@
 {"index": "U+2287", "entries": [{"text": "\u2287", "entities": ["&SupersetEqual;", "&supe;", "&supseteq;"], "points": ["U+2287"], "names": ["SUPERSET OF OR EQUAL TO"]}]}
 {"index": "U+2288", "entries": [{"text": "\u2288", "entities": ["&NotSubsetEqual;", "&nsube;", "&nsubseteq;"], "points": ["U+2288"], "names": ["NEITHER A SUBSET OF NOR EQUAL TO"]}]}
 {"index": "U+2289", "entries": [{"text": "\u2289", "entities": ["&NotSupersetEqual;", "&nsupe;", "&nsupseteq;"], "points": ["U+2289"], "names": ["NEITHER A SUPERSET OF NOR EQUAL TO"]}]}
+{"index": "U+228A", "entries": [{"text": "\u228a", "entities": ["&subne;", "&subsetneq;"], "points": ["U+228A"], "names": ["SUBSET OF WITH NOT EQUAL TO"]}]}
