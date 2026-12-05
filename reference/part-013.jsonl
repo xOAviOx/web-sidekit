@@ -4,3 +4,4 @@
 {"index": "U+2298", "entries": [{"text": "\u2298", "entities": ["&osol;"], "points": ["U+2298"], "names": ["CIRCLED DIVISION SLASH"]}]}
 {"index": "U+2299", "entries": [{"text": "\u2299", "entities": ["&CircleDot;", "&odot;"], "points": ["U+2299"], "names": ["CIRCLED DOT OPERATOR"]}]}
 {"index": "U+229A", "entries": [{"text": "\u229a", "entities": ["&circledcirc;", "&ocir;"], "points": ["U+229A"], "names": ["CIRCLED RING OPERATOR"]}]}
+{"index": "U+229B", "entries": [{"text": "\u229b", "entities": ["&circledast;", "&oast;"], "points": ["U+229B"], "names": ["CIRCLED ASTERISK OPERATOR"]}]}
