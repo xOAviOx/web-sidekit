@@ -14,3 +14,8 @@ def errors(codes):
     """Measure fraction of client and server errors."""
     c = classes(codes)
     return (c.get("4xx", 0) + c.get("5xx", 0)) / len(codes)
+
+
+def redirects(codes):
+    """Locate common redirect responses."""
+    return [i for i, c in enumerate(codes) if c in (301, 302, 303, 307, 308)]
