@@ -25,3 +25,15 @@ python3 run.py status errors '[200,200,404,502,304]'
 ```json
 0.4
 ```
+
+## `redirects`
+
+Locate common redirect responses.
+
+```sh
+python3 run.py status redirects '[200,200,404,502,304]'
+```
+
+```json
+[]
+```
