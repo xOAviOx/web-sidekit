@@ -11,3 +11,7 @@ class TestStatus(unittest.TestCase):
     def test_errors(self):
         result = status.errors([201, 301, 403, 503])
         self.assertAlmostEqual(result, 0.5)
+
+    def test_redirects(self):
+        result = status.redirects([201, 301, 403, 503])
+        self.assertEqual(result, [1])
