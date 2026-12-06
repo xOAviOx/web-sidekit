@@ -13,3 +13,15 @@ python3 run.py status classes '[200,200,404,502,304]'
 ```json
 {"2xx": 2, "4xx": 1, "5xx": 1, "3xx": 1}
 ```
+
+## `errors`
+
+Measure fraction of client and server errors.
+
+```sh
+python3 run.py status errors '[200,200,404,502,304]'
+```
+
+```json
+0.4
+```
