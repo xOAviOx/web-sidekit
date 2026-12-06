@@ -73,5 +73,17 @@
         1
       ]
     }
+  },
+  "ok": {
+    "input": [
+      200
+    ],
+    "output": {
+      "classes": {
+        "2xx": 1
+      },
+      "errors": 0.0,
+      "redirects": []
+    }
   }
 }
