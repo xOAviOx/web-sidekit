@@ -41,3 +41,4 @@ when the commits were created.
 | [images](guides/images.md) | Resize image dimensions while preserving aspect ratio |
 | [budget](guides/budget.md) | Audit an uncompressed asset budget in bytes |
 | [latency](guides/latency.md) | Summarize response time samples in milliseconds |
+| [status](guides/status.md) | Summarize HTTP response codes |
