@@ -133,5 +133,21 @@
       "errors": 1.0,
       "redirects": []
     }
+  },
+  "mixed": {
+    "input": [
+      200,
+      404,
+      500
+    ],
+    "output": {
+      "classes": {
+        "2xx": 1,
+        "4xx": 1,
+        "5xx": 1
+      },
+      "errors": 0.6666666666666666,
+      "redirects": []
+    }
   }
 }
