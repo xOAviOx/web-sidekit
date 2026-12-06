@@ -85,5 +85,25 @@
       "errors": 0.0,
       "redirects": []
     }
+  },
+  "redirects": {
+    "input": [
+      301,
+      302,
+      307,
+      308
+    ],
+    "output": {
+      "classes": {
+        "3xx": 4
+      },
+      "errors": 0.0,
+      "redirects": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
   }
 }
