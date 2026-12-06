@@ -105,5 +105,19 @@
         3
       ]
     }
+  },
+  "server": {
+    "input": [
+      500,
+      502,
+      503
+    ],
+    "output": {
+      "classes": {
+        "5xx": 3
+      },
+      "errors": 1.0,
+      "redirects": []
+    }
   }
 }
