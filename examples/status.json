@@ -119,5 +119,19 @@
       "errors": 1.0,
       "redirects": []
     }
+  },
+  "client": {
+    "input": [
+      400,
+      403,
+      404
+    ],
+    "output": {
+      "classes": {
+        "4xx": 3
+      },
+      "errors": 1.0,
+      "redirects": []
+    }
   }
 }
