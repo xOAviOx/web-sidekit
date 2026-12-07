@@ -42,3 +42,4 @@ when the commits were created.
 | [budget](guides/budget.md) | Audit an uncompressed asset budget in bytes |
 | [latency](guides/latency.md) | Summarize response time samples in milliseconds |
 | [status](guides/status.md) | Summarize HTTP response codes |
+| [headers](guides/headers.md) | Inspect HTTP header name and value pairs |
