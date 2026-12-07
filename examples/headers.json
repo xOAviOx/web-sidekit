@@ -72,5 +72,13 @@
       ],
       "size": 18
     }
+  },
+  "empty": {
+    "input": [],
+    "output": {
+      "normalized": [],
+      "duplicates": [],
+      "size": 2
+    }
   }
 }
