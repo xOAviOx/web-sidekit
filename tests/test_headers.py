@@ -11,3 +11,7 @@ class TestHeaders(unittest.TestCase):
     def test_duplicates(self):
         result = headers.duplicates([["X-A", "1"], ["x-a", "2"]])
         self.assertEqual(result, ["x-a"])
+
+    def test_size(self):
+        result = headers.size([["X-A", "1"], ["x-a", "2"]])
+        self.assertEqual(result, 18)
