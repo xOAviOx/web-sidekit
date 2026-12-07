@@ -25,3 +25,15 @@ python3 run.py headers duplicates '[["Content-Type","text/html"],["X-T","abc"]]'
 ```json
 []
 ```
+
+## `size`
+
+Estimate HTTP 1 header bytes with Latin1 and final CRLF.
+
+```sh
+python3 run.py headers size '[["Content-Type","text/html"],["X-T","abc"]]'
+```
+
+```json
+37
+```
