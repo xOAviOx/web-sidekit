@@ -25,3 +25,15 @@ python3 run.py http_dates iso 1700000000
 ```json
 "2023-11-14T22:13:20Z"
 ```
+
+## `millis`
+
+Convert to JavaScript milliseconds.
+
+```sh
+python3 run.py http_dates millis 1700000000
+```
+
+```json
+1700000000000
+```
