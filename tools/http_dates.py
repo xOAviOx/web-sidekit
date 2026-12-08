@@ -16,3 +16,8 @@ def iso(seconds):
         .isoformat()
         .replace("+00:00", "Z")
     )
+
+
+def millis(seconds):
+    """Convert to JavaScript milliseconds."""
+    return int(seconds * 1000)
