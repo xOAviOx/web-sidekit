@@ -11,3 +11,7 @@ class TestHttpDates(unittest.TestCase):
     def test_iso(self):
         result = http_dates.iso(0)
         self.assertEqual(result, "1970-01-01T00:00:00Z")
+
+    def test_millis(self):
+        result = http_dates.millis(0)
+        self.assertEqual(result, 0)
