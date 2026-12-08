@@ -13,3 +13,15 @@ python3 run.py http_dates header 1700000000
 ```json
 "Tue, 14 Nov 2023 22:13:20 GMT"
 ```
+
+## `iso`
+
+Format the same instant as ISO UTC.
+
+```sh
+python3 run.py http_dates iso 1700000000
+```
+
+```json
+"2023-11-14T22:13:20Z"
+```
