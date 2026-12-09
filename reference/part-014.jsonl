@@ -4,3 +4,4 @@
 {"index": "U+22CC", "entries": [{"text": "\u22cc", "entities": ["&rightthreetimes;", "&rthree;"], "points": ["U+22CC"], "names": ["RIGHT SEMIDIRECT PRODUCT"]}]}
 {"index": "U+22CD", "entries": [{"text": "\u22cd", "entities": ["&backsimeq;", "&bsime;"], "points": ["U+22CD"], "names": ["REVERSED TILDE EQUALS"]}]}
 {"index": "U+22CE", "entries": [{"text": "\u22ce", "entities": ["&curlyvee;", "&cuvee;"], "points": ["U+22CE"], "names": ["CURLY LOGICAL OR"]}]}
+{"index": "U+22CF", "entries": [{"text": "\u22cf", "entities": ["&curlywedge;", "&cuwed;"], "points": ["U+22CF"], "names": ["CURLY LOGICAL AND"]}]}
