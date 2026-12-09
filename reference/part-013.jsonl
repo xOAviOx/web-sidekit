@@ -33,3 +33,4 @@
 {"index": "U+22B6", "entries": [{"text": "\u22b6", "entities": ["&origof;"], "points": ["U+22B6"], "names": ["ORIGINAL OF"]}]}
 {"index": "U+22B7", "entries": [{"text": "\u22b7", "entities": ["&imof;"], "points": ["U+22B7"], "names": ["IMAGE OF"]}]}
 {"index": "U+22B8", "entries": [{"text": "\u22b8", "entities": ["&multimap;", "&mumap;"], "points": ["U+22B8"], "names": ["MULTIMAP"]}]}
+{"index": "U+22B9", "entries": [{"text": "\u22b9", "entities": ["&hercon;"], "points": ["U+22B9"], "names": ["HERMITIAN CONJUGATE MATRIX"]}]}
