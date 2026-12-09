@@ -21,3 +21,4 @@
 {"index": "U+231C", "entries": [{"text": "\u231c", "entities": ["&ulcorn;", "&ulcorner;"], "points": ["U+231C"], "names": ["TOP LEFT CORNER"]}]}
 {"index": "U+231D", "entries": [{"text": "\u231d", "entities": ["&urcorn;", "&urcorner;"], "points": ["U+231D"], "names": ["TOP RIGHT CORNER"]}]}
 {"index": "U+231E", "entries": [{"text": "\u231e", "entities": ["&dlcorn;", "&llcorner;"], "points": ["U+231E"], "names": ["BOTTOM LEFT CORNER"]}]}
+{"index": "U+231F", "entries": [{"text": "\u231f", "entities": ["&drcorn;", "&lrcorner;"], "points": ["U+231F"], "names": ["BOTTOM RIGHT CORNER"]}]}
