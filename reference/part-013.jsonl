@@ -31,3 +31,4 @@
 {"index": "U+22B5", "entries": [{"text": "\u22b5", "entities": ["&RightTriangleEqual;", "&rtrie;", "&trianglerighteq;"], "points": ["U+22B5"], "names": ["CONTAINS AS NORMAL SUBGROUP OR EQUAL TO"]}]}
 {"index": "U+22B5 U+20D2", "entries": [{"text": "\u22b5\u20d2", "entities": ["&nvrtrie;"], "points": ["U+22B5", "U+20D2"], "names": ["CONTAINS AS NORMAL SUBGROUP OR EQUAL TO", "COMBINING LONG VERTICAL LINE OVERLAY"]}]}
 {"index": "U+22B6", "entries": [{"text": "\u22b6", "entities": ["&origof;"], "points": ["U+22B6"], "names": ["ORIGINAL OF"]}]}
+{"index": "U+22B7", "entries": [{"text": "\u22b7", "entities": ["&imof;"], "points": ["U+22B7"], "names": ["IMAGE OF"]}]}
