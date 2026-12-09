@@ -13,3 +13,15 @@ python3 run.py pagination pages '{"count":37,"size":10,"page":2}'
 ```json
 4
 ```
+
+## `window`
+
+Convert a one based page to offset and limit.
+
+```sh
+python3 run.py pagination window '{"count":37,"size":10,"page":2}'
+```
+
+```json
+{"offset": 10, "limit": 10}
+```
