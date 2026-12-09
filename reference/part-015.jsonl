@@ -8,3 +8,4 @@
 {"index": "U+2308", "entries": [{"text": "\u2308", "entities": ["&LeftCeiling;", "&lceil;"], "points": ["U+2308"], "names": ["LEFT CEILING"]}]}
 {"index": "U+2309", "entries": [{"text": "\u2309", "entities": ["&RightCeiling;", "&rceil;"], "points": ["U+2309"], "names": ["RIGHT CEILING"]}]}
 {"index": "U+230A", "entries": [{"text": "\u230a", "entities": ["&LeftFloor;", "&lfloor;"], "points": ["U+230A"], "names": ["LEFT FLOOR"]}]}
+{"index": "U+230B", "entries": [{"text": "\u230b", "entities": ["&RightFloor;", "&rfloor;"], "points": ["U+230B"], "names": ["RIGHT FLOOR"]}]}
