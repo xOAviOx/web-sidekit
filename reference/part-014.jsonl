@@ -37,3 +37,4 @@
 {"index": "U+22ED", "entries": [{"text": "\u22ed", "entities": ["&NotRightTriangleEqual;", "&nrtrie;", "&ntrianglerighteq;"], "points": ["U+22ED"], "names": ["DOES NOT CONTAIN AS NORMAL SUBGROUP OR EQUAL"]}]}
 {"index": "U+22EE", "entries": [{"text": "\u22ee", "entities": ["&vellip;"], "points": ["U+22EE"], "names": ["VERTICAL ELLIPSIS"]}]}
 {"index": "U+22EF", "entries": [{"text": "\u22ef", "entities": ["&ctdot;"], "points": ["U+22EF"], "names": ["MIDLINE HORIZONTAL ELLIPSIS"]}]}
+{"index": "U+22F0", "entries": [{"text": "\u22f0", "entities": ["&utdot;"], "points": ["U+22F0"], "names": ["UP RIGHT DIAGONAL ELLIPSIS"]}]}
