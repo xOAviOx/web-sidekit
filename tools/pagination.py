@@ -14,3 +14,10 @@ def window(data):
         raise ValueError("Expected 1<=data['page']<=pages(data)")
     start = (data["page"] - 1) * data["size"]
     return {"offset": start, "limit": min(data["size"], data["count"] - start)}
+
+
+def neighbors(data):
+    """Generate up to two page links on either side."""
+    window(data)
+    p = data["page"]
+    return list(range(max(1, p - 2), min(pages(data), p + 2) + 1))
