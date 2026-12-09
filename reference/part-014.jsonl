@@ -25,3 +25,4 @@
 {"index": "U+22DF", "entries": [{"text": "\u22df", "entities": ["&cuesc;", "&curlyeqsucc;"], "points": ["U+22DF"], "names": ["EQUAL TO OR SUCCEEDS"]}]}
 {"index": "U+22E0", "entries": [{"text": "\u22e0", "entities": ["&NotPrecedesSlantEqual;", "&nprcue;"], "points": ["U+22E0"], "names": ["DOES NOT PRECEDE OR EQUAL"]}]}
 {"index": "U+22E1", "entries": [{"text": "\u22e1", "entities": ["&NotSucceedsSlantEqual;", "&nsccue;"], "points": ["U+22E1"], "names": ["DOES NOT SUCCEED OR EQUAL"]}]}
+{"index": "U+22E2", "entries": [{"text": "\u22e2", "entities": ["&NotSquareSubsetEqual;", "&nsqsube;"], "points": ["U+22E2"], "names": ["NOT SQUARE IMAGE OF OR EQUAL TO"]}]}
