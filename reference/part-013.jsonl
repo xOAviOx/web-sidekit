@@ -36,3 +36,4 @@
 {"index": "U+22B9", "entries": [{"text": "\u22b9", "entities": ["&hercon;"], "points": ["U+22B9"], "names": ["HERMITIAN CONJUGATE MATRIX"]}]}
 {"index": "U+22BA", "entries": [{"text": "\u22ba", "entities": ["&intcal;", "&intercal;"], "points": ["U+22BA"], "names": ["INTERCALATE"]}]}
 {"index": "U+22BB", "entries": [{"text": "\u22bb", "entities": ["&veebar;"], "points": ["U+22BB"], "names": ["XOR"]}]}
+{"index": "U+22BD", "entries": [{"text": "\u22bd", "entities": ["&barvee;"], "points": ["U+22BD"], "names": ["NOR"]}]}
