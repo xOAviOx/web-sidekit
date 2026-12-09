@@ -22,3 +22,4 @@
 {"index": "U+22DB", "entries": [{"text": "\u22db", "entities": ["&GreaterEqualLess;", "&gel;", "&gtreqless;"], "points": ["U+22DB"], "names": ["GREATER-THAN EQUAL TO OR LESS-THAN"]}]}
 {"index": "U+22DB U+FE00", "entries": [{"text": "\u22db\ufe00", "entities": ["&gesl;"], "points": ["U+22DB", "U+FE00"], "names": ["GREATER-THAN EQUAL TO OR LESS-THAN", "VARIATION SELECTOR-1"]}]}
 {"index": "U+22DE", "entries": [{"text": "\u22de", "entities": ["&cuepr;", "&curlyeqprec;"], "points": ["U+22DE"], "names": ["EQUAL TO OR PRECEDES"]}]}
+{"index": "U+22DF", "entries": [{"text": "\u22df", "entities": ["&cuesc;", "&curlyeqsucc;"], "points": ["U+22DF"], "names": ["EQUAL TO OR SUCCEEDS"]}]}
