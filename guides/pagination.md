@@ -25,3 +25,15 @@ python3 run.py pagination window '{"count":37,"size":10,"page":2}'
 ```json
 {"offset": 10, "limit": 10}
 ```
+
+## `neighbors`
+
+Generate up to two page links on either side.
+
+```sh
+python3 run.py pagination neighbors '{"count":37,"size":10,"page":2}'
+```
+
+```json
+[1, 2, 3, 4]
+```
