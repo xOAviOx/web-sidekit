@@ -20,3 +20,4 @@
 {"index": "U+22DA", "entries": [{"text": "\u22da", "entities": ["&LessEqualGreater;", "&leg;", "&lesseqgtr;"], "points": ["U+22DA"], "names": ["LESS-THAN EQUAL TO OR GREATER-THAN"]}]}
 {"index": "U+22DA U+FE00", "entries": [{"text": "\u22da\ufe00", "entities": ["&lesg;"], "points": ["U+22DA", "U+FE00"], "names": ["LESS-THAN EQUAL TO OR GREATER-THAN", "VARIATION SELECTOR-1"]}]}
 {"index": "U+22DB", "entries": [{"text": "\u22db", "entities": ["&GreaterEqualLess;", "&gel;", "&gtreqless;"], "points": ["U+22DB"], "names": ["GREATER-THAN EQUAL TO OR LESS-THAN"]}]}
+{"index": "U+22DB U+FE00", "entries": [{"text": "\u22db\ufe00", "entities": ["&gesl;"], "points": ["U+22DB", "U+FE00"], "names": ["GREATER-THAN EQUAL TO OR LESS-THAN", "VARIATION SELECTOR-1"]}]}
