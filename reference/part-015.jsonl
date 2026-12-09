@@ -15,3 +15,4 @@
 {"index": "U+230F", "entries": [{"text": "\u230f", "entities": ["&ulcrop;"], "points": ["U+230F"], "names": ["TOP LEFT CROP"]}]}
 {"index": "U+2310", "entries": [{"text": "\u2310", "entities": ["&bnot;"], "points": ["U+2310"], "names": ["REVERSED NOT SIGN"]}]}
 {"index": "U+2312", "entries": [{"text": "\u2312", "entities": ["&profline;"], "points": ["U+2312"], "names": ["ARC"]}]}
+{"index": "U+2313", "entries": [{"text": "\u2313", "entities": ["&profsurf;"], "points": ["U+2313"], "names": ["SEGMENT"]}]}
