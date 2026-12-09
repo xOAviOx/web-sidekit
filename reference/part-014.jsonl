@@ -40,3 +40,4 @@
 {"index": "U+22F0", "entries": [{"text": "\u22f0", "entities": ["&utdot;"], "points": ["U+22F0"], "names": ["UP RIGHT DIAGONAL ELLIPSIS"]}]}
 {"index": "U+22F1", "entries": [{"text": "\u22f1", "entities": ["&dtdot;"], "points": ["U+22F1"], "names": ["DOWN RIGHT DIAGONAL ELLIPSIS"]}]}
 {"index": "U+22F2", "entries": [{"text": "\u22f2", "entities": ["&disin;"], "points": ["U+22F2"], "names": ["ELEMENT OF WITH LONG HORIZONTAL STROKE"]}]}
+{"index": "U+22F3", "entries": [{"text": "\u22f3", "entities": ["&isinsv;"], "points": ["U+22F3"], "names": ["ELEMENT OF WITH VERTICAL BAR AT END OF HORIZONTAL STROKE"]}]}
