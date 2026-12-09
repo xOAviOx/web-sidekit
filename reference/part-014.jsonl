@@ -12,3 +12,4 @@
 {"index": "U+22D4", "entries": [{"text": "\u22d4", "entities": ["&fork;", "&pitchfork;"], "points": ["U+22D4"], "names": ["PITCHFORK"]}]}
 {"index": "U+22D5", "entries": [{"text": "\u22d5", "entities": ["&epar;"], "points": ["U+22D5"], "names": ["EQUAL AND PARALLEL TO"]}]}
 {"index": "U+22D6", "entries": [{"text": "\u22d6", "entities": ["&lessdot;", "&ltdot;"], "points": ["U+22D6"], "names": ["LESS-THAN WITH DOT"]}]}
+{"index": "U+22D7", "entries": [{"text": "\u22d7", "entities": ["&gtdot;", "&gtrdot;"], "points": ["U+22D7"], "names": ["GREATER-THAN WITH DOT"]}]}
