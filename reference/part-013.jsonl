@@ -47,3 +47,4 @@
 {"index": "U+22C5", "entries": [{"text": "\u22c5", "entities": ["&sdot;"], "points": ["U+22C5"], "names": ["DOT OPERATOR"]}]}
 {"index": "U+22C6", "entries": [{"text": "\u22c6", "entities": ["&Star;", "&sstarf;"], "points": ["U+22C6"], "names": ["STAR OPERATOR"]}]}
 {"index": "U+22C7", "entries": [{"text": "\u22c7", "entities": ["&divideontimes;", "&divonx;"], "points": ["U+22C7"], "names": ["DIVISION TIMES"]}]}
+{"index": "U+22C8", "entries": [{"text": "\u22c8", "entities": ["&bowtie;"], "points": ["U+22C8"], "names": ["BOWTIE"]}]}
