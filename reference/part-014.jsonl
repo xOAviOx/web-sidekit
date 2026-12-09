@@ -32,3 +32,4 @@
 {"index": "U+22E8", "entries": [{"text": "\u22e8", "entities": ["&precnsim;", "&prnsim;"], "points": ["U+22E8"], "names": ["PRECEDES BUT NOT EQUIVALENT TO"]}]}
 {"index": "U+22E9", "entries": [{"text": "\u22e9", "entities": ["&scnsim;", "&succnsim;"], "points": ["U+22E9"], "names": ["SUCCEEDS BUT NOT EQUIVALENT TO"]}]}
 {"index": "U+22EA", "entries": [{"text": "\u22ea", "entities": ["&NotLeftTriangle;", "&nltri;", "&ntriangleleft;"], "points": ["U+22EA"], "names": ["NOT NORMAL SUBGROUP OF"]}]}
+{"index": "U+22EB", "entries": [{"text": "\u22eb", "entities": ["&NotRightTriangle;", "&nrtri;", "&ntriangleright;"], "points": ["U+22EB"], "names": ["DOES NOT CONTAIN AS NORMAL SUBGROUP"]}]}
