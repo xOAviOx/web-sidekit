@@ -44,3 +44,4 @@
 {"index": "U+22C2", "entries": [{"text": "\u22c2", "entities": ["&Intersection;", "&bigcap;", "&xcap;"], "points": ["U+22C2"], "names": ["N-ARY INTERSECTION"]}]}
 {"index": "U+22C3", "entries": [{"text": "\u22c3", "entities": ["&Union;", "&bigcup;", "&xcup;"], "points": ["U+22C3"], "names": ["N-ARY UNION"]}]}
 {"index": "U+22C4", "entries": [{"text": "\u22c4", "entities": ["&Diamond;", "&diam;", "&diamond;"], "points": ["U+22C4"], "names": ["DIAMOND OPERATOR"]}]}
+{"index": "U+22C5", "entries": [{"text": "\u22c5", "entities": ["&sdot;"], "points": ["U+22C5"], "names": ["DOT OPERATOR"]}]}
