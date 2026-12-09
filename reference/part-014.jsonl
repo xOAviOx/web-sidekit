@@ -47,3 +47,4 @@
 {"index": "U+22F6", "entries": [{"text": "\u22f6", "entities": ["&notinvc;"], "points": ["U+22F6"], "names": ["ELEMENT OF WITH OVERBAR"]}]}
 {"index": "U+22F7", "entries": [{"text": "\u22f7", "entities": ["&notinvb;"], "points": ["U+22F7"], "names": ["SMALL ELEMENT OF WITH OVERBAR"]}]}
 {"index": "U+22F9", "entries": [{"text": "\u22f9", "entities": ["&isinE;"], "points": ["U+22F9"], "names": ["ELEMENT OF WITH TWO HORIZONTAL STROKES"]}]}
+{"index": "U+22F9 U+0338", "entries": [{"text": "\u22f9\u0338", "entities": ["&notinE;"], "points": ["U+22F9", "U+0338"], "names": ["ELEMENT OF WITH TWO HORIZONTAL STROKES", "COMBINING LONG SOLIDUS OVERLAY"]}]}
