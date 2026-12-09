@@ -9,3 +9,4 @@
 {"index": "U+22D1", "entries": [{"text": "\u22d1", "entities": ["&Sup;", "&Supset;"], "points": ["U+22D1"], "names": ["DOUBLE SUPERSET"]}]}
 {"index": "U+22D2", "entries": [{"text": "\u22d2", "entities": ["&Cap;"], "points": ["U+22D2"], "names": ["DOUBLE INTERSECTION"]}]}
 {"index": "U+22D3", "entries": [{"text": "\u22d3", "entities": ["&Cup;"], "points": ["U+22D3"], "names": ["DOUBLE UNION"]}]}
+{"index": "U+22D4", "entries": [{"text": "\u22d4", "entities": ["&fork;", "&pitchfork;"], "points": ["U+22D4"], "names": ["PITCHFORK"]}]}
