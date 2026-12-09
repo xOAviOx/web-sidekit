@@ -40,3 +40,4 @@
 {"index": "U+22BE", "entries": [{"text": "\u22be", "entities": ["&angrtvb;"], "points": ["U+22BE"], "names": ["RIGHT ANGLE WITH ARC"]}]}
 {"index": "U+22BF", "entries": [{"text": "\u22bf", "entities": ["&lrtri;"], "points": ["U+22BF"], "names": ["RIGHT TRIANGLE"]}]}
 {"index": "U+22C0", "entries": [{"text": "\u22c0", "entities": ["&Wedge;", "&bigwedge;", "&xwedge;"], "points": ["U+22C0"], "names": ["N-ARY LOGICAL AND"]}]}
+{"index": "U+22C1", "entries": [{"text": "\u22c1", "entities": ["&Vee;", "&bigvee;", "&xvee;"], "points": ["U+22C1"], "names": ["N-ARY LOGICAL OR"]}]}
