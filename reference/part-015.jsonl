@@ -17,3 +17,4 @@
 {"index": "U+2312", "entries": [{"text": "\u2312", "entities": ["&profline;"], "points": ["U+2312"], "names": ["ARC"]}]}
 {"index": "U+2313", "entries": [{"text": "\u2313", "entities": ["&profsurf;"], "points": ["U+2313"], "names": ["SEGMENT"]}]}
 {"index": "U+2315", "entries": [{"text": "\u2315", "entities": ["&telrec;"], "points": ["U+2315"], "names": ["TELEPHONE RECORDER"]}]}
+{"index": "U+2316", "entries": [{"text": "\u2316", "entities": ["&target;"], "points": ["U+2316"], "names": ["POSITION INDICATOR"]}]}
