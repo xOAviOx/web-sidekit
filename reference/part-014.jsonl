@@ -29,3 +29,4 @@
 {"index": "U+22E3", "entries": [{"text": "\u22e3", "entities": ["&NotSquareSupersetEqual;", "&nsqsupe;"], "points": ["U+22E3"], "names": ["NOT SQUARE ORIGINAL OF OR EQUAL TO"]}]}
 {"index": "U+22E6", "entries": [{"text": "\u22e6", "entities": ["&lnsim;"], "points": ["U+22E6"], "names": ["LESS-THAN BUT NOT EQUIVALENT TO"]}]}
 {"index": "U+22E7", "entries": [{"text": "\u22e7", "entities": ["&gnsim;"], "points": ["U+22E7"], "names": ["GREATER-THAN BUT NOT EQUIVALENT TO"]}]}
+{"index": "U+22E8", "entries": [{"text": "\u22e8", "entities": ["&precnsim;", "&prnsim;"], "points": ["U+22E8"], "names": ["PRECEDES BUT NOT EQUIVALENT TO"]}]}
