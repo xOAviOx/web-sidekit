@@ -2,3 +2,4 @@
 {"index": "U+22FB", "entries": [{"text": "\u22fb", "entities": ["&xnis;"], "points": ["U+22FB"], "names": ["CONTAINS WITH VERTICAL BAR AT END OF HORIZONTAL STROKE"]}]}
 {"index": "U+22FC", "entries": [{"text": "\u22fc", "entities": ["&nis;"], "points": ["U+22FC"], "names": ["SMALL CONTAINS WITH VERTICAL BAR AT END OF HORIZONTAL STROKE"]}]}
 {"index": "U+22FD", "entries": [{"text": "\u22fd", "entities": ["&notnivc;"], "points": ["U+22FD"], "names": ["CONTAINS WITH OVERBAR"]}]}
+{"index": "U+22FE", "entries": [{"text": "\u22fe", "entities": ["&notnivb;"], "points": ["U+22FE"], "names": ["SMALL CONTAINS WITH OVERBAR"]}]}
