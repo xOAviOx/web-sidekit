@@ -4,3 +4,4 @@
 {"index": "U+22FD", "entries": [{"text": "\u22fd", "entities": ["&notnivc;"], "points": ["U+22FD"], "names": ["CONTAINS WITH OVERBAR"]}]}
 {"index": "U+22FE", "entries": [{"text": "\u22fe", "entities": ["&notnivb;"], "points": ["U+22FE"], "names": ["SMALL CONTAINS WITH OVERBAR"]}]}
 {"index": "U+2305", "entries": [{"text": "\u2305", "entities": ["&barwed;", "&barwedge;"], "points": ["U+2305"], "names": ["PROJECTIVE"]}]}
+{"index": "U+2306", "entries": [{"text": "\u2306", "entities": ["&Barwed;", "&doublebarwedge;"], "points": ["U+2306"], "names": ["PERSPECTIVE"]}]}
