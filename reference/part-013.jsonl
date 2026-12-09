@@ -38,3 +38,4 @@
 {"index": "U+22BB", "entries": [{"text": "\u22bb", "entities": ["&veebar;"], "points": ["U+22BB"], "names": ["XOR"]}]}
 {"index": "U+22BD", "entries": [{"text": "\u22bd", "entities": ["&barvee;"], "points": ["U+22BD"], "names": ["NOR"]}]}
 {"index": "U+22BE", "entries": [{"text": "\u22be", "entities": ["&angrtvb;"], "points": ["U+22BE"], "names": ["RIGHT ANGLE WITH ARC"]}]}
+{"index": "U+22BF", "entries": [{"text": "\u22bf", "entities": ["&lrtri;"], "points": ["U+22BF"], "names": ["RIGHT TRIANGLE"]}]}
