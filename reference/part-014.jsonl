@@ -16,3 +16,4 @@
 {"index": "U+22D8", "entries": [{"text": "\u22d8", "entities": ["&Ll;"], "points": ["U+22D8"], "names": ["VERY MUCH LESS-THAN"]}]}
 {"index": "U+22D8 U+0338", "entries": [{"text": "\u22d8\u0338", "entities": ["&nLl;"], "points": ["U+22D8", "U+0338"], "names": ["VERY MUCH LESS-THAN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+22D9", "entries": [{"text": "\u22d9", "entities": ["&Gg;", "&ggg;"], "points": ["U+22D9"], "names": ["VERY MUCH GREATER-THAN"]}]}
+{"index": "U+22D9 U+0338", "entries": [{"text": "\u22d9\u0338", "entities": ["&nGg;"], "points": ["U+22D9", "U+0338"], "names": ["VERY MUCH GREATER-THAN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
