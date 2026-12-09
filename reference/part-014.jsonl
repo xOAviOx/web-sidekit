@@ -1,3 +1,4 @@
 {"index": "U+22C9", "entries": [{"text": "\u22c9", "entities": ["&ltimes;"], "points": ["U+22C9"], "names": ["LEFT NORMAL FACTOR SEMIDIRECT PRODUCT"]}]}
 {"index": "U+22CA", "entries": [{"text": "\u22ca", "entities": ["&rtimes;"], "points": ["U+22CA"], "names": ["RIGHT NORMAL FACTOR SEMIDIRECT PRODUCT"]}]}
 {"index": "U+22CB", "entries": [{"text": "\u22cb", "entities": ["&leftthreetimes;", "&lthree;"], "points": ["U+22CB"], "names": ["LEFT SEMIDIRECT PRODUCT"]}]}
+{"index": "U+22CC", "entries": [{"text": "\u22cc", "entities": ["&rightthreetimes;", "&rthree;"], "points": ["U+22CC"], "names": ["RIGHT SEMIDIRECT PRODUCT"]}]}
