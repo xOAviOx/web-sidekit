@@ -10,3 +10,4 @@
 {"index": "U+230A", "entries": [{"text": "\u230a", "entities": ["&LeftFloor;", "&lfloor;"], "points": ["U+230A"], "names": ["LEFT FLOOR"]}]}
 {"index": "U+230B", "entries": [{"text": "\u230b", "entities": ["&RightFloor;", "&rfloor;"], "points": ["U+230B"], "names": ["RIGHT FLOOR"]}]}
 {"index": "U+230C", "entries": [{"text": "\u230c", "entities": ["&drcrop;"], "points": ["U+230C"], "names": ["BOTTOM RIGHT CROP"]}]}
+{"index": "U+230D", "entries": [{"text": "\u230d", "entities": ["&dlcrop;"], "points": ["U+230D"], "names": ["BOTTOM LEFT CROP"]}]}
