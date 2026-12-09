@@ -7,3 +7,4 @@
 {"index": "U+22CF", "entries": [{"text": "\u22cf", "entities": ["&curlywedge;", "&cuwed;"], "points": ["U+22CF"], "names": ["CURLY LOGICAL AND"]}]}
 {"index": "U+22D0", "entries": [{"text": "\u22d0", "entities": ["&Sub;", "&Subset;"], "points": ["U+22D0"], "names": ["DOUBLE SUBSET"]}]}
 {"index": "U+22D1", "entries": [{"text": "\u22d1", "entities": ["&Sup;", "&Supset;"], "points": ["U+22D1"], "names": ["DOUBLE SUPERSET"]}]}
+{"index": "U+22D2", "entries": [{"text": "\u22d2", "entities": ["&Cap;"], "points": ["U+22D2"], "names": ["DOUBLE INTERSECTION"]}]}
