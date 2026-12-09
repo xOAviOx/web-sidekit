@@ -42,3 +42,4 @@
 {"index": "U+22C0", "entries": [{"text": "\u22c0", "entities": ["&Wedge;", "&bigwedge;", "&xwedge;"], "points": ["U+22C0"], "names": ["N-ARY LOGICAL AND"]}]}
 {"index": "U+22C1", "entries": [{"text": "\u22c1", "entities": ["&Vee;", "&bigvee;", "&xvee;"], "points": ["U+22C1"], "names": ["N-ARY LOGICAL OR"]}]}
 {"index": "U+22C2", "entries": [{"text": "\u22c2", "entities": ["&Intersection;", "&bigcap;", "&xcap;"], "points": ["U+22C2"], "names": ["N-ARY INTERSECTION"]}]}
+{"index": "U+22C3", "entries": [{"text": "\u22c3", "entities": ["&Union;", "&bigcup;", "&xcup;"], "points": ["U+22C3"], "names": ["N-ARY UNION"]}]}
