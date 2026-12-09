@@ -1,0 +1,19 @@
+{
+  "single": {
+    "input": {
+      "count": 1,
+      "size": 1,
+      "page": 1
+    },
+    "output": {
+      "pages": 1,
+      "window": {
+        "offset": 0,
+        "limit": 1
+      },
+      "neighbors": [
+        1
+      ]
+    }
+  }
+}
