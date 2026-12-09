@@ -34,3 +34,4 @@
 {"index": "U+22EA", "entries": [{"text": "\u22ea", "entities": ["&NotLeftTriangle;", "&nltri;", "&ntriangleleft;"], "points": ["U+22EA"], "names": ["NOT NORMAL SUBGROUP OF"]}]}
 {"index": "U+22EB", "entries": [{"text": "\u22eb", "entities": ["&NotRightTriangle;", "&nrtri;", "&ntriangleright;"], "points": ["U+22EB"], "names": ["DOES NOT CONTAIN AS NORMAL SUBGROUP"]}]}
 {"index": "U+22EC", "entries": [{"text": "\u22ec", "entities": ["&NotLeftTriangleEqual;", "&nltrie;", "&ntrianglelefteq;"], "points": ["U+22EC"], "names": ["NOT NORMAL SUBGROUP OF OR EQUAL TO"]}]}
+{"index": "U+22ED", "entries": [{"text": "\u22ed", "entities": ["&NotRightTriangleEqual;", "&nrtrie;", "&ntrianglerighteq;"], "points": ["U+22ED"], "names": ["DOES NOT CONTAIN AS NORMAL SUBGROUP OR EQUAL"]}]}
