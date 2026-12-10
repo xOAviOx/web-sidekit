@@ -37,3 +37,4 @@
 {"index": "U+23B6", "entries": [{"text": "\u23b6", "entities": ["&bbrktbrk;"], "points": ["U+23B6"], "names": ["BOTTOM SQUARE BRACKET OVER TOP SQUARE BRACKET"]}]}
 {"index": "U+23DC", "entries": [{"text": "\u23dc", "entities": ["&OverParenthesis;"], "points": ["U+23DC"], "names": ["TOP PARENTHESIS"]}]}
 {"index": "U+23DD", "entries": [{"text": "\u23dd", "entities": ["&UnderParenthesis;"], "points": ["U+23DD"], "names": ["BOTTOM PARENTHESIS"]}]}
+{"index": "U+23DE", "entries": [{"text": "\u23de", "entities": ["&OverBrace;"], "points": ["U+23DE"], "names": ["TOP CURLY BRACKET"]}]}
