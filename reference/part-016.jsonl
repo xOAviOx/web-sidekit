@@ -36,3 +36,4 @@
 {"index": "U+2580", "entries": [{"text": "\u2580", "entities": ["&uhblk;"], "points": ["U+2580"], "names": ["UPPER HALF BLOCK"]}]}
 {"index": "U+2584", "entries": [{"text": "\u2584", "entities": ["&lhblk;"], "points": ["U+2584"], "names": ["LOWER HALF BLOCK"]}]}
 {"index": "U+2588", "entries": [{"text": "\u2588", "entities": ["&block;"], "points": ["U+2588"], "names": ["FULL BLOCK"]}]}
+{"index": "U+2591", "entries": [{"text": "\u2591", "entities": ["&blk14;"], "points": ["U+2591"], "names": ["LIGHT SHADE"]}]}
