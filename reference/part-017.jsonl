@@ -9,3 +9,4 @@
 {"index": "U+25CB", "entries": [{"text": "\u25cb", "entities": ["&cir;"], "points": ["U+25CB"], "names": ["WHITE CIRCLE"]}]}
 {"index": "U+25EC", "entries": [{"text": "\u25ec", "entities": ["&tridot;"], "points": ["U+25EC"], "names": ["WHITE UP-POINTING TRIANGLE WITH DOT"]}]}
 {"index": "U+25EF", "entries": [{"text": "\u25ef", "entities": ["&bigcirc;", "&xcirc;"], "points": ["U+25EF"], "names": ["LARGE CIRCLE"]}]}
+{"index": "U+25F8", "entries": [{"text": "\u25f8", "entities": ["&ultri;"], "points": ["U+25F8"], "names": ["UPPER LEFT TRIANGLE"]}]}
