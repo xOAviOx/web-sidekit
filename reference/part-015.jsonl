@@ -39,3 +39,4 @@
 {"index": "U+23DD", "entries": [{"text": "\u23dd", "entities": ["&UnderParenthesis;"], "points": ["U+23DD"], "names": ["BOTTOM PARENTHESIS"]}]}
 {"index": "U+23DE", "entries": [{"text": "\u23de", "entities": ["&OverBrace;"], "points": ["U+23DE"], "names": ["TOP CURLY BRACKET"]}]}
 {"index": "U+23DF", "entries": [{"text": "\u23df", "entities": ["&UnderBrace;"], "points": ["U+23DF"], "names": ["BOTTOM CURLY BRACKET"]}]}
+{"index": "U+23E2", "entries": [{"text": "\u23e2", "entities": ["&trpezium;"], "points": ["U+23E2"], "names": ["WHITE TRAPEZIUM"]}]}
