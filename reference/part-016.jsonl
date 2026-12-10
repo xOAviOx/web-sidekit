@@ -15,3 +15,4 @@
 {"index": "U+2558", "entries": [{"text": "\u2558", "entities": ["&boxuR;"], "points": ["U+2558"], "names": ["BOX DRAWINGS UP SINGLE AND RIGHT DOUBLE"]}]}
 {"index": "U+2559", "entries": [{"text": "\u2559", "entities": ["&boxUr;"], "points": ["U+2559"], "names": ["BOX DRAWINGS UP DOUBLE AND RIGHT SINGLE"]}]}
 {"index": "U+255A", "entries": [{"text": "\u255a", "entities": ["&boxUR;"], "points": ["U+255A"], "names": ["BOX DRAWINGS DOUBLE UP AND RIGHT"]}]}
+{"index": "U+255B", "entries": [{"text": "\u255b", "entities": ["&boxuL;"], "points": ["U+255B"], "names": ["BOX DRAWINGS UP SINGLE AND LEFT DOUBLE"]}]}
