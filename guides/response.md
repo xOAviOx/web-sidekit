@@ -13,3 +13,15 @@ python3 run.py response fields '[{"id":1,"title":"One"},{"id":2}]'
 ```json
 ["id", "title"]
 ```
+
+## `common`
+
+Find fields present in every record.
+
+```sh
+python3 run.py response common '[{"id":1,"title":"One"},{"id":2}]'
+```
+
+```json
+["id"]
+```
