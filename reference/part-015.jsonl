@@ -34,3 +34,4 @@
 {"index": "U+23B1", "entries": [{"text": "\u23b1", "entities": ["&rmoust;", "&rmoustache;"], "points": ["U+23B1"], "names": ["UPPER RIGHT OR LOWER LEFT CURLY BRACKET SECTION"]}]}
 {"index": "U+23B4", "entries": [{"text": "\u23b4", "entities": ["&OverBracket;", "&tbrk;"], "points": ["U+23B4"], "names": ["TOP SQUARE BRACKET"]}]}
 {"index": "U+23B5", "entries": [{"text": "\u23b5", "entities": ["&UnderBracket;", "&bbrk;"], "points": ["U+23B5"], "names": ["BOTTOM SQUARE BRACKET"]}]}
+{"index": "U+23B6", "entries": [{"text": "\u23b6", "entities": ["&bbrktbrk;"], "points": ["U+23B6"], "names": ["BOTTOM SQUARE BRACKET OVER TOP SQUARE BRACKET"]}]}
