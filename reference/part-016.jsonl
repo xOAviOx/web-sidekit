@@ -39,3 +39,4 @@
 {"index": "U+2591", "entries": [{"text": "\u2591", "entities": ["&blk14;"], "points": ["U+2591"], "names": ["LIGHT SHADE"]}]}
 {"index": "U+2592", "entries": [{"text": "\u2592", "entities": ["&blk12;"], "points": ["U+2592"], "names": ["MEDIUM SHADE"]}]}
 {"index": "U+2593", "entries": [{"text": "\u2593", "entities": ["&blk34;"], "points": ["U+2593"], "names": ["DARK SHADE"]}]}
+{"index": "U+25A1", "entries": [{"text": "\u25a1", "entities": ["&Square;", "&squ;", "&square;"], "points": ["U+25A1"], "names": ["WHITE SQUARE"]}]}
