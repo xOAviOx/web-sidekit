@@ -47,3 +47,4 @@
 {"index": "U+2502", "entries": [{"text": "\u2502", "entities": ["&boxv;"], "points": ["U+2502"], "names": ["BOX DRAWINGS LIGHT VERTICAL"]}]}
 {"index": "U+250C", "entries": [{"text": "\u250c", "entities": ["&boxdr;"], "points": ["U+250C"], "names": ["BOX DRAWINGS LIGHT DOWN AND RIGHT"]}]}
 {"index": "U+2510", "entries": [{"text": "\u2510", "entities": ["&boxdl;"], "points": ["U+2510"], "names": ["BOX DRAWINGS LIGHT DOWN AND LEFT"]}]}
+{"index": "U+2514", "entries": [{"text": "\u2514", "entities": ["&boxur;"], "points": ["U+2514"], "names": ["BOX DRAWINGS LIGHT UP AND RIGHT"]}]}
