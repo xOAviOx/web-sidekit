@@ -2,3 +2,4 @@
 {"index": "U+251C", "entries": [{"text": "\u251c", "entities": ["&boxvr;"], "points": ["U+251C"], "names": ["BOX DRAWINGS LIGHT VERTICAL AND RIGHT"]}]}
 {"index": "U+2524", "entries": [{"text": "\u2524", "entities": ["&boxvl;"], "points": ["U+2524"], "names": ["BOX DRAWINGS LIGHT VERTICAL AND LEFT"]}]}
 {"index": "U+252C", "entries": [{"text": "\u252c", "entities": ["&boxhd;"], "points": ["U+252C"], "names": ["BOX DRAWINGS LIGHT DOWN AND HORIZONTAL"]}]}
+{"index": "U+2534", "entries": [{"text": "\u2534", "entities": ["&boxhu;"], "points": ["U+2534"], "names": ["BOX DRAWINGS LIGHT UP AND HORIZONTAL"]}]}
