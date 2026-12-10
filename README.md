@@ -45,3 +45,4 @@ when the commits were created.
 | [headers](guides/headers.md) | Inspect HTTP header name and value pairs |
 | [http_dates](guides/http_dates.md) | Work with UTC epoch seconds for HTTP dates |
 | [pagination](guides/pagination.md) | Build page controls for an offset API |
+| [response](guides/response.md) | Inspect JSON arrays of API records |
