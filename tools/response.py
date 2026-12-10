@@ -9,3 +9,8 @@ def fields(rows):
 def common(rows):
     """Find fields present in every record."""
     return sorted(set.intersection(*(set(r) for r in rows))) if rows else []
+
+
+def missing(rows):
+    """Count absent keys independently of explicit nulls."""
+    return {k: sum(k not in row for row in rows) for k in fields(rows)}
