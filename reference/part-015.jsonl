@@ -31,3 +31,4 @@
 {"index": "U+233F", "entries": [{"text": "\u233f", "entities": ["&solbar;"], "points": ["U+233F"], "names": ["APL FUNCTIONAL SYMBOL SLASH BAR"]}]}
 {"index": "U+237C", "entries": [{"text": "\u237c", "entities": ["&angzarr;"], "points": ["U+237C"], "names": ["RIGHT ANGLE WITH DOWNWARDS ZIGZAG ARROW"]}]}
 {"index": "U+23B0", "entries": [{"text": "\u23b0", "entities": ["&lmoust;", "&lmoustache;"], "points": ["U+23B0"], "names": ["UPPER LEFT OR LOWER RIGHT CURLY BRACKET SECTION"]}]}
+{"index": "U+23B1", "entries": [{"text": "\u23b1", "entities": ["&rmoust;", "&rmoustache;"], "points": ["U+23B1"], "names": ["UPPER RIGHT OR LOWER LEFT CURLY BRACKET SECTION"]}]}
