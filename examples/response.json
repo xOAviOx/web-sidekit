@@ -1,0 +1,10 @@
+{
+  "none": {
+    "input": [],
+    "output": {
+      "fields": [],
+      "common": [],
+      "missing": {}
+    }
+  }
+}
