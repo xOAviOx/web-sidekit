@@ -5,3 +5,4 @@
 {"index": "U+25BF", "entries": [{"text": "\u25bf", "entities": ["&dtri;", "&triangledown;"], "points": ["U+25BF"], "names": ["WHITE DOWN-POINTING SMALL TRIANGLE"]}]}
 {"index": "U+25C2", "entries": [{"text": "\u25c2", "entities": ["&blacktriangleleft;", "&ltrif;"], "points": ["U+25C2"], "names": ["BLACK LEFT-POINTING SMALL TRIANGLE"]}]}
 {"index": "U+25C3", "entries": [{"text": "\u25c3", "entities": ["&ltri;", "&triangleleft;"], "points": ["U+25C3"], "names": ["WHITE LEFT-POINTING SMALL TRIANGLE"]}]}
+{"index": "U+25CA", "entries": [{"text": "\u25ca", "entities": ["&loz;", "&lozenge;"], "points": ["U+25CA"], "names": ["LOZENGE"]}]}
