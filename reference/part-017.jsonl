@@ -2,3 +2,4 @@
 {"index": "U+25B9", "entries": [{"text": "\u25b9", "entities": ["&rtri;", "&triangleright;"], "points": ["U+25B9"], "names": ["WHITE RIGHT-POINTING SMALL TRIANGLE"]}]}
 {"index": "U+25BD", "entries": [{"text": "\u25bd", "entities": ["&bigtriangledown;", "&xdtri;"], "points": ["U+25BD"], "names": ["WHITE DOWN-POINTING TRIANGLE"]}]}
 {"index": "U+25BE", "entries": [{"text": "\u25be", "entities": ["&blacktriangledown;", "&dtrif;"], "points": ["U+25BE"], "names": ["BLACK DOWN-POINTING SMALL TRIANGLE"]}]}
+{"index": "U+25BF", "entries": [{"text": "\u25bf", "entities": ["&dtri;", "&triangledown;"], "points": ["U+25BF"], "names": ["WHITE DOWN-POINTING SMALL TRIANGLE"]}]}
