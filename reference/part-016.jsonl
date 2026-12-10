@@ -6,3 +6,4 @@
 {"index": "U+253C", "entries": [{"text": "\u253c", "entities": ["&boxvh;"], "points": ["U+253C"], "names": ["BOX DRAWINGS LIGHT VERTICAL AND HORIZONTAL"]}]}
 {"index": "U+2550", "entries": [{"text": "\u2550", "entities": ["&boxH;"], "points": ["U+2550"], "names": ["BOX DRAWINGS DOUBLE HORIZONTAL"]}]}
 {"index": "U+2551", "entries": [{"text": "\u2551", "entities": ["&boxV;"], "points": ["U+2551"], "names": ["BOX DRAWINGS DOUBLE VERTICAL"]}]}
+{"index": "U+2552", "entries": [{"text": "\u2552", "entities": ["&boxdR;"], "points": ["U+2552"], "names": ["BOX DRAWINGS DOWN SINGLE AND RIGHT DOUBLE"]}]}
