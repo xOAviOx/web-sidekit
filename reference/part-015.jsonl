@@ -44,3 +44,4 @@
 {"index": "U+2423", "entries": [{"text": "\u2423", "entities": ["&blank;"], "points": ["U+2423"], "names": ["OPEN BOX"]}]}
 {"index": "U+24E2", "entries": [{"text": "\u24c8", "entities": ["&circledS;", "&oS;"], "points": ["U+24C8"], "names": ["CIRCLED LATIN CAPITAL LETTER S"]}]}
 {"index": "U+2500", "entries": [{"text": "\u2500", "entities": ["&HorizontalLine;", "&boxh;"], "points": ["U+2500"], "names": ["BOX DRAWINGS LIGHT HORIZONTAL"]}]}
+{"index": "U+2502", "entries": [{"text": "\u2502", "entities": ["&boxv;"], "points": ["U+2502"], "names": ["BOX DRAWINGS LIGHT VERTICAL"]}]}
