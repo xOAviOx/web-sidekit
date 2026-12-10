@@ -7,3 +7,7 @@ class TestResponse(unittest.TestCase):
     def test_fields(self):
         result = response.fields([{"x": 1, "y": None}, {"x": 2}])
         self.assertEqual(result, ["x", "y"])
+
+    def test_common(self):
+        result = response.common([{"x": 1, "y": None}, {"x": 2}])
+        self.assertEqual(result, ["x"])
