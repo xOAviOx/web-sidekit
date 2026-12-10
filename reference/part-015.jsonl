@@ -25,3 +25,4 @@
 {"index": "U+2322", "entries": [{"text": "\u2322", "entities": ["&frown;", "&sfrown;"], "points": ["U+2322"], "names": ["FROWN"]}]}
 {"index": "U+2323", "entries": [{"text": "\u2323", "entities": ["&smile;", "&ssmile;"], "points": ["U+2323"], "names": ["SMILE"]}]}
 {"index": "U+232D", "entries": [{"text": "\u232d", "entities": ["&cylcty;"], "points": ["U+232D"], "names": ["CYLINDRICITY"]}]}
+{"index": "U+232E", "entries": [{"text": "\u232e", "entities": ["&profalar;"], "points": ["U+232E"], "names": ["ALL AROUND-PROFILE"]}]}
