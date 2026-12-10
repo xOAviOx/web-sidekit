@@ -29,3 +29,4 @@
 {"index": "U+2336", "entries": [{"text": "\u2336", "entities": ["&topbot;"], "points": ["U+2336"], "names": ["APL FUNCTIONAL SYMBOL I-BEAM"]}]}
 {"index": "U+233D", "entries": [{"text": "\u233d", "entities": ["&ovbar;"], "points": ["U+233D"], "names": ["APL FUNCTIONAL SYMBOL CIRCLE STILE"]}]}
 {"index": "U+233F", "entries": [{"text": "\u233f", "entities": ["&solbar;"], "points": ["U+233F"], "names": ["APL FUNCTIONAL SYMBOL SLASH BAR"]}]}
+{"index": "U+237C", "entries": [{"text": "\u237c", "entities": ["&angzarr;"], "points": ["U+237C"], "names": ["RIGHT ANGLE WITH DOWNWARDS ZIGZAG ARROW"]}]}
