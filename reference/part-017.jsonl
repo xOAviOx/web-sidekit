@@ -14,3 +14,4 @@
 {"index": "U+25FA", "entries": [{"text": "\u25fa", "entities": ["&lltri;"], "points": ["U+25FA"], "names": ["LOWER LEFT TRIANGLE"]}]}
 {"index": "U+25FB", "entries": [{"text": "\u25fb", "entities": ["&EmptySmallSquare;"], "points": ["U+25FB"], "names": ["WHITE MEDIUM SQUARE"]}]}
 {"index": "U+25FC", "entries": [{"text": "\u25fc", "entities": ["&FilledSmallSquare;"], "points": ["U+25FC"], "names": ["BLACK MEDIUM SQUARE"]}]}
+{"index": "U+2605", "entries": [{"text": "\u2605", "entities": ["&bigstar;", "&starf;"], "points": ["U+2605"], "names": ["BLACK STAR"]}]}
