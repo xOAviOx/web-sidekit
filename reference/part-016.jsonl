@@ -45,3 +45,4 @@
 {"index": "U+25AD", "entries": [{"text": "\u25ad", "entities": ["&rect;"], "points": ["U+25AD"], "names": ["WHITE RECTANGLE"]}]}
 {"index": "U+25AE", "entries": [{"text": "\u25ae", "entities": ["&marker;"], "points": ["U+25AE"], "names": ["BLACK VERTICAL RECTANGLE"]}]}
 {"index": "U+25B1", "entries": [{"text": "\u25b1", "entities": ["&fltns;"], "points": ["U+25B1"], "names": ["WHITE PARALLELOGRAM"]}]}
+{"index": "U+25B3", "entries": [{"text": "\u25b3", "entities": ["&bigtriangleup;", "&xutri;"], "points": ["U+25B3"], "names": ["WHITE UP-POINTING TRIANGLE"]}]}
