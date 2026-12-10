@@ -28,3 +28,4 @@
 {"index": "U+2565", "entries": [{"text": "\u2565", "entities": ["&boxhD;"], "points": ["U+2565"], "names": ["BOX DRAWINGS DOWN DOUBLE AND HORIZONTAL SINGLE"]}]}
 {"index": "U+2566", "entries": [{"text": "\u2566", "entities": ["&boxHD;"], "points": ["U+2566"], "names": ["BOX DRAWINGS DOUBLE DOWN AND HORIZONTAL"]}]}
 {"index": "U+2567", "entries": [{"text": "\u2567", "entities": ["&boxHu;"], "points": ["U+2567"], "names": ["BOX DRAWINGS UP SINGLE AND HORIZONTAL DOUBLE"]}]}
+{"index": "U+2568", "entries": [{"text": "\u2568", "entities": ["&boxhU;"], "points": ["U+2568"], "names": ["BOX DRAWINGS UP DOUBLE AND HORIZONTAL SINGLE"]}]}
