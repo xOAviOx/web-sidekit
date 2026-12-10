@@ -41,3 +41,4 @@
 {"index": "U+2593", "entries": [{"text": "\u2593", "entities": ["&blk34;"], "points": ["U+2593"], "names": ["DARK SHADE"]}]}
 {"index": "U+25A1", "entries": [{"text": "\u25a1", "entities": ["&Square;", "&squ;", "&square;"], "points": ["U+25A1"], "names": ["WHITE SQUARE"]}]}
 {"index": "U+25AA", "entries": [{"text": "\u25aa", "entities": ["&FilledVerySmallSquare;", "&blacksquare;", "&squarf;", "&squf;"], "points": ["U+25AA"], "names": ["BLACK SMALL SQUARE"]}]}
+{"index": "U+25AB", "entries": [{"text": "\u25ab", "entities": ["&EmptyVerySmallSquare;"], "points": ["U+25AB"], "names": ["WHITE SMALL SQUARE"]}]}
