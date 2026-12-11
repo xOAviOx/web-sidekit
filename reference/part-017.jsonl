@@ -20,3 +20,4 @@
 {"index": "U+2640", "entries": [{"text": "\u2640", "entities": ["&female;"], "points": ["U+2640"], "names": ["FEMALE SIGN"]}]}
 {"index": "U+2642", "entries": [{"text": "\u2642", "entities": ["&male;"], "points": ["U+2642"], "names": ["MALE SIGN"]}]}
 {"index": "U+2660", "entries": [{"text": "\u2660", "entities": ["&spades;", "&spadesuit;"], "points": ["U+2660"], "names": ["BLACK SPADE SUIT"]}]}
+{"index": "U+2663", "entries": [{"text": "\u2663", "entities": ["&clubs;", "&clubsuit;"], "points": ["U+2663"], "names": ["BLACK CLUB SUIT"]}]}
