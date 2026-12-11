@@ -1,0 +1,10 @@
+{
+  "empty": {
+    "input": {},
+    "output": {
+      "compact": "{}",
+      "stable": "{}",
+      "saving": 0
+    }
+  }
+}
