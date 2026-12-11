@@ -9,3 +9,4 @@
 {"index": "U+2959", "entries": [{"text": "\u2959", "entities": ["&LeftDownVectorBar;"], "points": ["U+2959"], "names": ["DOWNWARDS HARPOON WITH BARB LEFT TO BAR"]}]}
 {"index": "U+295A", "entries": [{"text": "\u295a", "entities": ["&LeftTeeVector;"], "points": ["U+295A"], "names": ["LEFTWARDS HARPOON WITH BARB UP FROM BAR"]}]}
 {"index": "U+295B", "entries": [{"text": "\u295b", "entities": ["&RightTeeVector;"], "points": ["U+295B"], "names": ["RIGHTWARDS HARPOON WITH BARB UP FROM BAR"]}]}
+{"index": "U+295C", "entries": [{"text": "\u295c", "entities": ["&RightUpTeeVector;"], "points": ["U+295C"], "names": ["UPWARDS HARPOON WITH BARB RIGHT FROM BAR"]}]}
