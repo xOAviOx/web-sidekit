@@ -26,3 +26,4 @@
 {"index": "U+2923", "entries": [{"text": "\u2923", "entities": ["&nwarhk;"], "points": ["U+2923"], "names": ["NORTH WEST ARROW WITH HOOK"]}]}
 {"index": "U+2924", "entries": [{"text": "\u2924", "entities": ["&nearhk;"], "points": ["U+2924"], "names": ["NORTH EAST ARROW WITH HOOK"]}]}
 {"index": "U+2925", "entries": [{"text": "\u2925", "entities": ["&hksearow;", "&searhk;"], "points": ["U+2925"], "names": ["SOUTH EAST ARROW WITH HOOK"]}]}
+{"index": "U+2926", "entries": [{"text": "\u2926", "entities": ["&hkswarow;", "&swarhk;"], "points": ["U+2926"], "names": ["SOUTH WEST ARROW WITH HOOK"]}]}
