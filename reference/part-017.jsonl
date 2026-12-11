@@ -28,3 +28,4 @@
 {"index": "U+266E", "entries": [{"text": "\u266e", "entities": ["&natur;", "&natural;"], "points": ["U+266E"], "names": ["MUSIC NATURAL SIGN"]}]}
 {"index": "U+266F", "entries": [{"text": "\u266f", "entities": ["&sharp;"], "points": ["U+266F"], "names": ["MUSIC SHARP SIGN"]}]}
 {"index": "U+2713", "entries": [{"text": "\u2713", "entities": ["&check;", "&checkmark;"], "points": ["U+2713"], "names": ["CHECK MARK"]}]}
+{"index": "U+2717", "entries": [{"text": "\u2717", "entities": ["&cross;"], "points": ["U+2717"], "names": ["BALLOT X"]}]}
