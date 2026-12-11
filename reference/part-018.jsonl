@@ -30,3 +30,4 @@
 {"index": "U+2927", "entries": [{"text": "\u2927", "entities": ["&nwnear;"], "points": ["U+2927"], "names": ["NORTH WEST ARROW AND NORTH EAST ARROW"]}]}
 {"index": "U+2928", "entries": [{"text": "\u2928", "entities": ["&nesear;", "&toea;"], "points": ["U+2928"], "names": ["NORTH EAST ARROW AND SOUTH EAST ARROW"]}]}
 {"index": "U+2929", "entries": [{"text": "\u2929", "entities": ["&seswar;", "&tosa;"], "points": ["U+2929"], "names": ["SOUTH EAST ARROW AND SOUTH WEST ARROW"]}]}
+{"index": "U+292A", "entries": [{"text": "\u292a", "entities": ["&swnwar;"], "points": ["U+292A"], "names": ["SOUTH WEST ARROW AND NORTH WEST ARROW"]}]}
