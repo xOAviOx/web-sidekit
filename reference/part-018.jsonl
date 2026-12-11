@@ -2,3 +2,4 @@
 {"index": "U+27FA", "entries": [{"text": "\u27fa", "entities": ["&DoubleLongLeftRightArrow;", "&Longleftrightarrow;", "&xhArr;"], "points": ["U+27FA"], "names": ["LONG LEFT RIGHT DOUBLE ARROW"]}]}
 {"index": "U+27FC", "entries": [{"text": "\u27fc", "entities": ["&longmapsto;", "&xmap;"], "points": ["U+27FC"], "names": ["LONG RIGHTWARDS ARROW FROM BAR"]}]}
 {"index": "U+27FF", "entries": [{"text": "\u27ff", "entities": ["&dzigrarr;"], "points": ["U+27FF"], "names": ["LONG RIGHTWARDS SQUIGGLE ARROW"]}]}
+{"index": "U+2902", "entries": [{"text": "\u2902", "entities": ["&nvlArr;"], "points": ["U+2902"], "names": ["LEFTWARDS DOUBLE ARROW WITH VERTICAL STROKE"]}]}
