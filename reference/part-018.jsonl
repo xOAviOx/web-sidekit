@@ -19,3 +19,4 @@
 {"index": "U+291A", "entries": [{"text": "\u291a", "entities": ["&ratail;"], "points": ["U+291A"], "names": ["RIGHTWARDS ARROW-TAIL"]}]}
 {"index": "U+291B", "entries": [{"text": "\u291b", "entities": ["&lAtail;"], "points": ["U+291B"], "names": ["LEFTWARDS DOUBLE ARROW-TAIL"]}]}
 {"index": "U+291C", "entries": [{"text": "\u291c", "entities": ["&rAtail;"], "points": ["U+291C"], "names": ["RIGHTWARDS DOUBLE ARROW-TAIL"]}]}
+{"index": "U+291D", "entries": [{"text": "\u291d", "entities": ["&larrfs;"], "points": ["U+291D"], "names": ["LEFTWARDS ARROW TO BLACK DIAMOND"]}]}
