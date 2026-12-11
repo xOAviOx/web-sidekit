@@ -13,3 +13,15 @@ python3 run.py json_text compact '{"z":"ok","a":true}'
 ```json
 "{\"z\":\"ok\",\"a\":true}"
 ```
+
+## `stable`
+
+Sort object keys recursively for readable snapshots.
+
+```sh
+python3 run.py json_text stable '{"z":"ok","a":true}'
+```
+
+```json
+"{\n  \"a\": true,\n  \"z\": \"ok\"\n}"
+```
