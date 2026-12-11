@@ -1,3 +1,4 @@
 {"index": "U+27F9", "entries": [{"text": "\u27f9", "entities": ["&DoubleLongRightArrow;", "&Longrightarrow;", "&xrArr;"], "points": ["U+27F9"], "names": ["LONG RIGHTWARDS DOUBLE ARROW"]}]}
 {"index": "U+27FA", "entries": [{"text": "\u27fa", "entities": ["&DoubleLongLeftRightArrow;", "&Longleftrightarrow;", "&xhArr;"], "points": ["U+27FA"], "names": ["LONG LEFT RIGHT DOUBLE ARROW"]}]}
 {"index": "U+27FC", "entries": [{"text": "\u27fc", "entities": ["&longmapsto;", "&xmap;"], "points": ["U+27FC"], "names": ["LONG RIGHTWARDS ARROW FROM BAR"]}]}
+{"index": "U+27FF", "entries": [{"text": "\u27ff", "entities": ["&dzigrarr;"], "points": ["U+27FF"], "names": ["LONG RIGHTWARDS SQUIGGLE ARROW"]}]}
