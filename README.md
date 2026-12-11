@@ -46,3 +46,4 @@ when the commits were created.
 | [http_dates](guides/http_dates.md) | Work with UTC epoch seconds for HTTP dates |
 | [pagination](guides/pagination.md) | Build page controls for an offset API |
 | [response](guides/response.md) | Inspect JSON arrays of API records |
+| [json_text](guides/json_text.md) | Format and measure JSON payloads |
