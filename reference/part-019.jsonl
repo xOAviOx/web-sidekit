@@ -2,3 +2,4 @@
 {"index": "U+2952", "entries": [{"text": "\u2952", "entities": ["&LeftVectorBar;"], "points": ["U+2952"], "names": ["LEFTWARDS HARPOON WITH BARB UP TO BAR"]}]}
 {"index": "U+2953", "entries": [{"text": "\u2953", "entities": ["&RightVectorBar;"], "points": ["U+2953"], "names": ["RIGHTWARDS HARPOON WITH BARB UP TO BAR"]}]}
 {"index": "U+2954", "entries": [{"text": "\u2954", "entities": ["&RightUpVectorBar;"], "points": ["U+2954"], "names": ["UPWARDS HARPOON WITH BARB RIGHT TO BAR"]}]}
+{"index": "U+2955", "entries": [{"text": "\u2955", "entities": ["&RightDownVectorBar;"], "points": ["U+2955"], "names": ["DOWNWARDS HARPOON WITH BARB RIGHT TO BAR"]}]}
