@@ -36,3 +36,4 @@
 {"index": "U+2935", "entries": [{"text": "\u2935", "entities": ["&cudarrr;"], "points": ["U+2935"], "names": ["ARROW POINTING RIGHTWARDS THEN CURVING DOWNWARDS"]}]}
 {"index": "U+2936", "entries": [{"text": "\u2936", "entities": ["&ldca;"], "points": ["U+2936"], "names": ["ARROW POINTING DOWNWARDS THEN CURVING LEFTWARDS"]}]}
 {"index": "U+2937", "entries": [{"text": "\u2937", "entities": ["&rdca;"], "points": ["U+2937"], "names": ["ARROW POINTING DOWNWARDS THEN CURVING RIGHTWARDS"]}]}
+{"index": "U+2938", "entries": [{"text": "\u2938", "entities": ["&cudarrl;"], "points": ["U+2938"], "names": ["RIGHT-SIDE ARC CLOCKWISE ARROW"]}]}
