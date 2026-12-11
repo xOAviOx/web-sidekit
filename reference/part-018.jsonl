@@ -44,3 +44,4 @@
 {"index": "U+2948", "entries": [{"text": "\u2948", "entities": ["&harrcir;"], "points": ["U+2948"], "names": ["LEFT RIGHT ARROW THROUGH SMALL CIRCLE"]}]}
 {"index": "U+2949", "entries": [{"text": "\u2949", "entities": ["&Uarrocir;"], "points": ["U+2949"], "names": ["UPWARDS TWO-HEADED ARROW FROM SMALL CIRCLE"]}]}
 {"index": "U+294A", "entries": [{"text": "\u294a", "entities": ["&lurdshar;"], "points": ["U+294A"], "names": ["LEFT BARB UP RIGHT BARB DOWN HARPOON"]}]}
+{"index": "U+294B", "entries": [{"text": "\u294b", "entities": ["&ldrushar;"], "points": ["U+294B"], "names": ["LEFT BARB DOWN RIGHT BARB UP HARPOON"]}]}
