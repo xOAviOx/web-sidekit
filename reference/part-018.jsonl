@@ -47,3 +47,4 @@
 {"index": "U+294B", "entries": [{"text": "\u294b", "entities": ["&ldrushar;"], "points": ["U+294B"], "names": ["LEFT BARB DOWN RIGHT BARB UP HARPOON"]}]}
 {"index": "U+294E", "entries": [{"text": "\u294e", "entities": ["&LeftRightVector;"], "points": ["U+294E"], "names": ["LEFT BARB UP RIGHT BARB UP HARPOON"]}]}
 {"index": "U+294F", "entries": [{"text": "\u294f", "entities": ["&RightUpDownVector;"], "points": ["U+294F"], "names": ["UP BARB RIGHT DOWN BARB RIGHT HARPOON"]}]}
+{"index": "U+2950", "entries": [{"text": "\u2950", "entities": ["&DownLeftRightVector;"], "points": ["U+2950"], "names": ["LEFT BARB DOWN RIGHT BARB DOWN HARPOON"]}]}
