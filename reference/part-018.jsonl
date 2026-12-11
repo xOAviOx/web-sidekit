@@ -42,3 +42,4 @@
 {"index": "U+293D", "entries": [{"text": "\u293d", "entities": ["&cularrp;"], "points": ["U+293D"], "names": ["TOP ARC ANTICLOCKWISE ARROW WITH PLUS"]}]}
 {"index": "U+2945", "entries": [{"text": "\u2945", "entities": ["&rarrpl;"], "points": ["U+2945"], "names": ["RIGHTWARDS ARROW WITH PLUS BELOW"]}]}
 {"index": "U+2948", "entries": [{"text": "\u2948", "entities": ["&harrcir;"], "points": ["U+2948"], "names": ["LEFT RIGHT ARROW THROUGH SMALL CIRCLE"]}]}
+{"index": "U+2949", "entries": [{"text": "\u2949", "entities": ["&Uarrocir;"], "points": ["U+2949"], "names": ["UPWARDS TWO-HEADED ARROW FROM SMALL CIRCLE"]}]}
