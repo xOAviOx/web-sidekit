@@ -25,3 +25,15 @@ python3 run.py json_text stable '{"z":"ok","a":true}'
 ```json
 "{\n  \"a\": true,\n  \"z\": \"ok\"\n}"
 ```
+
+## `saving`
+
+Measure UTF8 bytes saved versus indented output.
+
+```sh
+python3 run.py json_text saving '{"z":"ok","a":true}'
+```
+
+```json
+9
+```
