@@ -24,3 +24,4 @@
 {"index": "U+291F", "entries": [{"text": "\u291f", "entities": ["&larrbfs;"], "points": ["U+291F"], "names": ["LEFTWARDS ARROW FROM BAR TO BLACK DIAMOND"]}]}
 {"index": "U+2920", "entries": [{"text": "\u2920", "entities": ["&rarrbfs;"], "points": ["U+2920"], "names": ["RIGHTWARDS ARROW FROM BAR TO BLACK DIAMOND"]}]}
 {"index": "U+2923", "entries": [{"text": "\u2923", "entities": ["&nwarhk;"], "points": ["U+2923"], "names": ["NORTH WEST ARROW WITH HOOK"]}]}
+{"index": "U+2924", "entries": [{"text": "\u2924", "entities": ["&nearhk;"], "points": ["U+2924"], "names": ["NORTH EAST ARROW WITH HOOK"]}]}
