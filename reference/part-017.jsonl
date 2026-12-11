@@ -30,3 +30,4 @@
 {"index": "U+2713", "entries": [{"text": "\u2713", "entities": ["&check;", "&checkmark;"], "points": ["U+2713"], "names": ["CHECK MARK"]}]}
 {"index": "U+2717", "entries": [{"text": "\u2717", "entities": ["&cross;"], "points": ["U+2717"], "names": ["BALLOT X"]}]}
 {"index": "U+2720", "entries": [{"text": "\u2720", "entities": ["&malt;", "&maltese;"], "points": ["U+2720"], "names": ["MALTESE CROSS"]}]}
+{"index": "U+2736", "entries": [{"text": "\u2736", "entities": ["&sext;"], "points": ["U+2736"], "names": ["SIX POINTED BLACK STAR"]}]}
