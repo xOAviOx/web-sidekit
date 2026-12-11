@@ -13,3 +13,8 @@ def stable(value):
     return json.dumps(
         value, sort_keys=True, indent=2, ensure_ascii=False, allow_nan=False
     )
+
+
+def saving(value):
+    """Measure UTF8 bytes saved versus indented output."""
+    return len(stable(value).encode()) - len(compact(value).encode())
