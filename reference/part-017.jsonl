@@ -43,3 +43,4 @@
 {"index": "U+27EA", "entries": [{"text": "\u27ea", "entities": ["&Lang;"], "points": ["U+27EA"], "names": ["MATHEMATICAL LEFT DOUBLE ANGLE BRACKET"]}]}
 {"index": "U+27EB", "entries": [{"text": "\u27eb", "entities": ["&Rang;"], "points": ["U+27EB"], "names": ["MATHEMATICAL RIGHT DOUBLE ANGLE BRACKET"]}]}
 {"index": "U+27EC", "entries": [{"text": "\u27ec", "entities": ["&loang;"], "points": ["U+27EC"], "names": ["MATHEMATICAL LEFT WHITE TORTOISE SHELL BRACKET"]}]}
+{"index": "U+27ED", "entries": [{"text": "\u27ed", "entities": ["&roang;"], "points": ["U+27ED"], "names": ["MATHEMATICAL RIGHT WHITE TORTOISE SHELL BRACKET"]}]}
