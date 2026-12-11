@@ -16,3 +16,4 @@
 {"index": "U+2913", "entries": [{"text": "\u2913", "entities": ["&DownArrowBar;"], "points": ["U+2913"], "names": ["DOWNWARDS ARROW TO BAR"]}]}
 {"index": "U+2916", "entries": [{"text": "\u2916", "entities": ["&Rarrtl;"], "points": ["U+2916"], "names": ["RIGHTWARDS TWO-HEADED ARROW WITH TAIL"]}]}
 {"index": "U+2919", "entries": [{"text": "\u2919", "entities": ["&latail;"], "points": ["U+2919"], "names": ["LEFTWARDS ARROW-TAIL"]}]}
+{"index": "U+291A", "entries": [{"text": "\u291a", "entities": ["&ratail;"], "points": ["U+291A"], "names": ["RIGHTWARDS ARROW-TAIL"]}]}
