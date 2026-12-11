@@ -40,3 +40,4 @@
 {"index": "U+2939", "entries": [{"text": "\u2939", "entities": ["&larrpl;"], "points": ["U+2939"], "names": ["LEFT-SIDE ARC ANTICLOCKWISE ARROW"]}]}
 {"index": "U+293C", "entries": [{"text": "\u293c", "entities": ["&curarrm;"], "points": ["U+293C"], "names": ["TOP ARC CLOCKWISE ARROW WITH MINUS"]}]}
 {"index": "U+293D", "entries": [{"text": "\u293d", "entities": ["&cularrp;"], "points": ["U+293D"], "names": ["TOP ARC ANTICLOCKWISE ARROW WITH PLUS"]}]}
+{"index": "U+2945", "entries": [{"text": "\u2945", "entities": ["&rarrpl;"], "points": ["U+2945"], "names": ["RIGHTWARDS ARROW WITH PLUS BELOW"]}]}
