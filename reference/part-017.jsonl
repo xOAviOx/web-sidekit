@@ -41,3 +41,4 @@
 {"index": "U+27E8", "entries": [{"text": "\u27e8", "entities": ["&LeftAngleBracket;", "&lang;", "&langle;"], "points": ["U+27E8"], "names": ["MATHEMATICAL LEFT ANGLE BRACKET"]}]}
 {"index": "U+27E9", "entries": [{"text": "\u27e9", "entities": ["&RightAngleBracket;", "&rang;", "&rangle;"], "points": ["U+27E9"], "names": ["MATHEMATICAL RIGHT ANGLE BRACKET"]}]}
 {"index": "U+27EA", "entries": [{"text": "\u27ea", "entities": ["&Lang;"], "points": ["U+27EA"], "names": ["MATHEMATICAL LEFT DOUBLE ANGLE BRACKET"]}]}
+{"index": "U+27EB", "entries": [{"text": "\u27eb", "entities": ["&Rang;"], "points": ["U+27EB"], "names": ["MATHEMATICAL RIGHT DOUBLE ANGLE BRACKET"]}]}
