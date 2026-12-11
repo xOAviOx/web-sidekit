@@ -21,3 +21,4 @@
 {"index": "U+291C", "entries": [{"text": "\u291c", "entities": ["&rAtail;"], "points": ["U+291C"], "names": ["RIGHTWARDS DOUBLE ARROW-TAIL"]}]}
 {"index": "U+291D", "entries": [{"text": "\u291d", "entities": ["&larrfs;"], "points": ["U+291D"], "names": ["LEFTWARDS ARROW TO BLACK DIAMOND"]}]}
 {"index": "U+291E", "entries": [{"text": "\u291e", "entities": ["&rarrfs;"], "points": ["U+291E"], "names": ["RIGHTWARDS ARROW TO BLACK DIAMOND"]}]}
+{"index": "U+291F", "entries": [{"text": "\u291f", "entities": ["&larrbfs;"], "points": ["U+291F"], "names": ["LEFTWARDS ARROW FROM BAR TO BLACK DIAMOND"]}]}
