@@ -10,3 +10,4 @@
 {"index": "U+290D", "entries": [{"text": "\u290d", "entities": ["&bkarow;", "&rbarr;"], "points": ["U+290D"], "names": ["RIGHTWARDS DOUBLE DASH ARROW"]}]}
 {"index": "U+290E", "entries": [{"text": "\u290e", "entities": ["&lBarr;"], "points": ["U+290E"], "names": ["LEFTWARDS TRIPLE DASH ARROW"]}]}
 {"index": "U+290F", "entries": [{"text": "\u290f", "entities": ["&dbkarow;", "&rBarr;"], "points": ["U+290F"], "names": ["RIGHTWARDS TRIPLE DASH ARROW"]}]}
+{"index": "U+2910", "entries": [{"text": "\u2910", "entities": ["&RBarr;", "&drbkarow;"], "points": ["U+2910"], "names": ["RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW"]}]}
