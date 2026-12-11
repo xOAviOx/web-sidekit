@@ -33,3 +33,4 @@
 {"index": "U+292A", "entries": [{"text": "\u292a", "entities": ["&swnwar;"], "points": ["U+292A"], "names": ["SOUTH WEST ARROW AND NORTH WEST ARROW"]}]}
 {"index": "U+2933", "entries": [{"text": "\u2933", "entities": ["&rarrc;"], "points": ["U+2933"], "names": ["WAVE ARROW POINTING DIRECTLY RIGHT"]}]}
 {"index": "U+2933 U+0338", "entries": [{"text": "\u2933\u0338", "entities": ["&nrarrc;"], "points": ["U+2933", "U+0338"], "names": ["WAVE ARROW POINTING DIRECTLY RIGHT", "COMBINING LONG SOLIDUS OVERLAY"]}]}
+{"index": "U+2935", "entries": [{"text": "\u2935", "entities": ["&cudarrr;"], "points": ["U+2935"], "names": ["ARROW POINTING RIGHTWARDS THEN CURVING DOWNWARDS"]}]}
