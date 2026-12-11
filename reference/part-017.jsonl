@@ -24,3 +24,4 @@
 {"index": "U+2665", "entries": [{"text": "\u2665", "entities": ["&hearts;", "&heartsuit;"], "points": ["U+2665"], "names": ["BLACK HEART SUIT"]}]}
 {"index": "U+2666", "entries": [{"text": "\u2666", "entities": ["&diamondsuit;", "&diams;"], "points": ["U+2666"], "names": ["BLACK DIAMOND SUIT"]}]}
 {"index": "U+266A", "entries": [{"text": "\u266a", "entities": ["&sung;"], "points": ["U+266A"], "names": ["EIGHTH NOTE"]}]}
+{"index": "U+266D", "entries": [{"text": "\u266d", "entities": ["&flat;"], "points": ["U+266D"], "names": ["MUSIC FLAT SIGN"]}]}
