@@ -33,3 +33,4 @@
 {"index": "U+2736", "entries": [{"text": "\u2736", "entities": ["&sext;"], "points": ["U+2736"], "names": ["SIX POINTED BLACK STAR"]}]}
 {"index": "U+2758", "entries": [{"text": "\u2758", "entities": ["&VerticalSeparator;"], "points": ["U+2758"], "names": ["LIGHT VERTICAL BAR"]}]}
 {"index": "U+2772", "entries": [{"text": "\u2772", "entities": ["&lbbrk;"], "points": ["U+2772"], "names": ["LIGHT LEFT TORTOISE SHELL BRACKET ORNAMENT"]}]}
+{"index": "U+2773", "entries": [{"text": "\u2773", "entities": ["&rbbrk;"], "points": ["U+2773"], "names": ["LIGHT RIGHT TORTOISE SHELL BRACKET ORNAMENT"]}]}
