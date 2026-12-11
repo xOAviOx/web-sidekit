@@ -37,3 +37,4 @@
 {"index": "U+27C8", "entries": [{"text": "\u27c8", "entities": ["&bsolhsub;"], "points": ["U+27C8"], "names": ["REVERSE SOLIDUS PRECEDING SUBSET"]}]}
 {"index": "U+27C9", "entries": [{"text": "\u27c9", "entities": ["&suphsol;"], "points": ["U+27C9"], "names": ["SUPERSET PRECEDING SOLIDUS"]}]}
 {"index": "U+27E6", "entries": [{"text": "\u27e6", "entities": ["&LeftDoubleBracket;", "&lobrk;"], "points": ["U+27E6"], "names": ["MATHEMATICAL LEFT WHITE SQUARE BRACKET"]}]}
+{"index": "U+27E7", "entries": [{"text": "\u27e7", "entities": ["&RightDoubleBracket;", "&robrk;"], "points": ["U+27E7"], "names": ["MATHEMATICAL RIGHT WHITE SQUARE BRACKET"]}]}
