@@ -7,3 +7,4 @@
 {"index": "U+2904", "entries": [{"text": "\u2904", "entities": ["&nvHarr;"], "points": ["U+2904"], "names": ["LEFT RIGHT DOUBLE ARROW WITH VERTICAL STROKE"]}]}
 {"index": "U+2905", "entries": [{"text": "\u2905", "entities": ["&Map;"], "points": ["U+2905"], "names": ["RIGHTWARDS TWO-HEADED ARROW FROM BAR"]}]}
 {"index": "U+290C", "entries": [{"text": "\u290c", "entities": ["&lbarr;"], "points": ["U+290C"], "names": ["LEFTWARDS DOUBLE DASH ARROW"]}]}
+{"index": "U+290D", "entries": [{"text": "\u290d", "entities": ["&bkarow;", "&rbarr;"], "points": ["U+290D"], "names": ["RIGHTWARDS DOUBLE DASH ARROW"]}]}
