@@ -45,3 +45,4 @@
 {"index": "U+27EC", "entries": [{"text": "\u27ec", "entities": ["&loang;"], "points": ["U+27EC"], "names": ["MATHEMATICAL LEFT WHITE TORTOISE SHELL BRACKET"]}]}
 {"index": "U+27ED", "entries": [{"text": "\u27ed", "entities": ["&roang;"], "points": ["U+27ED"], "names": ["MATHEMATICAL RIGHT WHITE TORTOISE SHELL BRACKET"]}]}
 {"index": "U+27F5", "entries": [{"text": "\u27f5", "entities": ["&LongLeftArrow;", "&longleftarrow;", "&xlarr;"], "points": ["U+27F5"], "names": ["LONG LEFTWARDS ARROW"]}]}
+{"index": "U+27F6", "entries": [{"text": "\u27f6", "entities": ["&LongRightArrow;", "&longrightarrow;", "&xrarr;"], "points": ["U+27F6"], "names": ["LONG RIGHTWARDS ARROW"]}]}
