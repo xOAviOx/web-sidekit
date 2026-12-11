@@ -32,3 +32,4 @@
 {"index": "U+2720", "entries": [{"text": "\u2720", "entities": ["&malt;", "&maltese;"], "points": ["U+2720"], "names": ["MALTESE CROSS"]}]}
 {"index": "U+2736", "entries": [{"text": "\u2736", "entities": ["&sext;"], "points": ["U+2736"], "names": ["SIX POINTED BLACK STAR"]}]}
 {"index": "U+2758", "entries": [{"text": "\u2758", "entities": ["&VerticalSeparator;"], "points": ["U+2758"], "names": ["LIGHT VERTICAL BAR"]}]}
+{"index": "U+2772", "entries": [{"text": "\u2772", "entities": ["&lbbrk;"], "points": ["U+2772"], "names": ["LIGHT LEFT TORTOISE SHELL BRACKET ORNAMENT"]}]}
