@@ -14,3 +14,4 @@
 {"index": "U+2911", "entries": [{"text": "\u2911", "entities": ["&DDotrahd;"], "points": ["U+2911"], "names": ["RIGHTWARDS ARROW WITH DOTTED STEM"]}]}
 {"index": "U+2912", "entries": [{"text": "\u2912", "entities": ["&UpArrowBar;"], "points": ["U+2912"], "names": ["UPWARDS ARROW TO BAR"]}]}
 {"index": "U+2913", "entries": [{"text": "\u2913", "entities": ["&DownArrowBar;"], "points": ["U+2913"], "names": ["DOWNWARDS ARROW TO BAR"]}]}
+{"index": "U+2916", "entries": [{"text": "\u2916", "entities": ["&Rarrtl;"], "points": ["U+2916"], "names": ["RIGHTWARDS TWO-HEADED ARROW WITH TAIL"]}]}
