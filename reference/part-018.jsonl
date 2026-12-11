@@ -12,3 +12,4 @@
 {"index": "U+290F", "entries": [{"text": "\u290f", "entities": ["&dbkarow;", "&rBarr;"], "points": ["U+290F"], "names": ["RIGHTWARDS TRIPLE DASH ARROW"]}]}
 {"index": "U+2910", "entries": [{"text": "\u2910", "entities": ["&RBarr;", "&drbkarow;"], "points": ["U+2910"], "names": ["RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW"]}]}
 {"index": "U+2911", "entries": [{"text": "\u2911", "entities": ["&DDotrahd;"], "points": ["U+2911"], "names": ["RIGHTWARDS ARROW WITH DOTTED STEM"]}]}
+{"index": "U+2912", "entries": [{"text": "\u2912", "entities": ["&UpArrowBar;"], "points": ["U+2912"], "names": ["UPWARDS ARROW TO BAR"]}]}
