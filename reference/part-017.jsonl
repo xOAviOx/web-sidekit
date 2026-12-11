@@ -22,3 +22,4 @@
 {"index": "U+2660", "entries": [{"text": "\u2660", "entities": ["&spades;", "&spadesuit;"], "points": ["U+2660"], "names": ["BLACK SPADE SUIT"]}]}
 {"index": "U+2663", "entries": [{"text": "\u2663", "entities": ["&clubs;", "&clubsuit;"], "points": ["U+2663"], "names": ["BLACK CLUB SUIT"]}]}
 {"index": "U+2665", "entries": [{"text": "\u2665", "entities": ["&hearts;", "&heartsuit;"], "points": ["U+2665"], "names": ["BLACK HEART SUIT"]}]}
+{"index": "U+2666", "entries": [{"text": "\u2666", "entities": ["&diamondsuit;", "&diams;"], "points": ["U+2666"], "names": ["BLACK DIAMOND SUIT"]}]}
