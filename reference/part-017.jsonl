@@ -35,3 +35,4 @@
 {"index": "U+2772", "entries": [{"text": "\u2772", "entities": ["&lbbrk;"], "points": ["U+2772"], "names": ["LIGHT LEFT TORTOISE SHELL BRACKET ORNAMENT"]}]}
 {"index": "U+2773", "entries": [{"text": "\u2773", "entities": ["&rbbrk;"], "points": ["U+2773"], "names": ["LIGHT RIGHT TORTOISE SHELL BRACKET ORNAMENT"]}]}
 {"index": "U+27C8", "entries": [{"text": "\u27c8", "entities": ["&bsolhsub;"], "points": ["U+27C8"], "names": ["REVERSE SOLIDUS PRECEDING SUBSET"]}]}
+{"index": "U+27C9", "entries": [{"text": "\u27c9", "entities": ["&suphsol;"], "points": ["U+27C9"], "names": ["SUPERSET PRECEDING SOLIDUS"]}]}
