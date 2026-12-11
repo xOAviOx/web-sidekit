@@ -11,3 +11,7 @@ class TestJsonText(unittest.TestCase):
     def test_stable(self):
         result = json_text.stable({"x": 1})
         self.assertEqual(result, '{\n  "x": 1\n}')
+
+    def test_saving(self):
+        result = json_text.saving({"x": 1})
+        self.assertEqual(result, 5)
