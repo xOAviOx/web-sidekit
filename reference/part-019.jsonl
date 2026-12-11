@@ -7,3 +7,4 @@
 {"index": "U+2957", "entries": [{"text": "\u2957", "entities": ["&DownRightVectorBar;"], "points": ["U+2957"], "names": ["RIGHTWARDS HARPOON WITH BARB DOWN TO BAR"]}]}
 {"index": "U+2958", "entries": [{"text": "\u2958", "entities": ["&LeftUpVectorBar;"], "points": ["U+2958"], "names": ["UPWARDS HARPOON WITH BARB LEFT TO BAR"]}]}
 {"index": "U+2959", "entries": [{"text": "\u2959", "entities": ["&LeftDownVectorBar;"], "points": ["U+2959"], "names": ["DOWNWARDS HARPOON WITH BARB LEFT TO BAR"]}]}
+{"index": "U+295A", "entries": [{"text": "\u295a", "entities": ["&LeftTeeVector;"], "points": ["U+295A"], "names": ["LEFTWARDS HARPOON WITH BARB UP FROM BAR"]}]}
