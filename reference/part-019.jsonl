@@ -45,3 +45,4 @@
 {"index": "U+297F", "entries": [{"text": "\u297f", "entities": ["&dfisht;"], "points": ["U+297F"], "names": ["DOWN FISH TAIL"]}]}
 {"index": "U+2985", "entries": [{"text": "\u2985", "entities": ["&lopar;"], "points": ["U+2985"], "names": ["LEFT WHITE PARENTHESIS"]}]}
 {"index": "U+2986", "entries": [{"text": "\u2986", "entities": ["&ropar;"], "points": ["U+2986"], "names": ["RIGHT WHITE PARENTHESIS"]}]}
+{"index": "U+298B", "entries": [{"text": "\u298b", "entities": ["&lbrke;"], "points": ["U+298B"], "names": ["LEFT SQUARE BRACKET WITH UNDERBAR"]}]}
