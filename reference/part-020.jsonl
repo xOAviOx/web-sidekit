@@ -3,3 +3,4 @@
 {"index": "U+2990", "entries": [{"text": "\u2990", "entities": ["&rbrkslu;"], "points": ["U+2990"], "names": ["RIGHT SQUARE BRACKET WITH TICK IN TOP CORNER"]}]}
 {"index": "U+2991", "entries": [{"text": "\u2991", "entities": ["&langd;"], "points": ["U+2991"], "names": ["LEFT ANGLE BRACKET WITH DOT"]}]}
 {"index": "U+2992", "entries": [{"text": "\u2992", "entities": ["&rangd;"], "points": ["U+2992"], "names": ["RIGHT ANGLE BRACKET WITH DOT"]}]}
+{"index": "U+2993", "entries": [{"text": "\u2993", "entities": ["&lparlt;"], "points": ["U+2993"], "names": ["LEFT ARC LESS-THAN BRACKET"]}]}
