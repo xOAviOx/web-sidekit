@@ -6,3 +6,4 @@
 {"index": "U+2993", "entries": [{"text": "\u2993", "entities": ["&lparlt;"], "points": ["U+2993"], "names": ["LEFT ARC LESS-THAN BRACKET"]}]}
 {"index": "U+2994", "entries": [{"text": "\u2994", "entities": ["&rpargt;"], "points": ["U+2994"], "names": ["RIGHT ARC GREATER-THAN BRACKET"]}]}
 {"index": "U+2995", "entries": [{"text": "\u2995", "entities": ["&gtlPar;"], "points": ["U+2995"], "names": ["DOUBLE LEFT ARC GREATER-THAN BRACKET"]}]}
+{"index": "U+2996", "entries": [{"text": "\u2996", "entities": ["&ltrPar;"], "points": ["U+2996"], "names": ["DOUBLE RIGHT ARC LESS-THAN BRACKET"]}]}
