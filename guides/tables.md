@@ -25,3 +25,15 @@ python3 run.py tables ragged '"id,name\n1,Ada\n2"'
 ```json
 [2]
 ```
+
+## `columns`
+
+Detect repeated header names.
+
+```sh
+python3 run.py tables columns '"id,name\n1,Ada\n2"'
+```
+
+```json
+[]
+```
