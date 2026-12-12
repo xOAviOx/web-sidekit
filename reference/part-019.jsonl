@@ -24,3 +24,4 @@
 {"index": "U+2968", "entries": [{"text": "\u2968", "entities": ["&ruluhar;"], "points": ["U+2968"], "names": ["RIGHTWARDS HARPOON WITH BARB UP ABOVE LEFTWARDS HARPOON WITH BARB UP"]}]}
 {"index": "U+2969", "entries": [{"text": "\u2969", "entities": ["&rdldhar;"], "points": ["U+2969"], "names": ["RIGHTWARDS HARPOON WITH BARB DOWN ABOVE LEFTWARDS HARPOON WITH BARB DOWN"]}]}
 {"index": "U+296A", "entries": [{"text": "\u296a", "entities": ["&lharul;"], "points": ["U+296A"], "names": ["LEFTWARDS HARPOON WITH BARB UP ABOVE LONG DASH"]}]}
+{"index": "U+296B", "entries": [{"text": "\u296b", "entities": ["&llhard;"], "points": ["U+296B"], "names": ["LEFTWARDS HARPOON WITH BARB DOWN BELOW LONG DASH"]}]}
