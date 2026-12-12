@@ -12,3 +12,4 @@
 {"index": "U+299D", "entries": [{"text": "\u299d", "entities": ["&angrtvbd;"], "points": ["U+299D"], "names": ["MEASURED RIGHT ANGLE WITH DOT"]}]}
 {"index": "U+29A4", "entries": [{"text": "\u29a4", "entities": ["&ange;"], "points": ["U+29A4"], "names": ["ANGLE WITH UNDERBAR"]}]}
 {"index": "U+29A5", "entries": [{"text": "\u29a5", "entities": ["&range;"], "points": ["U+29A5"], "names": ["REVERSED ANGLE WITH UNDERBAR"]}]}
+{"index": "U+29A6", "entries": [{"text": "\u29a6", "entities": ["&dwangle;"], "points": ["U+29A6"], "names": ["OBLIQUE ANGLE OPENING UP"]}]}
