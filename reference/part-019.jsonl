@@ -39,3 +39,4 @@
 {"index": "U+2978", "entries": [{"text": "\u2978", "entities": ["&gtrarr;"], "points": ["U+2978"], "names": ["GREATER-THAN ABOVE RIGHTWARDS ARROW"]}]}
 {"index": "U+2979", "entries": [{"text": "\u2979", "entities": ["&subrarr;"], "points": ["U+2979"], "names": ["SUBSET ABOVE RIGHTWARDS ARROW"]}]}
 {"index": "U+297B", "entries": [{"text": "\u297b", "entities": ["&suplarr;"], "points": ["U+297B"], "names": ["SUPERSET ABOVE LEFTWARDS ARROW"]}]}
+{"index": "U+297C", "entries": [{"text": "\u297c", "entities": ["&lfisht;"], "points": ["U+297C"], "names": ["LEFT FISH TAIL"]}]}
