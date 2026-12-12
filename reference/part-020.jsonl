@@ -29,3 +29,4 @@
 {"index": "U+29B4", "entries": [{"text": "\u29b4", "entities": ["&laemptyv;"], "points": ["U+29B4"], "names": ["EMPTY SET WITH LEFT ARROW ABOVE"]}]}
 {"index": "U+29B5", "entries": [{"text": "\u29b5", "entities": ["&ohbar;"], "points": ["U+29B5"], "names": ["CIRCLE WITH HORIZONTAL BAR"]}]}
 {"index": "U+29B6", "entries": [{"text": "\u29b6", "entities": ["&omid;"], "points": ["U+29B6"], "names": ["CIRCLED VERTICAL BAR"]}]}
+{"index": "U+29B7", "entries": [{"text": "\u29b7", "entities": ["&opar;"], "points": ["U+29B7"], "names": ["CIRCLED PARALLEL"]}]}
