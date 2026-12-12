@@ -11,3 +11,7 @@ class TestTables(unittest.TestCase):
     def test_ragged(self):
         result = tables.ragged("a,b\n1,2\n3")
         self.assertEqual(result, [2])
+
+    def test_columns(self):
+        result = tables.columns("a,b\n1,2\n3")
+        self.assertEqual(result, [])
