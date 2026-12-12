@@ -19,3 +19,4 @@
 {"index": "U+29AA", "entries": [{"text": "\u29aa", "entities": ["&angmsdac;"], "points": ["U+29AA"], "names": ["MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING DOWN AND RIGHT"]}]}
 {"index": "U+29AB", "entries": [{"text": "\u29ab", "entities": ["&angmsdad;"], "points": ["U+29AB"], "names": ["MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING DOWN AND LEFT"]}]}
 {"index": "U+29AC", "entries": [{"text": "\u29ac", "entities": ["&angmsdae;"], "points": ["U+29AC"], "names": ["MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING RIGHT AND UP"]}]}
+{"index": "U+29AD", "entries": [{"text": "\u29ad", "entities": ["&angmsdaf;"], "points": ["U+29AD"], "names": ["MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING LEFT AND UP"]}]}
