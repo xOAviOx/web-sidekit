@@ -1,3 +1,4 @@
 {"index": "U+298E", "entries": [{"text": "\u298e", "entities": ["&rbrksld;"], "points": ["U+298E"], "names": ["RIGHT SQUARE BRACKET WITH TICK IN BOTTOM CORNER"]}]}
 {"index": "U+298F", "entries": [{"text": "\u298f", "entities": ["&lbrksld;"], "points": ["U+298F"], "names": ["LEFT SQUARE BRACKET WITH TICK IN BOTTOM CORNER"]}]}
 {"index": "U+2990", "entries": [{"text": "\u2990", "entities": ["&rbrkslu;"], "points": ["U+2990"], "names": ["RIGHT SQUARE BRACKET WITH TICK IN TOP CORNER"]}]}
+{"index": "U+2991", "entries": [{"text": "\u2991", "entities": ["&langd;"], "points": ["U+2991"], "names": ["LEFT ANGLE BRACKET WITH DOT"]}]}
