@@ -36,3 +36,4 @@
 {"index": "U+2974", "entries": [{"text": "\u2974", "entities": ["&rarrsim;"], "points": ["U+2974"], "names": ["RIGHTWARDS ARROW ABOVE TILDE OPERATOR"]}]}
 {"index": "U+2975", "entries": [{"text": "\u2975", "entities": ["&rarrap;"], "points": ["U+2975"], "names": ["RIGHTWARDS ARROW ABOVE ALMOST EQUAL TO"]}]}
 {"index": "U+2976", "entries": [{"text": "\u2976", "entities": ["&ltlarr;"], "points": ["U+2976"], "names": ["LESS-THAN ABOVE LEFTWARDS ARROW"]}]}
+{"index": "U+2978", "entries": [{"text": "\u2978", "entities": ["&gtrarr;"], "points": ["U+2978"], "names": ["GREATER-THAN ABOVE RIGHTWARDS ARROW"]}]}
