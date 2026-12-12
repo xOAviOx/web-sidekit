@@ -9,3 +9,4 @@
 {"index": "U+2996", "entries": [{"text": "\u2996", "entities": ["&ltrPar;"], "points": ["U+2996"], "names": ["DOUBLE RIGHT ARC LESS-THAN BRACKET"]}]}
 {"index": "U+299A", "entries": [{"text": "\u299a", "entities": ["&vzigzag;"], "points": ["U+299A"], "names": ["VERTICAL ZIGZAG LINE"]}]}
 {"index": "U+299C", "entries": [{"text": "\u299c", "entities": ["&vangrt;"], "points": ["U+299C"], "names": ["RIGHT ANGLE VARIANT WITH SQUARE"]}]}
+{"index": "U+299D", "entries": [{"text": "\u299d", "entities": ["&angrtvbd;"], "points": ["U+299D"], "names": ["MEASURED RIGHT ANGLE WITH DOT"]}]}
