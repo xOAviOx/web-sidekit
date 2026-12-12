@@ -28,3 +28,4 @@
 {"index": "U+296C", "entries": [{"text": "\u296c", "entities": ["&rharul;"], "points": ["U+296C"], "names": ["RIGHTWARDS HARPOON WITH BARB UP ABOVE LONG DASH"]}]}
 {"index": "U+296D", "entries": [{"text": "\u296d", "entities": ["&lrhard;"], "points": ["U+296D"], "names": ["RIGHTWARDS HARPOON WITH BARB DOWN BELOW LONG DASH"]}]}
 {"index": "U+296E", "entries": [{"text": "\u296e", "entities": ["&UpEquilibrium;", "&udhar;"], "points": ["U+296E"], "names": ["UPWARDS HARPOON WITH BARB LEFT BESIDE DOWNWARDS HARPOON WITH BARB RIGHT"]}]}
+{"index": "U+296F", "entries": [{"text": "\u296f", "entities": ["&ReverseUpEquilibrium;", "&duhar;"], "points": ["U+296F"], "names": ["DOWNWARDS HARPOON WITH BARB LEFT BESIDE UPWARDS HARPOON WITH BARB RIGHT"]}]}
