@@ -15,3 +15,4 @@
 {"index": "U+29A6", "entries": [{"text": "\u29a6", "entities": ["&dwangle;"], "points": ["U+29A6"], "names": ["OBLIQUE ANGLE OPENING UP"]}]}
 {"index": "U+29A7", "entries": [{"text": "\u29a7", "entities": ["&uwangle;"], "points": ["U+29A7"], "names": ["OBLIQUE ANGLE OPENING DOWN"]}]}
 {"index": "U+29A8", "entries": [{"text": "\u29a8", "entities": ["&angmsdaa;"], "points": ["U+29A8"], "names": ["MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING UP AND RIGHT"]}]}
+{"index": "U+29A9", "entries": [{"text": "\u29a9", "entities": ["&angmsdab;"], "points": ["U+29A9"], "names": ["MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING UP AND LEFT"]}]}
