@@ -47,3 +47,4 @@ when the commits were created.
 | [pagination](guides/pagination.md) | Build page controls for an offset API |
 | [response](guides/response.md) | Inspect JSON arrays of API records |
 | [json_text](guides/json_text.md) | Format and measure JSON payloads |
+| [tables](guides/tables.md) | Inspect CSV exports pasted as text |
