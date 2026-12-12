@@ -1,0 +1,10 @@
+{
+  "empty": {
+    "input": "",
+    "output": {
+      "parse": [],
+      "ragged": [],
+      "columns": []
+    }
+  }
+}
