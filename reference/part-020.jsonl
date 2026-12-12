@@ -25,3 +25,4 @@
 {"index": "U+29B0", "entries": [{"text": "\u29b0", "entities": ["&bemptyv;"], "points": ["U+29B0"], "names": ["REVERSED EMPTY SET"]}]}
 {"index": "U+29B1", "entries": [{"text": "\u29b1", "entities": ["&demptyv;"], "points": ["U+29B1"], "names": ["EMPTY SET WITH OVERBAR"]}]}
 {"index": "U+29B2", "entries": [{"text": "\u29b2", "entities": ["&cemptyv;"], "points": ["U+29B2"], "names": ["EMPTY SET WITH SMALL CIRCLE ABOVE"]}]}
+{"index": "U+29B3", "entries": [{"text": "\u29b3", "entities": ["&raemptyv;"], "points": ["U+29B3"], "names": ["EMPTY SET WITH RIGHT ARROW ABOVE"]}]}
