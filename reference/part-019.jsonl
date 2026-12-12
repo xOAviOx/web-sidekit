@@ -41,3 +41,4 @@
 {"index": "U+297B", "entries": [{"text": "\u297b", "entities": ["&suplarr;"], "points": ["U+297B"], "names": ["SUPERSET ABOVE LEFTWARDS ARROW"]}]}
 {"index": "U+297C", "entries": [{"text": "\u297c", "entities": ["&lfisht;"], "points": ["U+297C"], "names": ["LEFT FISH TAIL"]}]}
 {"index": "U+297D", "entries": [{"text": "\u297d", "entities": ["&rfisht;"], "points": ["U+297D"], "names": ["RIGHT FISH TAIL"]}]}
+{"index": "U+297E", "entries": [{"text": "\u297e", "entities": ["&ufisht;"], "points": ["U+297E"], "names": ["UP FISH TAIL"]}]}
