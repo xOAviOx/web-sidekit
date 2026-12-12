@@ -5,3 +5,4 @@
 {"index": "U+2992", "entries": [{"text": "\u2992", "entities": ["&rangd;"], "points": ["U+2992"], "names": ["RIGHT ANGLE BRACKET WITH DOT"]}]}
 {"index": "U+2993", "entries": [{"text": "\u2993", "entities": ["&lparlt;"], "points": ["U+2993"], "names": ["LEFT ARC LESS-THAN BRACKET"]}]}
 {"index": "U+2994", "entries": [{"text": "\u2994", "entities": ["&rpargt;"], "points": ["U+2994"], "names": ["RIGHT ARC GREATER-THAN BRACKET"]}]}
+{"index": "U+2995", "entries": [{"text": "\u2995", "entities": ["&gtlPar;"], "points": ["U+2995"], "names": ["DOUBLE LEFT ARC GREATER-THAN BRACKET"]}]}
