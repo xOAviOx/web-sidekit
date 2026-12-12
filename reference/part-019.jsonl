@@ -16,3 +16,4 @@
 {"index": "U+2960", "entries": [{"text": "\u2960", "entities": ["&LeftUpTeeVector;"], "points": ["U+2960"], "names": ["UPWARDS HARPOON WITH BARB LEFT FROM BAR"]}]}
 {"index": "U+2961", "entries": [{"text": "\u2961", "entities": ["&LeftDownTeeVector;"], "points": ["U+2961"], "names": ["DOWNWARDS HARPOON WITH BARB LEFT FROM BAR"]}]}
 {"index": "U+2962", "entries": [{"text": "\u2962", "entities": ["&lHar;"], "points": ["U+2962"], "names": ["LEFTWARDS HARPOON WITH BARB UP ABOVE LEFTWARDS HARPOON WITH BARB DOWN"]}]}
+{"index": "U+2963", "entries": [{"text": "\u2963", "entities": ["&uHar;"], "points": ["U+2963"], "names": ["UPWARDS HARPOON WITH BARB LEFT BESIDE UPWARDS HARPOON WITH BARB RIGHT"]}]}
