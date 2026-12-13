@@ -34,5 +34,24 @@
         3
       ]
     }
+  },
+  "last": {
+    "input": {
+      "count": 100,
+      "size": 10,
+      "page": 10
+    },
+    "output": {
+      "pages": 10,
+      "window": {
+        "offset": 90,
+        "limit": 10
+      },
+      "neighbors": [
+        8,
+        9,
+        10
+      ]
+    }
   }
 }
