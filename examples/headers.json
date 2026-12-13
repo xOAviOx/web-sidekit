@@ -80,5 +80,23 @@
       "duplicates": [],
       "size": 2
     }
+  },
+  "whitespace": {
+    "input": [
+      [
+        "X",
+        " abc "
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "x",
+          "abc"
+        ]
+      ],
+      "duplicates": [],
+      "size": 12
+    }
   }
 }
