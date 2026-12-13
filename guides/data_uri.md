@@ -13,3 +13,15 @@ python3 run.py data_uri percent '"a,b c"'
 ```json
 "data:text/plain;charset=utf-8,a%2Cb%20c"
 ```
+
+## `encoded`
+
+Build a base64 text URL.
+
+```sh
+python3 run.py data_uri encoded '"a,b c"'
+```
+
+```json
+"data:text/plain;charset=utf-8;base64,YSxiIGM="
+```
