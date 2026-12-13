@@ -196,5 +196,41 @@
       ],
       "size": 23
     }
+  },
+  "repeated": {
+    "input": [
+      [
+        "Vary",
+        "A"
+      ],
+      [
+        "vary",
+        "B"
+      ],
+      [
+        "VARY",
+        "C"
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "vary",
+          "A"
+        ],
+        [
+          "vary",
+          "B"
+        ],
+        [
+          "vary",
+          "C"
+        ]
+      ],
+      "duplicates": [
+        "vary"
+      ],
+      "size": 29
+    }
   }
 }
