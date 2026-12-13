@@ -48,3 +48,4 @@ when the commits were created.
 | [response](guides/response.md) | Inspect JSON arrays of API records |
 | [json_text](guides/json_text.md) | Format and measure JSON payloads |
 | [tables](guides/tables.md) | Inspect CSV exports pasted as text |
+| [data_uri](guides/data_uri.md) | Embed short UTF8 text assets as data URLs |
