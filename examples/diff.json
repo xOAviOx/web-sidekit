@@ -114,5 +114,24 @@
       "similarity": 1.0,
       "added": []
     }
+  },
+  "replace": {
+    "input": [
+      "left",
+      "right"
+    ],
+    "output": {
+      "changes": [
+        "--- before",
+        "+++ after",
+        "@@ -1 +1 @@",
+        "-left",
+        "+right"
+      ],
+      "similarity": 0.0,
+      "added": [
+        "right"
+      ]
+    }
   }
 }
