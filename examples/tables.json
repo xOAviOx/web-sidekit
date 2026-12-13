@@ -92,5 +92,21 @@
       ],
       "columns": []
     }
+  },
+  "blank": {
+    "input": "x,y\n\n",
+    "output": {
+      "parse": [
+        [
+          "x",
+          "y"
+        ],
+        []
+      ],
+      "ragged": [
+        1
+      ],
+      "columns": []
+    }
   }
 }
