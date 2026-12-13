@@ -80,5 +80,16 @@
         "x"
       ]
     }
+  },
+  "greek": {
+    "input": "δοκιμή.test",
+    "output": {
+      "ascii_host": "xn--jxalpdlp.test",
+      "unicode_host": "δοκιμή.test",
+      "labels": [
+        "test",
+        "xn--jxalpdlp"
+      ]
+    }
   }
 }
