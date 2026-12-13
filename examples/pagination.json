@@ -169,5 +169,26 @@
         10
       ]
     }
+  },
+  "many": {
+    "input": {
+      "count": 10000,
+      "size": 50,
+      "page": 70
+    },
+    "output": {
+      "pages": 200,
+      "window": {
+        "offset": 3450,
+        "limit": 50
+      },
+      "neighbors": [
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    }
   }
 }
