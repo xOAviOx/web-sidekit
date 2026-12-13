@@ -40,5 +40,13 @@
       "stable": "\"café\"",
       "saving": 0
     }
+  },
+  "quote": {
+    "input": "\"OK\"",
+    "output": {
+      "compact": "\"\\\"OK\\\"\"",
+      "stable": "\"\\\"OK\\\"\"",
+      "saving": 0
+    }
   }
 }
