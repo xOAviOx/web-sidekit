@@ -116,5 +116,23 @@
       "duplicates": [],
       "size": 16
     }
+  },
+  "blank": {
+    "input": [
+      [
+        "Flag",
+        ""
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "flag",
+          ""
+        ]
+      ],
+      "duplicates": [],
+      "size": 10
+    }
   }
 }
