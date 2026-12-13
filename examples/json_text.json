@@ -56,5 +56,13 @@
       "stable": "\"a\\nb\"",
       "saving": 0
     }
+  },
+  "number": {
+    "input": -3.5,
+    "output": {
+      "compact": "-3.5",
+      "stable": "-3.5",
+      "saving": 0
+    }
   }
 }
