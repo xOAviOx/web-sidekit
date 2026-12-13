@@ -92,5 +92,24 @@
         2
       ]
     }
+  },
+  "remainder": {
+    "input": {
+      "count": 21,
+      "size": 10,
+      "page": 3
+    },
+    "output": {
+      "pages": 3,
+      "window": {
+        "offset": 20,
+        "limit": 1
+      },
+      "neighbors": [
+        1,
+        2,
+        3
+      ]
+    }
   }
 }
