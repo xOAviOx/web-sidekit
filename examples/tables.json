@@ -123,5 +123,22 @@
       "ragged": [],
       "columns": []
     }
+  },
+  "multiline": {
+    "input": "id,note\n1,\"one\ntwo\"",
+    "output": {
+      "parse": [
+        [
+          "id",
+          "note"
+        ],
+        [
+          "1",
+          "one\ntwo"
+        ]
+      ],
+      "ragged": [],
+      "columns": []
+    }
   }
 }
