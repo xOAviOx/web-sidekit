@@ -70,5 +70,13 @@
       "encoded": "data:text/plain;charset=utf-8;base64,YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFh",
       "shortest": "data:text/plain;charset=utf-8,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
     }
+  },
+  "path": {
+    "input": "a/b",
+    "output": {
+      "percent": "data:text/plain;charset=utf-8,a%2Fb",
+      "encoded": "data:text/plain;charset=utf-8;base64,YS9i",
+      "shortest": "data:text/plain;charset=utf-8,a%2Fb"
+    }
   }
 }
