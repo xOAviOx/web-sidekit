@@ -108,5 +108,20 @@
       ],
       "columns": []
     }
+  },
+  "escaped": {
+    "input": "a\n\"a\"\"b\"",
+    "output": {
+      "parse": [
+        [
+          "a"
+        ],
+        [
+          "a\"b"
+        ]
+      ],
+      "ragged": [],
+      "columns": []
+    }
   }
 }
