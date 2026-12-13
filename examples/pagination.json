@@ -111,5 +111,22 @@
         3
       ]
     }
+  },
+  "oversized": {
+    "input": {
+      "count": 5,
+      "size": 10,
+      "page": 1
+    },
+    "output": {
+      "pages": 1,
+      "window": {
+        "offset": 0,
+        "limit": 5
+      },
+      "neighbors": [
+        1
+      ]
+    }
   }
 }
