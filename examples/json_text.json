@@ -32,5 +32,13 @@
       "stable": "{\n  \"a\": [\n    {\n      \"b\": 2\n    }\n  ]\n}",
       "saving": 26
     }
+  },
+  "unicode": {
+    "input": "café",
+    "output": {
+      "compact": "\"café\"",
+      "stable": "\"café\"",
+      "saving": 0
+    }
   }
 }
