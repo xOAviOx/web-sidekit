@@ -15,5 +15,24 @@
         1
       ]
     }
+  },
+  "first": {
+    "input": {
+      "count": 100,
+      "size": 10,
+      "page": 1
+    },
+    "output": {
+      "pages": 10,
+      "window": {
+        "offset": 0,
+        "limit": 10
+      },
+      "neighbors": [
+        1,
+        2,
+        3
+      ]
+    }
   }
 }
