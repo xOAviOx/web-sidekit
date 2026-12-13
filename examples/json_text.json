@@ -80,5 +80,16 @@
       "stable": "false",
       "saving": 0
     }
+  },
+  "reordered": {
+    "input": {
+      "z": 0,
+      "a": 1
+    },
+    "output": {
+      "compact": "{\"z\":0,\"a\":1}",
+      "stable": "{\n  \"a\": 1,\n  \"z\": 0\n}",
+      "saving": 9
+    }
   }
 }
