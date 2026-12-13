@@ -64,5 +64,13 @@
       "stable": "-3.5",
       "saving": 0
     }
+  },
+  "null": {
+    "input": null,
+    "output": {
+      "compact": "null",
+      "stable": "null",
+      "saving": 0
+    }
   }
 }
