@@ -149,5 +149,25 @@
         7
       ]
     }
+  },
+  "near-end": {
+    "input": {
+      "count": 99,
+      "size": 10,
+      "page": 9
+    },
+    "output": {
+      "pages": 10,
+      "window": {
+        "offset": 80,
+        "limit": 10
+      },
+      "neighbors": [
+        7,
+        8,
+        9,
+        10
+      ]
+    }
   }
 }
