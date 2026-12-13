@@ -56,5 +56,23 @@
         "a"
       ]
     }
+  },
+  "missing": {
+    "input": "x,y\na",
+    "output": {
+      "parse": [
+        [
+          "x",
+          "y"
+        ],
+        [
+          "a"
+        ]
+      ],
+      "ragged": [
+        1
+      ],
+      "columns": []
+    }
   }
 }
