@@ -53,5 +53,26 @@
         10
       ]
     }
+  },
+  "middle": {
+    "input": {
+      "count": 100,
+      "size": 10,
+      "page": 5
+    },
+    "output": {
+      "pages": 10,
+      "window": {
+        "offset": 40,
+        "limit": 10
+      },
+      "neighbors": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
   }
 }
