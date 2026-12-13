@@ -103,5 +103,16 @@
         "a"
       ]
     }
+  },
+  "same": {
+    "input": [
+      "a",
+      "a"
+    ],
+    "output": {
+      "changes": [],
+      "similarity": 1.0,
+      "added": []
+    }
   }
 }
