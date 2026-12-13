@@ -133,5 +133,24 @@
         "right"
       ]
     }
+  },
+  "unicode": {
+    "input": [
+      "é",
+      "e"
+    ],
+    "output": {
+      "changes": [
+        "--- before",
+        "+++ after",
+        "@@ -1 +1 @@",
+        "-é",
+        "+e"
+      ],
+      "similarity": 0.0,
+      "added": [
+        "e"
+      ]
+    }
   }
 }
