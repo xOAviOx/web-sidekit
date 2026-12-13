@@ -54,5 +54,13 @@
       "encoded": "data:text/plain;charset=utf-8;base64,Y2Fmw6k=",
       "shortest": "data:text/plain;charset=utf-8,caf%C3%A9"
     }
+  },
+  "symbols": {
+    "input": "?#%&+",
+    "output": {
+      "percent": "data:text/plain;charset=utf-8,%3F%23%25%26%2B",
+      "encoded": "data:text/plain;charset=utf-8;base64,PyMlJis=",
+      "shortest": "data:text/plain;charset=utf-8,%3F%23%25%26%2B"
+    }
   }
 }
