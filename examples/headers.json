@@ -98,5 +98,23 @@
       "duplicates": [],
       "size": 12
     }
+  },
+  "latin1": {
+    "input": [
+      [
+        "City",
+        "Zürich"
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "city",
+          "Zürich"
+        ]
+      ],
+      "duplicates": [],
+      "size": 16
+    }
   }
 }
