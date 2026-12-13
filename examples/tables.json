@@ -140,5 +140,22 @@
       "ragged": [],
       "columns": []
     }
+  },
+  "windows": {
+    "input": "a,b\r\n1,2\r\n",
+    "output": {
+      "parse": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "ragged": [],
+      "columns": []
+    }
   }
 }
