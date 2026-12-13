@@ -160,5 +160,41 @@
       "duplicates": [],
       "size": 14
     }
+  },
+  "mixed": {
+    "input": [
+      [
+        "Host",
+        "x"
+      ],
+      [
+        "X",
+        "a"
+      ],
+      [
+        "x",
+        "b"
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "host",
+          "x"
+        ],
+        [
+          "x",
+          "a"
+        ],
+        [
+          "x",
+          "b"
+        ]
+      ],
+      "duplicates": [
+        "x"
+      ],
+      "size": 23
+    }
   }
 }
