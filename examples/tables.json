@@ -74,5 +74,23 @@
       ],
       "columns": []
     }
+  },
+  "extra": {
+    "input": "x\na,b",
+    "output": {
+      "parse": [
+        [
+          "x"
+        ],
+        [
+          "a",
+          "b"
+        ]
+      ],
+      "ragged": [
+        1
+      ],
+      "columns": []
+    }
   }
 }
