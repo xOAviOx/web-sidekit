@@ -48,5 +48,13 @@
       "stable": "\"\\\"OK\\\"\"",
       "saving": 0
     }
+  },
+  "multiline": {
+    "input": "a\nb",
+    "output": {
+      "compact": "\"a\\nb\"",
+      "stable": "\"a\\nb\"",
+      "saving": 0
+    }
   }
 }
