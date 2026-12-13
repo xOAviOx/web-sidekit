@@ -134,5 +134,31 @@
       "duplicates": [],
       "size": 10
     }
+  },
+  "ordered": {
+    "input": [
+      [
+        "B",
+        "2"
+      ],
+      [
+        "A",
+        "1"
+      ]
+    ],
+    "output": {
+      "normalized": [
+        [
+          "b",
+          "2"
+        ],
+        [
+          "a",
+          "1"
+        ]
+      ],
+      "duplicates": [],
+      "size": 14
+    }
   }
 }
