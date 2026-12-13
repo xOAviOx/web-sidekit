@@ -11,3 +11,7 @@ class TestDataUri(unittest.TestCase):
     def test_encoded(self):
         result = data_uri.encoded("Hi")
         self.assertEqual(result, "data:text/plain;charset=utf-8;base64,SGk=")
+
+    def test_shortest(self):
+        result = data_uri.shortest("Hi")
+        self.assertEqual(result, "data:text/plain;charset=utf-8,Hi")
