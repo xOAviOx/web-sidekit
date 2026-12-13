@@ -72,5 +72,13 @@
       "stable": "null",
       "saving": 0
     }
+  },
+  "boolean": {
+    "input": false,
+    "output": {
+      "compact": "false",
+      "stable": "false",
+      "saving": 0
+    }
   }
 }
