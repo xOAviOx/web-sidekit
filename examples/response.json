@@ -37,5 +37,22 @@
         "id": 0
       }
     }
+  },
+  "sparse": {
+    "input": [
+      {},
+      {
+        "x": 1
+      }
+    ],
+    "output": {
+      "fields": [
+        "x"
+      ],
+      "common": [],
+      "missing": {
+        "x": 1
+      }
+    }
   }
 }
