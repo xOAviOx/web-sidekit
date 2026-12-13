@@ -104,5 +104,19 @@
         "<url><loc>https://a.test/</loc></url>"
       ]
     }
+  },
+  "http": {
+    "input": [
+      "http://x.test/"
+    ],
+    "output": {
+      "unique": [
+        "http://x.test/"
+      ],
+      "invalid": [],
+      "entries": [
+        "<url><loc>http://x.test/</loc></url>"
+      ]
+    }
   }
 }
