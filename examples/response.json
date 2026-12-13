@@ -54,5 +54,23 @@
         "x": 1
       }
     }
+  },
+  "null": {
+    "input": [
+      {
+        "a": null
+      }
+    ],
+    "output": {
+      "fields": [
+        "a"
+      ],
+      "common": [
+        "a"
+      ],
+      "missing": {
+        "a": 0
+      }
+    }
   }
 }
