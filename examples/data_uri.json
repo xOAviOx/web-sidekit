@@ -30,5 +30,13 @@
       "encoded": "data:text/plain;charset=utf-8;base64,",
       "shortest": "data:text/plain;charset=utf-8,"
     }
+  },
+  "ascii": {
+    "input": "abc",
+    "output": {
+      "percent": "data:text/plain;charset=utf-8,abc",
+      "encoded": "data:text/plain;charset=utf-8;base64,YWJj",
+      "shortest": "data:text/plain;charset=utf-8,abc"
+    }
   }
 }
