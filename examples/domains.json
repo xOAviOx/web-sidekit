@@ -69,5 +69,16 @@
         "127"
       ]
     }
+  },
+  "trailing": {
+    "input": "x.test.",
+    "output": {
+      "ascii_host": "x.test.",
+      "unicode_host": "x.test.",
+      "labels": [
+        "test",
+        "x"
+      ]
+    }
   }
 }
