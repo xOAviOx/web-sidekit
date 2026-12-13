@@ -25,3 +25,15 @@ python3 run.py data_uri encoded '"a,b c"'
 ```json
 "data:text/plain;charset=utf-8;base64,YSxiIGM="
 ```
+
+## `shortest`
+
+Choose the shorter representation.
+
+```sh
+python3 run.py data_uri shortest '"a,b c"'
+```
+
+```json
+"data:text/plain;charset=utf-8,a%2Cb%20c"
+```
