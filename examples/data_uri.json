@@ -46,5 +46,13 @@
       "encoded": "data:text/plain;charset=utf-8;base64,YSBiIGM=",
       "shortest": "data:text/plain;charset=utf-8,a%20b%20c"
     }
+  },
+  "unicode": {
+    "input": "café",
+    "output": {
+      "percent": "data:text/plain;charset=utf-8,caf%C3%A9",
+      "encoded": "data:text/plain;charset=utf-8;base64,Y2Fmw6k=",
+      "shortest": "data:text/plain;charset=utf-8,caf%C3%A9"
+    }
   }
 }
