@@ -38,5 +38,13 @@
       "encoded": "data:text/plain;charset=utf-8;base64,YWJj",
       "shortest": "data:text/plain;charset=utf-8,abc"
     }
+  },
+  "spaces": {
+    "input": "a b c",
+    "output": {
+      "percent": "data:text/plain;charset=utf-8,a%20b%20c",
+      "encoded": "data:text/plain;charset=utf-8;base64,YSBiIGM=",
+      "shortest": "data:text/plain;charset=utf-8,a%20b%20c"
+    }
   }
 }
