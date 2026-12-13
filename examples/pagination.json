@@ -74,5 +74,23 @@
         7
       ]
     }
+  },
+  "exact": {
+    "input": {
+      "count": 20,
+      "size": 10,
+      "page": 2
+    },
+    "output": {
+      "pages": 2,
+      "window": {
+        "offset": 10,
+        "limit": 10
+      },
+      "neighbors": [
+        1,
+        2
+      ]
+    }
   }
 }
