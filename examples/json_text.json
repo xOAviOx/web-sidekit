@@ -18,5 +18,19 @@
       "stable": "[\n  1,\n  2,\n  3\n]",
       "saving": 10
     }
+  },
+  "nested": {
+    "input": {
+      "a": [
+        {
+          "b": 2
+        }
+      ]
+    },
+    "output": {
+      "compact": "{\"a\":[{\"b\":2}]}",
+      "stable": "{\n  \"a\": [\n    {\n      \"b\": 2\n    }\n  ]\n}",
+      "saving": 26
+    }
   }
 }
