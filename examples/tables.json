@@ -18,5 +18,22 @@
       "ragged": [],
       "columns": []
     }
+  },
+  "quoted": {
+    "input": "x,y\n\"a,b\",c",
+    "output": {
+      "parse": [
+        [
+          "x",
+          "y"
+        ],
+        [
+          "a,b",
+          "c"
+        ]
+      ],
+      "ragged": [],
+      "columns": []
+    }
   }
 }
