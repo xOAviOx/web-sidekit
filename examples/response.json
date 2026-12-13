@@ -16,5 +16,26 @@
       "common": [],
       "missing": {}
     }
+  },
+  "uniform": {
+    "input": [
+      {
+        "id": 1
+      },
+      {
+        "id": 2
+      }
+    ],
+    "output": {
+      "fields": [
+        "id"
+      ],
+      "common": [
+        "id"
+      ],
+      "missing": {
+        "id": 0
+      }
+    }
   }
 }
