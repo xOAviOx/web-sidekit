@@ -35,5 +35,26 @@
       "ragged": [],
       "columns": []
     }
+  },
+  "duplicate": {
+    "input": "a,a,b\n1,2,3",
+    "output": {
+      "parse": [
+        [
+          "a",
+          "a",
+          "b"
+        ],
+        [
+          "1",
+          "2",
+          "3"
+        ]
+      ],
+      "ragged": [],
+      "columns": [
+        "a"
+      ]
+    }
   }
 }
