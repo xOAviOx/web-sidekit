@@ -25,3 +25,15 @@ python3 run.py domains unicode_host '"bücher.example"'
 ```json
 "bücher.example"
 ```
+
+## `labels`
+
+List labels from top level inward.
+
+```sh
+python3 run.py domains labels '"bücher.example"'
+```
+
+```json
+["example", "xn--bcher-kva"]
+```
