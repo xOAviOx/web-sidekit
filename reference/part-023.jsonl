@@ -12,3 +12,4 @@
 {"index": "U+2A8E", "entries": [{"text": "\u2a8e", "entities": ["&gsime;"], "points": ["U+2A8E"], "names": ["GREATER-THAN ABOVE SIMILAR OR EQUAL"]}]}
 {"index": "U+2A8F", "entries": [{"text": "\u2a8f", "entities": ["&lsimg;"], "points": ["U+2A8F"], "names": ["LESS-THAN ABOVE SIMILAR ABOVE GREATER-THAN"]}]}
 {"index": "U+2A90", "entries": [{"text": "\u2a90", "entities": ["&gsiml;"], "points": ["U+2A90"], "names": ["GREATER-THAN ABOVE SIMILAR ABOVE LESS-THAN"]}]}
+{"index": "U+2A91", "entries": [{"text": "\u2a91", "entities": ["&lgE;"], "points": ["U+2A91"], "names": ["LESS-THAN ABOVE GREATER-THAN ABOVE DOUBLE-LINE EQUAL"]}]}
