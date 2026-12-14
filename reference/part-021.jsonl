@@ -46,3 +46,4 @@
 {"index": "U+2A3B", "entries": [{"text": "\u2a3b", "entities": ["&tritime;"], "points": ["U+2A3B"], "names": ["MULTIPLICATION SIGN IN TRIANGLE"]}]}
 {"index": "U+2A3C", "entries": [{"text": "\u2a3c", "entities": ["&intprod;", "&iprod;"], "points": ["U+2A3C"], "names": ["INTERIOR PRODUCT"]}]}
 {"index": "U+2A3F", "entries": [{"text": "\u2a3f", "entities": ["&amalg;"], "points": ["U+2A3F"], "names": ["AMALGAMATION OR COPRODUCT"]}]}
+{"index": "U+2A40", "entries": [{"text": "\u2a40", "entities": ["&capdot;"], "points": ["U+2A40"], "names": ["INTERSECTION WITH DOT"]}]}
