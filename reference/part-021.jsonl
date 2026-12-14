@@ -34,3 +34,4 @@
 {"index": "U+2A2E", "entries": [{"text": "\u2a2e", "entities": ["&roplus;"], "points": ["U+2A2E"], "names": ["PLUS SIGN IN RIGHT HALF CIRCLE"]}]}
 {"index": "U+2A2F", "entries": [{"text": "\u2a2f", "entities": ["&Cross;"], "points": ["U+2A2F"], "names": ["VECTOR OR CROSS PRODUCT"]}]}
 {"index": "U+2A30", "entries": [{"text": "\u2a30", "entities": ["&timesd;"], "points": ["U+2A30"], "names": ["MULTIPLICATION SIGN WITH DOT ABOVE"]}]}
+{"index": "U+2A31", "entries": [{"text": "\u2a31", "entities": ["&timesbar;"], "points": ["U+2A31"], "names": ["MULTIPLICATION SIGN WITH UNDERBAR"]}]}
