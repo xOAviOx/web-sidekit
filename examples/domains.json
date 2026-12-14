@@ -91,5 +91,16 @@
         "xn--jxalpdlp"
       ]
     }
+  },
+  "simple": {
+    "input": "a.test",
+    "output": {
+      "ascii_host": "a.test",
+      "unicode_host": "a.test",
+      "labels": [
+        "test",
+        "a"
+      ]
+    }
   }
 }
