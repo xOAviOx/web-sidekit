@@ -21,3 +21,4 @@
 {"index": "U+2A5C", "entries": [{"text": "\u2a5c", "entities": ["&andd;"], "points": ["U+2A5C"], "names": ["LOGICAL AND WITH HORIZONTAL DASH"]}]}
 {"index": "U+2A5D", "entries": [{"text": "\u2a5d", "entities": ["&ord;"], "points": ["U+2A5D"], "names": ["LOGICAL OR WITH HORIZONTAL DASH"]}]}
 {"index": "U+2A5F", "entries": [{"text": "\u2a5f", "entities": ["&wedbar;"], "points": ["U+2A5F"], "names": ["LOGICAL AND WITH UNDERBAR"]}]}
+{"index": "U+2A66", "entries": [{"text": "\u2a66", "entities": ["&sdote;"], "points": ["U+2A66"], "names": ["EQUALS SIGN WITH DOT BELOW"]}]}
