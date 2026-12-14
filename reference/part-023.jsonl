@@ -15,3 +15,4 @@
 {"index": "U+2A91", "entries": [{"text": "\u2a91", "entities": ["&lgE;"], "points": ["U+2A91"], "names": ["LESS-THAN ABOVE GREATER-THAN ABOVE DOUBLE-LINE EQUAL"]}]}
 {"index": "U+2A92", "entries": [{"text": "\u2a92", "entities": ["&glE;"], "points": ["U+2A92"], "names": ["GREATER-THAN ABOVE LESS-THAN ABOVE DOUBLE-LINE EQUAL"]}]}
 {"index": "U+2A93", "entries": [{"text": "\u2a93", "entities": ["&lesges;"], "points": ["U+2A93"], "names": ["LESS-THAN ABOVE SLANTED EQUAL ABOVE GREATER-THAN ABOVE SLANTED EQUAL"]}]}
+{"index": "U+2A94", "entries": [{"text": "\u2a94", "entities": ["&gesles;"], "points": ["U+2A94"], "names": ["GREATER-THAN ABOVE SLANTED EQUAL ABOVE LESS-THAN ABOVE SLANTED EQUAL"]}]}
