@@ -19,3 +19,4 @@
 {"index": "U+2A5A", "entries": [{"text": "\u2a5a", "entities": ["&andv;"], "points": ["U+2A5A"], "names": ["LOGICAL AND WITH MIDDLE STEM"]}]}
 {"index": "U+2A5B", "entries": [{"text": "\u2a5b", "entities": ["&orv;"], "points": ["U+2A5B"], "names": ["LOGICAL OR WITH MIDDLE STEM"]}]}
 {"index": "U+2A5C", "entries": [{"text": "\u2a5c", "entities": ["&andd;"], "points": ["U+2A5C"], "names": ["LOGICAL AND WITH HORIZONTAL DASH"]}]}
+{"index": "U+2A5D", "entries": [{"text": "\u2a5d", "entities": ["&ord;"], "points": ["U+2A5D"], "names": ["LOGICAL OR WITH HORIZONTAL DASH"]}]}
