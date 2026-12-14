@@ -29,3 +29,4 @@
 {"index": "U+2A6F", "entries": [{"text": "\u2a6f", "entities": ["&apacir;"], "points": ["U+2A6F"], "names": ["ALMOST EQUAL TO WITH CIRCUMFLEX ACCENT"]}]}
 {"index": "U+2A70", "entries": [{"text": "\u2a70", "entities": ["&apE;"], "points": ["U+2A70"], "names": ["APPROXIMATELY EQUAL OR EQUAL TO"]}]}
 {"index": "U+2A70 U+0338", "entries": [{"text": "\u2a70\u0338", "entities": ["&napE;"], "points": ["U+2A70", "U+0338"], "names": ["APPROXIMATELY EQUAL OR EQUAL TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
+{"index": "U+2A71", "entries": [{"text": "\u2a71", "entities": ["&eplus;"], "points": ["U+2A71"], "names": ["EQUALS SIGN ABOVE PLUS SIGN"]}]}
