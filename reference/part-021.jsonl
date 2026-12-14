@@ -26,3 +26,4 @@
 {"index": "U+2A23", "entries": [{"text": "\u2a23", "entities": ["&plusacir;"], "points": ["U+2A23"], "names": ["PLUS SIGN WITH CIRCUMFLEX ACCENT ABOVE"]}]}
 {"index": "U+2A24", "entries": [{"text": "\u2a24", "entities": ["&simplus;"], "points": ["U+2A24"], "names": ["PLUS SIGN WITH TILDE ABOVE"]}]}
 {"index": "U+2A25", "entries": [{"text": "\u2a25", "entities": ["&plusdu;"], "points": ["U+2A25"], "names": ["PLUS SIGN WITH DOT BELOW"]}]}
+{"index": "U+2A26", "entries": [{"text": "\u2a26", "entities": ["&plussim;"], "points": ["U+2A26"], "names": ["PLUS SIGN WITH TILDE BELOW"]}]}
