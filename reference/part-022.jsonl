@@ -30,3 +30,4 @@
 {"index": "U+2A70", "entries": [{"text": "\u2a70", "entities": ["&apE;"], "points": ["U+2A70"], "names": ["APPROXIMATELY EQUAL OR EQUAL TO"]}]}
 {"index": "U+2A70 U+0338", "entries": [{"text": "\u2a70\u0338", "entities": ["&napE;"], "points": ["U+2A70", "U+0338"], "names": ["APPROXIMATELY EQUAL OR EQUAL TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2A71", "entries": [{"text": "\u2a71", "entities": ["&eplus;"], "points": ["U+2A71"], "names": ["EQUALS SIGN ABOVE PLUS SIGN"]}]}
+{"index": "U+2A72", "entries": [{"text": "\u2a72", "entities": ["&pluse;"], "points": ["U+2A72"], "names": ["PLUS SIGN ABOVE EQUALS SIGN"]}]}
