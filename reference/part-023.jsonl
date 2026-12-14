@@ -4,3 +4,4 @@
 {"index": "U+2A86", "entries": [{"text": "\u2a86", "entities": ["&gap;", "&gtrapprox;"], "points": ["U+2A86"], "names": ["GREATER-THAN OR APPROXIMATE"]}]}
 {"index": "U+2A87", "entries": [{"text": "\u2a87", "entities": ["&lne;", "&lneq;"], "points": ["U+2A87"], "names": ["LESS-THAN AND SINGLE-LINE NOT EQUAL TO"]}]}
 {"index": "U+2A88", "entries": [{"text": "\u2a88", "entities": ["&gne;", "&gneq;"], "points": ["U+2A88"], "names": ["GREATER-THAN AND SINGLE-LINE NOT EQUAL TO"]}]}
+{"index": "U+2A89", "entries": [{"text": "\u2a89", "entities": ["&lnap;", "&lnapprox;"], "points": ["U+2A89"], "names": ["LESS-THAN AND NOT APPROXIMATE"]}]}
