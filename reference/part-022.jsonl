@@ -3,3 +3,4 @@
 {"index": "U+2A45", "entries": [{"text": "\u2a45", "entities": ["&cupor;"], "points": ["U+2A45"], "names": ["UNION WITH LOGICAL OR"]}]}
 {"index": "U+2A46", "entries": [{"text": "\u2a46", "entities": ["&cupcap;"], "points": ["U+2A46"], "names": ["UNION ABOVE INTERSECTION"]}]}
 {"index": "U+2A47", "entries": [{"text": "\u2a47", "entities": ["&capcup;"], "points": ["U+2A47"], "names": ["INTERSECTION ABOVE UNION"]}]}
+{"index": "U+2A48", "entries": [{"text": "\u2a48", "entities": ["&cupbrcap;"], "points": ["U+2A48"], "names": ["UNION ABOVE BAR ABOVE INTERSECTION"]}]}
