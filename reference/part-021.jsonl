@@ -22,3 +22,4 @@
 {"index": "U+2A15", "entries": [{"text": "\u2a15", "entities": ["&pointint;"], "points": ["U+2A15"], "names": ["INTEGRAL AROUND A POINT OPERATOR"]}]}
 {"index": "U+2A16", "entries": [{"text": "\u2a16", "entities": ["&quatint;"], "points": ["U+2A16"], "names": ["QUATERNION INTEGRAL OPERATOR"]}]}
 {"index": "U+2A17", "entries": [{"text": "\u2a17", "entities": ["&intlarhk;"], "points": ["U+2A17"], "names": ["INTEGRAL WITH LEFTWARDS ARROW WITH HOOK"]}]}
+{"index": "U+2A22", "entries": [{"text": "\u2a22", "entities": ["&pluscir;"], "points": ["U+2A22"], "names": ["PLUS SIGN WITH SMALL CIRCLE ABOVE"]}]}
