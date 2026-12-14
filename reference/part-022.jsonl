@@ -5,3 +5,4 @@
 {"index": "U+2A47", "entries": [{"text": "\u2a47", "entities": ["&capcup;"], "points": ["U+2A47"], "names": ["INTERSECTION ABOVE UNION"]}]}
 {"index": "U+2A48", "entries": [{"text": "\u2a48", "entities": ["&cupbrcap;"], "points": ["U+2A48"], "names": ["UNION ABOVE BAR ABOVE INTERSECTION"]}]}
 {"index": "U+2A49", "entries": [{"text": "\u2a49", "entities": ["&capbrcup;"], "points": ["U+2A49"], "names": ["INTERSECTION ABOVE BAR ABOVE UNION"]}]}
+{"index": "U+2A4A", "entries": [{"text": "\u2a4a", "entities": ["&cupcup;"], "points": ["U+2A4A"], "names": ["UNION BESIDE AND JOINED WITH UNION"]}]}
