@@ -11,3 +11,4 @@
 {"index": "U+2A4D", "entries": [{"text": "\u2a4d", "entities": ["&ccaps;"], "points": ["U+2A4D"], "names": ["CLOSED INTERSECTION WITH SERIFS"]}]}
 {"index": "U+2A50", "entries": [{"text": "\u2a50", "entities": ["&ccupssm;"], "points": ["U+2A50"], "names": ["CLOSED UNION WITH SERIFS AND SMASH PRODUCT"]}]}
 {"index": "U+2A53", "entries": [{"text": "\u2a53", "entities": ["&And;"], "points": ["U+2A53"], "names": ["DOUBLE LOGICAL AND"]}]}
+{"index": "U+2A54", "entries": [{"text": "\u2a54", "entities": ["&Or;"], "points": ["U+2A54"], "names": ["DOUBLE LOGICAL OR"]}]}
