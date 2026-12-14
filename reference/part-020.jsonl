@@ -47,3 +47,4 @@
 {"index": "U+29CF", "entries": [{"text": "\u29cf", "entities": ["&LeftTriangleBar;"], "points": ["U+29CF"], "names": ["LEFT TRIANGLE BESIDE VERTICAL BAR"]}]}
 {"index": "U+29CF U+0338", "entries": [{"text": "\u29cf\u0338", "entities": ["&NotLeftTriangleBar;"], "points": ["U+29CF", "U+0338"], "names": ["LEFT TRIANGLE BESIDE VERTICAL BAR", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+29D0", "entries": [{"text": "\u29d0", "entities": ["&RightTriangleBar;"], "points": ["U+29D0"], "names": ["VERTICAL BAR BESIDE RIGHT TRIANGLE"]}]}
+{"index": "U+29D0 U+0338", "entries": [{"text": "\u29d0\u0338", "entities": ["&NotRightTriangleBar;"], "points": ["U+29D0", "U+0338"], "names": ["VERTICAL BAR BESIDE RIGHT TRIANGLE", "COMBINING LONG SOLIDUS OVERLAY"]}]}
