@@ -36,3 +36,4 @@
 {"index": "U+2A75", "entries": [{"text": "\u2a75", "entities": ["&Equal;"], "points": ["U+2A75"], "names": ["TWO CONSECUTIVE EQUALS SIGNS"]}]}
 {"index": "U+2A77", "entries": [{"text": "\u2a77", "entities": ["&ddotseq;", "&eDDot;"], "points": ["U+2A77"], "names": ["EQUALS SIGN WITH TWO DOTS ABOVE AND TWO DOTS BELOW"]}]}
 {"index": "U+2A78", "entries": [{"text": "\u2a78", "entities": ["&equivDD;"], "points": ["U+2A78"], "names": ["EQUIVALENT WITH FOUR DOTS ABOVE"]}]}
+{"index": "U+2A79", "entries": [{"text": "\u2a79", "entities": ["&ltcir;"], "points": ["U+2A79"], "names": ["LESS-THAN WITH CIRCLE INSIDE"]}]}
