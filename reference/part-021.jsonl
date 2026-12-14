@@ -31,3 +31,4 @@
 {"index": "U+2A29", "entries": [{"text": "\u2a29", "entities": ["&mcomma;"], "points": ["U+2A29"], "names": ["MINUS SIGN WITH COMMA ABOVE"]}]}
 {"index": "U+2A2A", "entries": [{"text": "\u2a2a", "entities": ["&minusdu;"], "points": ["U+2A2A"], "names": ["MINUS SIGN WITH DOT BELOW"]}]}
 {"index": "U+2A2D", "entries": [{"text": "\u2a2d", "entities": ["&loplus;"], "points": ["U+2A2D"], "names": ["PLUS SIGN IN LEFT HALF CIRCLE"]}]}
+{"index": "U+2A2E", "entries": [{"text": "\u2a2e", "entities": ["&roplus;"], "points": ["U+2A2E"], "names": ["PLUS SIGN IN RIGHT HALF CIRCLE"]}]}
