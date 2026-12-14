@@ -35,3 +35,4 @@
 {"index": "U+29BC", "entries": [{"text": "\u29bc", "entities": ["&odsold;"], "points": ["U+29BC"], "names": ["CIRCLED ANTICLOCKWISE-ROTATED DIVISION SIGN"]}]}
 {"index": "U+29BE", "entries": [{"text": "\u29be", "entities": ["&olcir;"], "points": ["U+29BE"], "names": ["CIRCLED WHITE BULLET"]}]}
 {"index": "U+29BF", "entries": [{"text": "\u29bf", "entities": ["&ofcir;"], "points": ["U+29BF"], "names": ["CIRCLED BULLET"]}]}
+{"index": "U+29C0", "entries": [{"text": "\u29c0", "entities": ["&olt;"], "points": ["U+29C0"], "names": ["CIRCLED LESS-THAN"]}]}
