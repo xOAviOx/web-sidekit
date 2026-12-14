@@ -33,3 +33,4 @@
 {"index": "U+2A72", "entries": [{"text": "\u2a72", "entities": ["&pluse;"], "points": ["U+2A72"], "names": ["PLUS SIGN ABOVE EQUALS SIGN"]}]}
 {"index": "U+2A73", "entries": [{"text": "\u2a73", "entities": ["&Esim;"], "points": ["U+2A73"], "names": ["EQUALS SIGN ABOVE TILDE OPERATOR"]}]}
 {"index": "U+2A74", "entries": [{"text": "\u2a74", "entities": ["&Colone;"], "points": ["U+2A74"], "names": ["DOUBLE COLON EQUAL"]}]}
+{"index": "U+2A75", "entries": [{"text": "\u2a75", "entities": ["&Equal;"], "points": ["U+2A75"], "names": ["TWO CONSECUTIVE EQUALS SIGNS"]}]}
