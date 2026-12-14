@@ -16,3 +16,4 @@
 {"index": "U+2A56", "entries": [{"text": "\u2a56", "entities": ["&oror;"], "points": ["U+2A56"], "names": ["TWO INTERSECTING LOGICAL OR"]}]}
 {"index": "U+2A57", "entries": [{"text": "\u2a57", "entities": ["&orslope;"], "points": ["U+2A57"], "names": ["SLOPING LARGE OR"]}]}
 {"index": "U+2A58", "entries": [{"text": "\u2a58", "entities": ["&andslope;"], "points": ["U+2A58"], "names": ["SLOPING LARGE AND"]}]}
+{"index": "U+2A5A", "entries": [{"text": "\u2a5a", "entities": ["&andv;"], "points": ["U+2A5A"], "names": ["LOGICAL AND WITH MIDDLE STEM"]}]}
