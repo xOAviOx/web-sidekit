@@ -37,3 +37,4 @@
 {"index": "U+29BF", "entries": [{"text": "\u29bf", "entities": ["&ofcir;"], "points": ["U+29BF"], "names": ["CIRCLED BULLET"]}]}
 {"index": "U+29C0", "entries": [{"text": "\u29c0", "entities": ["&olt;"], "points": ["U+29C0"], "names": ["CIRCLED LESS-THAN"]}]}
 {"index": "U+29C1", "entries": [{"text": "\u29c1", "entities": ["&ogt;"], "points": ["U+29C1"], "names": ["CIRCLED GREATER-THAN"]}]}
+{"index": "U+29C2", "entries": [{"text": "\u29c2", "entities": ["&cirscir;"], "points": ["U+29C2"], "names": ["CIRCLE WITH SMALL CIRCLE TO THE RIGHT"]}]}
