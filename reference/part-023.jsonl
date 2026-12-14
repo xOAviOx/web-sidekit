@@ -2,3 +2,4 @@
 {"index": "U+2A84", "entries": [{"text": "\u2a84", "entities": ["&gesdotol;"], "points": ["U+2A84"], "names": ["GREATER-THAN OR SLANTED EQUAL TO WITH DOT ABOVE LEFT"]}]}
 {"index": "U+2A85", "entries": [{"text": "\u2a85", "entities": ["&lap;", "&lessapprox;"], "points": ["U+2A85"], "names": ["LESS-THAN OR APPROXIMATE"]}]}
 {"index": "U+2A86", "entries": [{"text": "\u2a86", "entities": ["&gap;", "&gtrapprox;"], "points": ["U+2A86"], "names": ["GREATER-THAN OR APPROXIMATE"]}]}
+{"index": "U+2A87", "entries": [{"text": "\u2a87", "entities": ["&lne;", "&lneq;"], "points": ["U+2A87"], "names": ["LESS-THAN AND SINGLE-LINE NOT EQUAL TO"]}]}
