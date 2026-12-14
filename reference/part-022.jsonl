@@ -38,3 +38,4 @@
 {"index": "U+2A78", "entries": [{"text": "\u2a78", "entities": ["&equivDD;"], "points": ["U+2A78"], "names": ["EQUIVALENT WITH FOUR DOTS ABOVE"]}]}
 {"index": "U+2A79", "entries": [{"text": "\u2a79", "entities": ["&ltcir;"], "points": ["U+2A79"], "names": ["LESS-THAN WITH CIRCLE INSIDE"]}]}
 {"index": "U+2A7A", "entries": [{"text": "\u2a7a", "entities": ["&gtcir;"], "points": ["U+2A7A"], "names": ["GREATER-THAN WITH CIRCLE INSIDE"]}]}
+{"index": "U+2A7B", "entries": [{"text": "\u2a7b", "entities": ["&ltquest;"], "points": ["U+2A7B"], "names": ["LESS-THAN WITH QUESTION MARK ABOVE"]}]}
