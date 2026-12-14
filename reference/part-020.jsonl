@@ -33,3 +33,4 @@
 {"index": "U+29B9", "entries": [{"text": "\u29b9", "entities": ["&operp;"], "points": ["U+29B9"], "names": ["CIRCLED PERPENDICULAR"]}]}
 {"index": "U+29BB", "entries": [{"text": "\u29bb", "entities": ["&olcross;"], "points": ["U+29BB"], "names": ["CIRCLE WITH SUPERIMPOSED X"]}]}
 {"index": "U+29BC", "entries": [{"text": "\u29bc", "entities": ["&odsold;"], "points": ["U+29BC"], "names": ["CIRCLED ANTICLOCKWISE-ROTATED DIVISION SIGN"]}]}
+{"index": "U+29BE", "entries": [{"text": "\u29be", "entities": ["&olcir;"], "points": ["U+29BE"], "names": ["CIRCLED WHITE BULLET"]}]}
