@@ -31,3 +31,4 @@
 {"index": "U+29B6", "entries": [{"text": "\u29b6", "entities": ["&omid;"], "points": ["U+29B6"], "names": ["CIRCLED VERTICAL BAR"]}]}
 {"index": "U+29B7", "entries": [{"text": "\u29b7", "entities": ["&opar;"], "points": ["U+29B7"], "names": ["CIRCLED PARALLEL"]}]}
 {"index": "U+29B9", "entries": [{"text": "\u29b9", "entities": ["&operp;"], "points": ["U+29B9"], "names": ["CIRCLED PERPENDICULAR"]}]}
+{"index": "U+29BB", "entries": [{"text": "\u29bb", "entities": ["&olcross;"], "points": ["U+29BB"], "names": ["CIRCLE WITH SUPERIMPOSED X"]}]}
