@@ -36,3 +36,4 @@
 {"index": "U+2A30", "entries": [{"text": "\u2a30", "entities": ["&timesd;"], "points": ["U+2A30"], "names": ["MULTIPLICATION SIGN WITH DOT ABOVE"]}]}
 {"index": "U+2A31", "entries": [{"text": "\u2a31", "entities": ["&timesbar;"], "points": ["U+2A31"], "names": ["MULTIPLICATION SIGN WITH UNDERBAR"]}]}
 {"index": "U+2A33", "entries": [{"text": "\u2a33", "entities": ["&smashp;"], "points": ["U+2A33"], "names": ["SMASH PRODUCT"]}]}
+{"index": "U+2A34", "entries": [{"text": "\u2a34", "entities": ["&lotimes;"], "points": ["U+2A34"], "names": ["MULTIPLICATION SIGN IN LEFT HALF CIRCLE"]}]}
