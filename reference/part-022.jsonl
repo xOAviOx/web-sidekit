@@ -25,3 +25,4 @@
 {"index": "U+2A6A", "entries": [{"text": "\u2a6a", "entities": ["&simdot;"], "points": ["U+2A6A"], "names": ["TILDE OPERATOR WITH DOT ABOVE"]}]}
 {"index": "U+2A6D", "entries": [{"text": "\u2a6d", "entities": ["&congdot;"], "points": ["U+2A6D"], "names": ["CONGRUENT WITH DOT ABOVE"]}]}
 {"index": "U+2A6D U+0338", "entries": [{"text": "\u2a6d\u0338", "entities": ["&ncongdot;"], "points": ["U+2A6D", "U+0338"], "names": ["CONGRUENT WITH DOT ABOVE", "COMBINING LONG SOLIDUS OVERLAY"]}]}
+{"index": "U+2A6E", "entries": [{"text": "\u2a6e", "entities": ["&easter;"], "points": ["U+2A6E"], "names": ["EQUALS WITH ASTERISK"]}]}
