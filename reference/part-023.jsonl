@@ -7,3 +7,4 @@
 {"index": "U+2A89", "entries": [{"text": "\u2a89", "entities": ["&lnap;", "&lnapprox;"], "points": ["U+2A89"], "names": ["LESS-THAN AND NOT APPROXIMATE"]}]}
 {"index": "U+2A8A", "entries": [{"text": "\u2a8a", "entities": ["&gnap;", "&gnapprox;"], "points": ["U+2A8A"], "names": ["GREATER-THAN AND NOT APPROXIMATE"]}]}
 {"index": "U+2A8B", "entries": [{"text": "\u2a8b", "entities": ["&lEg;", "&lesseqqgtr;"], "points": ["U+2A8B"], "names": ["LESS-THAN ABOVE DOUBLE-LINE EQUAL ABOVE GREATER-THAN"]}]}
+{"index": "U+2A8C", "entries": [{"text": "\u2a8c", "entities": ["&gEl;", "&gtreqqless;"], "points": ["U+2A8C"], "names": ["GREATER-THAN ABOVE DOUBLE-LINE EQUAL ABOVE LESS-THAN"]}]}
