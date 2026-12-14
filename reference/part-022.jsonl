@@ -45,3 +45,4 @@
 {"index": "U+2A7E", "entries": [{"text": "\u2a7e", "entities": ["&GreaterSlantEqual;", "&geqslant;", "&ges;"], "points": ["U+2A7E"], "names": ["GREATER-THAN OR SLANTED EQUAL TO"]}]}
 {"index": "U+2A7E U+0338", "entries": [{"text": "\u2a7e\u0338", "entities": ["&NotGreaterSlantEqual;", "&ngeqslant;", "&nges;"], "points": ["U+2A7E", "U+0338"], "names": ["GREATER-THAN OR SLANTED EQUAL TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2A7F", "entries": [{"text": "\u2a7f", "entities": ["&lesdot;"], "points": ["U+2A7F"], "names": ["LESS-THAN OR SLANTED EQUAL TO WITH DOT INSIDE"]}]}
+{"index": "U+2A80", "entries": [{"text": "\u2a80", "entities": ["&gesdot;"], "points": ["U+2A80"], "names": ["GREATER-THAN OR SLANTED EQUAL TO WITH DOT INSIDE"]}]}
