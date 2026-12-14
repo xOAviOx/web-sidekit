@@ -1,3 +1,4 @@
 {"index": "U+29DC", "entries": [{"text": "\u29dc", "entities": ["&iinfin;"], "points": ["U+29DC"], "names": ["INCOMPLETE INFINITY"]}]}
 {"index": "U+29DD", "entries": [{"text": "\u29dd", "entities": ["&infintie;"], "points": ["U+29DD"], "names": ["TIE OVER INFINITY"]}]}
 {"index": "U+29DE", "entries": [{"text": "\u29de", "entities": ["&nvinfin;"], "points": ["U+29DE"], "names": ["INFINITY NEGATED WITH VERTICAL BAR"]}]}
+{"index": "U+29E3", "entries": [{"text": "\u29e3", "entities": ["&eparsl;"], "points": ["U+29E3"], "names": ["EQUALS SIGN AND SLANTED PARALLEL"]}]}
