@@ -17,3 +17,4 @@
 {"index": "U+2A93", "entries": [{"text": "\u2a93", "entities": ["&lesges;"], "points": ["U+2A93"], "names": ["LESS-THAN ABOVE SLANTED EQUAL ABOVE GREATER-THAN ABOVE SLANTED EQUAL"]}]}
 {"index": "U+2A94", "entries": [{"text": "\u2a94", "entities": ["&gesles;"], "points": ["U+2A94"], "names": ["GREATER-THAN ABOVE SLANTED EQUAL ABOVE LESS-THAN ABOVE SLANTED EQUAL"]}]}
 {"index": "U+2A95", "entries": [{"text": "\u2a95", "entities": ["&els;", "&eqslantless;"], "points": ["U+2A95"], "names": ["SLANTED EQUAL TO OR LESS-THAN"]}]}
+{"index": "U+2A96", "entries": [{"text": "\u2a96", "entities": ["&egs;", "&eqslantgtr;"], "points": ["U+2A96"], "names": ["SLANTED EQUAL TO OR GREATER-THAN"]}]}
