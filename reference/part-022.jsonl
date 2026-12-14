@@ -22,3 +22,4 @@
 {"index": "U+2A5D", "entries": [{"text": "\u2a5d", "entities": ["&ord;"], "points": ["U+2A5D"], "names": ["LOGICAL OR WITH HORIZONTAL DASH"]}]}
 {"index": "U+2A5F", "entries": [{"text": "\u2a5f", "entities": ["&wedbar;"], "points": ["U+2A5F"], "names": ["LOGICAL AND WITH UNDERBAR"]}]}
 {"index": "U+2A66", "entries": [{"text": "\u2a66", "entities": ["&sdote;"], "points": ["U+2A66"], "names": ["EQUALS SIGN WITH DOT BELOW"]}]}
+{"index": "U+2A6A", "entries": [{"text": "\u2a6a", "entities": ["&simdot;"], "points": ["U+2A6A"], "names": ["TILDE OPERATOR WITH DOT ABOVE"]}]}
