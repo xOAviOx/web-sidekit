@@ -102,5 +102,16 @@
         "a"
       ]
     }
+  },
+  "upper": {
+    "input": "EXAMPLE.ORG",
+    "output": {
+      "ascii_host": "example.org",
+      "unicode_host": "example.org",
+      "labels": [
+        "org",
+        "example"
+      ]
+    }
   }
 }
