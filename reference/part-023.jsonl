@@ -10,3 +10,4 @@
 {"index": "U+2A8C", "entries": [{"text": "\u2a8c", "entities": ["&gEl;", "&gtreqqless;"], "points": ["U+2A8C"], "names": ["GREATER-THAN ABOVE DOUBLE-LINE EQUAL ABOVE LESS-THAN"]}]}
 {"index": "U+2A8D", "entries": [{"text": "\u2a8d", "entities": ["&lsime;"], "points": ["U+2A8D"], "names": ["LESS-THAN ABOVE SIMILAR OR EQUAL"]}]}
 {"index": "U+2A8E", "entries": [{"text": "\u2a8e", "entities": ["&gsime;"], "points": ["U+2A8E"], "names": ["GREATER-THAN ABOVE SIMILAR OR EQUAL"]}]}
+{"index": "U+2A8F", "entries": [{"text": "\u2a8f", "entities": ["&lsimg;"], "points": ["U+2A8F"], "names": ["LESS-THAN ABOVE SIMILAR ABOVE GREATER-THAN"]}]}
