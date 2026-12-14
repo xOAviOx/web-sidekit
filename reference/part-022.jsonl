@@ -40,3 +40,4 @@
 {"index": "U+2A7A", "entries": [{"text": "\u2a7a", "entities": ["&gtcir;"], "points": ["U+2A7A"], "names": ["GREATER-THAN WITH CIRCLE INSIDE"]}]}
 {"index": "U+2A7B", "entries": [{"text": "\u2a7b", "entities": ["&ltquest;"], "points": ["U+2A7B"], "names": ["LESS-THAN WITH QUESTION MARK ABOVE"]}]}
 {"index": "U+2A7C", "entries": [{"text": "\u2a7c", "entities": ["&gtquest;"], "points": ["U+2A7C"], "names": ["GREATER-THAN WITH QUESTION MARK ABOVE"]}]}
+{"index": "U+2A7D", "entries": [{"text": "\u2a7d", "entities": ["&LessSlantEqual;", "&leqslant;", "&les;"], "points": ["U+2A7D"], "names": ["LESS-THAN OR SLANTED EQUAL TO"]}]}
