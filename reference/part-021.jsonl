@@ -40,3 +40,4 @@
 {"index": "U+2A35", "entries": [{"text": "\u2a35", "entities": ["&rotimes;"], "points": ["U+2A35"], "names": ["MULTIPLICATION SIGN IN RIGHT HALF CIRCLE"]}]}
 {"index": "U+2A36", "entries": [{"text": "\u2a36", "entities": ["&otimesas;"], "points": ["U+2A36"], "names": ["CIRCLED MULTIPLICATION SIGN WITH CIRCUMFLEX ACCENT"]}]}
 {"index": "U+2A37", "entries": [{"text": "\u2a37", "entities": ["&Otimes;"], "points": ["U+2A37"], "names": ["MULTIPLICATION SIGN IN DOUBLE CIRCLE"]}]}
+{"index": "U+2A38", "entries": [{"text": "\u2a38", "entities": ["&odiv;"], "points": ["U+2A38"], "names": ["CIRCLED DIVISION SIGN"]}]}
