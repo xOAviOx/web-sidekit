@@ -9,3 +9,4 @@
 {"index": "U+29F6", "entries": [{"text": "\u29f6", "entities": ["&dsol;"], "points": ["U+29F6"], "names": ["SOLIDUS WITH OVERBAR"]}]}
 {"index": "U+2A00", "entries": [{"text": "\u2a00", "entities": ["&bigodot;", "&xodot;"], "points": ["U+2A00"], "names": ["N-ARY CIRCLED DOT OPERATOR"]}]}
 {"index": "U+2A01", "entries": [{"text": "\u2a01", "entities": ["&bigoplus;", "&xoplus;"], "points": ["U+2A01"], "names": ["N-ARY CIRCLED PLUS OPERATOR"]}]}
+{"index": "U+2A02", "entries": [{"text": "\u2a02", "entities": ["&bigotimes;", "&xotime;"], "points": ["U+2A02"], "names": ["N-ARY CIRCLED TIMES OPERATOR"]}]}
