@@ -44,3 +44,4 @@
 {"index": "U+29C9", "entries": [{"text": "\u29c9", "entities": ["&boxbox;"], "points": ["U+29C9"], "names": ["TWO JOINED SQUARES"]}]}
 {"index": "U+29CD", "entries": [{"text": "\u29cd", "entities": ["&trisb;"], "points": ["U+29CD"], "names": ["TRIANGLE WITH SERIFS AT BOTTOM"]}]}
 {"index": "U+29CE", "entries": [{"text": "\u29ce", "entities": ["&rtriltri;"], "points": ["U+29CE"], "names": ["RIGHT TRIANGLE ABOVE LEFT TRIANGLE"]}]}
+{"index": "U+29CF", "entries": [{"text": "\u29cf", "entities": ["&LeftTriangleBar;"], "points": ["U+29CF"], "names": ["LEFT TRIANGLE BESIDE VERTICAL BAR"]}]}
