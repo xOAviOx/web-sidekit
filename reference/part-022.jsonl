@@ -9,3 +9,4 @@
 {"index": "U+2A4B", "entries": [{"text": "\u2a4b", "entities": ["&capcap;"], "points": ["U+2A4B"], "names": ["INTERSECTION BESIDE AND JOINED WITH INTERSECTION"]}]}
 {"index": "U+2A4C", "entries": [{"text": "\u2a4c", "entities": ["&ccups;"], "points": ["U+2A4C"], "names": ["CLOSED UNION WITH SERIFS"]}]}
 {"index": "U+2A4D", "entries": [{"text": "\u2a4d", "entities": ["&ccaps;"], "points": ["U+2A4D"], "names": ["CLOSED INTERSECTION WITH SERIFS"]}]}
+{"index": "U+2A50", "entries": [{"text": "\u2a50", "entities": ["&ccupssm;"], "points": ["U+2A50"], "names": ["CLOSED UNION WITH SERIFS AND SMASH PRODUCT"]}]}
