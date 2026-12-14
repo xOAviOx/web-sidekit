@@ -24,3 +24,4 @@
 {"index": "U+2A66", "entries": [{"text": "\u2a66", "entities": ["&sdote;"], "points": ["U+2A66"], "names": ["EQUALS SIGN WITH DOT BELOW"]}]}
 {"index": "U+2A6A", "entries": [{"text": "\u2a6a", "entities": ["&simdot;"], "points": ["U+2A6A"], "names": ["TILDE OPERATOR WITH DOT ABOVE"]}]}
 {"index": "U+2A6D", "entries": [{"text": "\u2a6d", "entities": ["&congdot;"], "points": ["U+2A6D"], "names": ["CONGRUENT WITH DOT ABOVE"]}]}
+{"index": "U+2A6D U+0338", "entries": [{"text": "\u2a6d\u0338", "entities": ["&ncongdot;"], "points": ["U+2A6D", "U+0338"], "names": ["CONGRUENT WITH DOT ABOVE", "COMBINING LONG SOLIDUS OVERLAY"]}]}
