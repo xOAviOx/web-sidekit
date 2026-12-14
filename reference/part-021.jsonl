@@ -13,3 +13,4 @@
 {"index": "U+2A04", "entries": [{"text": "\u2a04", "entities": ["&biguplus;", "&xuplus;"], "points": ["U+2A04"], "names": ["N-ARY UNION OPERATOR WITH PLUS"]}]}
 {"index": "U+2A06", "entries": [{"text": "\u2a06", "entities": ["&bigsqcup;", "&xsqcup;"], "points": ["U+2A06"], "names": ["N-ARY SQUARE UNION OPERATOR"]}]}
 {"index": "U+2A0C", "entries": [{"text": "\u2a0c", "entities": ["&iiiint;", "&qint;"], "points": ["U+2A0C"], "names": ["QUADRUPLE INTEGRAL OPERATOR"]}]}
+{"index": "U+2A0D", "entries": [{"text": "\u2a0d", "entities": ["&fpartint;"], "points": ["U+2A0D"], "names": ["FINITE PART INTEGRAL"]}]}
