@@ -9,3 +9,8 @@ def ascii_host(host):
 def unicode_host(host):
     """Decode ASCII labels for human display."""
     return ascii_host(host).encode().decode("idna")
+
+
+def labels(host):
+    """List labels from top level inward."""
+    return ascii_host(host).rstrip(".").split(".")[::-1]
