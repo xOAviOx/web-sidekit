@@ -16,3 +16,4 @@
 {"index": "U+2A0D", "entries": [{"text": "\u2a0d", "entities": ["&fpartint;"], "points": ["U+2A0D"], "names": ["FINITE PART INTEGRAL"]}]}
 {"index": "U+2A10", "entries": [{"text": "\u2a10", "entities": ["&cirfnint;"], "points": ["U+2A10"], "names": ["CIRCULATION FUNCTION"]}]}
 {"index": "U+2A11", "entries": [{"text": "\u2a11", "entities": ["&awint;"], "points": ["U+2A11"], "names": ["ANTICLOCKWISE INTEGRATION"]}]}
+{"index": "U+2A12", "entries": [{"text": "\u2a12", "entities": ["&rppolint;"], "points": ["U+2A12"], "names": ["LINE INTEGRATION WITH RECTANGULAR PATH AROUND POLE"]}]}
