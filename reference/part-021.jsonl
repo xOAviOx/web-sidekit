@@ -18,3 +18,4 @@
 {"index": "U+2A11", "entries": [{"text": "\u2a11", "entities": ["&awint;"], "points": ["U+2A11"], "names": ["ANTICLOCKWISE INTEGRATION"]}]}
 {"index": "U+2A12", "entries": [{"text": "\u2a12", "entities": ["&rppolint;"], "points": ["U+2A12"], "names": ["LINE INTEGRATION WITH RECTANGULAR PATH AROUND POLE"]}]}
 {"index": "U+2A13", "entries": [{"text": "\u2a13", "entities": ["&scpolint;"], "points": ["U+2A13"], "names": ["LINE INTEGRATION WITH SEMICIRCULAR PATH AROUND POLE"]}]}
+{"index": "U+2A14", "entries": [{"text": "\u2a14", "entities": ["&npolint;"], "points": ["U+2A14"], "names": ["LINE INTEGRATION NOT INCLUDING THE POLE"]}]}
