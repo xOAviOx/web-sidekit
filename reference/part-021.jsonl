@@ -5,3 +5,4 @@
 {"index": "U+29E4", "entries": [{"text": "\u29e4", "entities": ["&smeparsl;"], "points": ["U+29E4"], "names": ["EQUALS SIGN AND SLANTED PARALLEL WITH TILDE ABOVE"]}]}
 {"index": "U+29E5", "entries": [{"text": "\u29e5", "entities": ["&eqvparsl;"], "points": ["U+29E5"], "names": ["IDENTICAL TO AND SLANTED PARALLEL"]}]}
 {"index": "U+29EB", "entries": [{"text": "\u29eb", "entities": ["&blacklozenge;", "&lozf;"], "points": ["U+29EB"], "names": ["BLACK LOZENGE"]}]}
+{"index": "U+29F4", "entries": [{"text": "\u29f4", "entities": ["&RuleDelayed;"], "points": ["U+29F4"], "names": ["RULE-DELAYED"]}]}
