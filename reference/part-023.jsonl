@@ -23,3 +23,4 @@
 {"index": "U+2A99", "entries": [{"text": "\u2a99", "entities": ["&el;"], "points": ["U+2A99"], "names": ["DOUBLE-LINE EQUAL TO OR LESS-THAN"]}]}
 {"index": "U+2A9A", "entries": [{"text": "\u2a9a", "entities": ["&eg;"], "points": ["U+2A9A"], "names": ["DOUBLE-LINE EQUAL TO OR GREATER-THAN"]}]}
 {"index": "U+2A9D", "entries": [{"text": "\u2a9d", "entities": ["&siml;"], "points": ["U+2A9D"], "names": ["SIMILAR OR LESS-THAN"]}]}
+{"index": "U+2A9E", "entries": [{"text": "\u2a9e", "entities": ["&simg;"], "points": ["U+2A9E"], "names": ["SIMILAR OR GREATER-THAN"]}]}
