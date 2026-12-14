@@ -43,3 +43,4 @@
 {"index": "U+2A7D", "entries": [{"text": "\u2a7d", "entities": ["&LessSlantEqual;", "&leqslant;", "&les;"], "points": ["U+2A7D"], "names": ["LESS-THAN OR SLANTED EQUAL TO"]}]}
 {"index": "U+2A7D U+0338", "entries": [{"text": "\u2a7d\u0338", "entities": ["&NotLessSlantEqual;", "&nleqslant;", "&nles;"], "points": ["U+2A7D", "U+0338"], "names": ["LESS-THAN OR SLANTED EQUAL TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2A7E", "entries": [{"text": "\u2a7e", "entities": ["&GreaterSlantEqual;", "&geqslant;", "&ges;"], "points": ["U+2A7E"], "names": ["GREATER-THAN OR SLANTED EQUAL TO"]}]}
+{"index": "U+2A7E U+0338", "entries": [{"text": "\u2a7e\u0338", "entities": ["&NotGreaterSlantEqual;", "&ngeqslant;", "&nges;"], "points": ["U+2A7E", "U+0338"], "names": ["GREATER-THAN OR SLANTED EQUAL TO", "COMBINING LONG SOLIDUS OVERLAY"]}]}
