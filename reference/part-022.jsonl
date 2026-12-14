@@ -27,3 +27,4 @@
 {"index": "U+2A6D U+0338", "entries": [{"text": "\u2a6d\u0338", "entities": ["&ncongdot;"], "points": ["U+2A6D", "U+0338"], "names": ["CONGRUENT WITH DOT ABOVE", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2A6E", "entries": [{"text": "\u2a6e", "entities": ["&easter;"], "points": ["U+2A6E"], "names": ["EQUALS WITH ASTERISK"]}]}
 {"index": "U+2A6F", "entries": [{"text": "\u2a6f", "entities": ["&apacir;"], "points": ["U+2A6F"], "names": ["ALMOST EQUAL TO WITH CIRCUMFLEX ACCENT"]}]}
+{"index": "U+2A70", "entries": [{"text": "\u2a70", "entities": ["&apE;"], "points": ["U+2A70"], "names": ["APPROXIMATELY EQUAL OR EQUAL TO"]}]}
