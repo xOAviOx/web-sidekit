@@ -41,3 +41,4 @@
 {"index": "U+29C3", "entries": [{"text": "\u29c3", "entities": ["&cirE;"], "points": ["U+29C3"], "names": ["CIRCLE WITH TWO HORIZONTAL STROKES TO THE RIGHT"]}]}
 {"index": "U+29C4", "entries": [{"text": "\u29c4", "entities": ["&solb;"], "points": ["U+29C4"], "names": ["SQUARED RISING DIAGONAL SLASH"]}]}
 {"index": "U+29C5", "entries": [{"text": "\u29c5", "entities": ["&bsolb;"], "points": ["U+29C5"], "names": ["SQUARED FALLING DIAGONAL SLASH"]}]}
+{"index": "U+29C9", "entries": [{"text": "\u29c9", "entities": ["&boxbox;"], "points": ["U+29C9"], "names": ["TWO JOINED SQUARES"]}]}
