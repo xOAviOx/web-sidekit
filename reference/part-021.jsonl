@@ -10,3 +10,4 @@
 {"index": "U+2A00", "entries": [{"text": "\u2a00", "entities": ["&bigodot;", "&xodot;"], "points": ["U+2A00"], "names": ["N-ARY CIRCLED DOT OPERATOR"]}]}
 {"index": "U+2A01", "entries": [{"text": "\u2a01", "entities": ["&bigoplus;", "&xoplus;"], "points": ["U+2A01"], "names": ["N-ARY CIRCLED PLUS OPERATOR"]}]}
 {"index": "U+2A02", "entries": [{"text": "\u2a02", "entities": ["&bigotimes;", "&xotime;"], "points": ["U+2A02"], "names": ["N-ARY CIRCLED TIMES OPERATOR"]}]}
+{"index": "U+2A04", "entries": [{"text": "\u2a04", "entities": ["&biguplus;", "&xuplus;"], "points": ["U+2A04"], "names": ["N-ARY UNION OPERATOR WITH PLUS"]}]}
