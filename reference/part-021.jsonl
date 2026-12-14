@@ -17,3 +17,4 @@
 {"index": "U+2A10", "entries": [{"text": "\u2a10", "entities": ["&cirfnint;"], "points": ["U+2A10"], "names": ["CIRCULATION FUNCTION"]}]}
 {"index": "U+2A11", "entries": [{"text": "\u2a11", "entities": ["&awint;"], "points": ["U+2A11"], "names": ["ANTICLOCKWISE INTEGRATION"]}]}
 {"index": "U+2A12", "entries": [{"text": "\u2a12", "entities": ["&rppolint;"], "points": ["U+2A12"], "names": ["LINE INTEGRATION WITH RECTANGULAR PATH AROUND POLE"]}]}
+{"index": "U+2A13", "entries": [{"text": "\u2a13", "entities": ["&scpolint;"], "points": ["U+2A13"], "names": ["LINE INTEGRATION WITH SEMICIRCULAR PATH AROUND POLE"]}]}
