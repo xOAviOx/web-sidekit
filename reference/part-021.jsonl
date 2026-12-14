@@ -7,3 +7,4 @@
 {"index": "U+29EB", "entries": [{"text": "\u29eb", "entities": ["&blacklozenge;", "&lozf;"], "points": ["U+29EB"], "names": ["BLACK LOZENGE"]}]}
 {"index": "U+29F4", "entries": [{"text": "\u29f4", "entities": ["&RuleDelayed;"], "points": ["U+29F4"], "names": ["RULE-DELAYED"]}]}
 {"index": "U+29F6", "entries": [{"text": "\u29f6", "entities": ["&dsol;"], "points": ["U+29F6"], "names": ["SOLIDUS WITH OVERBAR"]}]}
+{"index": "U+2A00", "entries": [{"text": "\u2a00", "entities": ["&bigodot;", "&xodot;"], "points": ["U+2A00"], "names": ["N-ARY CIRCLED DOT OPERATOR"]}]}
