@@ -4,3 +4,4 @@
 {"index": "U+2AB7", "entries": [{"text": "\u2ab7", "entities": ["&prap;", "&precapprox;"], "points": ["U+2AB7"], "names": ["PRECEDES ABOVE ALMOST EQUAL TO"]}]}
 {"index": "U+2AB8", "entries": [{"text": "\u2ab8", "entities": ["&scap;", "&succapprox;"], "points": ["U+2AB8"], "names": ["SUCCEEDS ABOVE ALMOST EQUAL TO"]}]}
 {"index": "U+2AB9", "entries": [{"text": "\u2ab9", "entities": ["&precnapprox;", "&prnap;"], "points": ["U+2AB9"], "names": ["PRECEDES ABOVE NOT ALMOST EQUAL TO"]}]}
+{"index": "U+2ABA", "entries": [{"text": "\u2aba", "entities": ["&scnap;", "&succnapprox;"], "points": ["U+2ABA"], "names": ["SUCCEEDS ABOVE NOT ALMOST EQUAL TO"]}]}
