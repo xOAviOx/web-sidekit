@@ -8,3 +8,4 @@
 {"index": "U+2ABB", "entries": [{"text": "\u2abb", "entities": ["&Pr;"], "points": ["U+2ABB"], "names": ["DOUBLE PRECEDES"]}]}
 {"index": "U+2ABC", "entries": [{"text": "\u2abc", "entities": ["&Sc;"], "points": ["U+2ABC"], "names": ["DOUBLE SUCCEEDS"]}]}
 {"index": "U+2ABD", "entries": [{"text": "\u2abd", "entities": ["&subdot;"], "points": ["U+2ABD"], "names": ["SUBSET WITH DOT"]}]}
+{"index": "U+2ABE", "entries": [{"text": "\u2abe", "entities": ["&supdot;"], "points": ["U+2ABE"], "names": ["SUPERSET WITH DOT"]}]}
