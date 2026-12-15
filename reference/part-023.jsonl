@@ -35,3 +35,4 @@
 {"index": "U+2AA6", "entries": [{"text": "\u2aa6", "entities": ["&ltcc;"], "points": ["U+2AA6"], "names": ["LESS-THAN CLOSED BY CURVE"]}]}
 {"index": "U+2AA7", "entries": [{"text": "\u2aa7", "entities": ["&gtcc;"], "points": ["U+2AA7"], "names": ["GREATER-THAN CLOSED BY CURVE"]}]}
 {"index": "U+2AA8", "entries": [{"text": "\u2aa8", "entities": ["&lescc;"], "points": ["U+2AA8"], "names": ["LESS-THAN CLOSED BY CURVE ABOVE SLANTED EQUAL"]}]}
+{"index": "U+2AA9", "entries": [{"text": "\u2aa9", "entities": ["&gescc;"], "points": ["U+2AA9"], "names": ["GREATER-THAN CLOSED BY CURVE ABOVE SLANTED EQUAL"]}]}
