@@ -40,3 +40,4 @@
 {"index": "U+2AAB", "entries": [{"text": "\u2aab", "entities": ["&lat;"], "points": ["U+2AAB"], "names": ["LARGER THAN"]}]}
 {"index": "U+2AAC", "entries": [{"text": "\u2aac", "entities": ["&smte;"], "points": ["U+2AAC"], "names": ["SMALLER THAN OR EQUAL TO"]}]}
 {"index": "U+2AAC U+FE00", "entries": [{"text": "\u2aac\ufe00", "entities": ["&smtes;"], "points": ["U+2AAC", "U+FE00"], "names": ["SMALLER THAN OR EQUAL TO", "VARIATION SELECTOR-1"]}]}
+{"index": "U+2AAD", "entries": [{"text": "\u2aad", "entities": ["&late;"], "points": ["U+2AAD"], "names": ["LARGER THAN OR EQUAL TO"]}]}
