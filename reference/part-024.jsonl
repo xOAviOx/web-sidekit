@@ -22,3 +22,4 @@
 {"index": "U+2AC7", "entries": [{"text": "\u2ac7", "entities": ["&subsim;"], "points": ["U+2AC7"], "names": ["SUBSET OF ABOVE TILDE OPERATOR"]}]}
 {"index": "U+2AC8", "entries": [{"text": "\u2ac8", "entities": ["&supsim;"], "points": ["U+2AC8"], "names": ["SUPERSET OF ABOVE TILDE OPERATOR"]}]}
 {"index": "U+2ACB", "entries": [{"text": "\u2acb", "entities": ["&subnE;", "&subsetneqq;"], "points": ["U+2ACB"], "names": ["SUBSET OF ABOVE NOT EQUAL TO"]}]}
+{"index": "U+2ACB U+FE00", "entries": [{"text": "\u2acb\ufe00", "entities": ["&varsubsetneqq;", "&vsubnE;"], "points": ["U+2ACB", "U+FE00"], "names": ["SUBSET OF ABOVE NOT EQUAL TO", "VARIATION SELECTOR-1"]}]}
