@@ -25,3 +25,15 @@ python3 run.py sitemap invalid '["https://example.org/?x=1&y=2"]'
 ```json
 []
 ```
+
+## `entries`
+
+Format escaped URL entries for a sitemap body.
+
+```sh
+python3 run.py sitemap entries '["https://example.org/?x=1&y=2"]'
+```
+
+```json
+["<url><loc>https://example.org/?x=1&amp;y=2</loc></url>"]
+```
