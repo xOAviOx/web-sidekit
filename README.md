@@ -50,3 +50,4 @@ when the commits were created.
 | [tables](guides/tables.md) | Inspect CSV exports pasted as text |
 | [data_uri](guides/data_uri.md) | Embed short UTF8 text assets as data URLs |
 | [domains](guides/domains.md) | Format internationalized hostnames using Python IDNA |
+| [sitemap](guides/sitemap.md) | Prepare XML entries for small URL lists |
