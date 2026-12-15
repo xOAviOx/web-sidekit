@@ -37,3 +37,4 @@
 {"index": "U+2AD8", "entries": [{"text": "\u2ad8", "entities": ["&supdsub;"], "points": ["U+2AD8"], "names": ["SUPERSET BESIDE AND JOINED BY DASH WITH SUBSET"]}]}
 {"index": "U+2AD9", "entries": [{"text": "\u2ad9", "entities": ["&forkv;"], "points": ["U+2AD9"], "names": ["ELEMENT OF OPENING DOWNWARDS"]}]}
 {"index": "U+2ADA", "entries": [{"text": "\u2ada", "entities": ["&topfork;"], "points": ["U+2ADA"], "names": ["PITCHFORK WITH TEE TOP"]}]}
+{"index": "U+2ADB", "entries": [{"text": "\u2adb", "entities": ["&mlcp;"], "points": ["U+2ADB"], "names": ["TRANSVERSAL INTERSECTION"]}]}
