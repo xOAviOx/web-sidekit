@@ -24,3 +24,4 @@
 {"index": "U+2A9A", "entries": [{"text": "\u2a9a", "entities": ["&eg;"], "points": ["U+2A9A"], "names": ["DOUBLE-LINE EQUAL TO OR GREATER-THAN"]}]}
 {"index": "U+2A9D", "entries": [{"text": "\u2a9d", "entities": ["&siml;"], "points": ["U+2A9D"], "names": ["SIMILAR OR LESS-THAN"]}]}
 {"index": "U+2A9E", "entries": [{"text": "\u2a9e", "entities": ["&simg;"], "points": ["U+2A9E"], "names": ["SIMILAR OR GREATER-THAN"]}]}
+{"index": "U+2A9F", "entries": [{"text": "\u2a9f", "entities": ["&simlE;"], "points": ["U+2A9F"], "names": ["SIMILAR ABOVE LESS-THAN ABOVE EQUALS SIGN"]}]}
