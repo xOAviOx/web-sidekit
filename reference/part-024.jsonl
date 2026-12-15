@@ -26,3 +26,4 @@
 {"index": "U+2ACC", "entries": [{"text": "\u2acc", "entities": ["&supnE;", "&supsetneqq;"], "points": ["U+2ACC"], "names": ["SUPERSET OF ABOVE NOT EQUAL TO"]}]}
 {"index": "U+2ACC U+FE00", "entries": [{"text": "\u2acc\ufe00", "entities": ["&varsupsetneqq;", "&vsupnE;"], "points": ["U+2ACC", "U+FE00"], "names": ["SUPERSET OF ABOVE NOT EQUAL TO", "VARIATION SELECTOR-1"]}]}
 {"index": "U+2ACF", "entries": [{"text": "\u2acf", "entities": ["&csub;"], "points": ["U+2ACF"], "names": ["CLOSED SUBSET"]}]}
+{"index": "U+2AD0", "entries": [{"text": "\u2ad0", "entities": ["&csup;"], "points": ["U+2AD0"], "names": ["CLOSED SUPERSET"]}]}
