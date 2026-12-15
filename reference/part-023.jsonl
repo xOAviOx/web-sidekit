@@ -29,3 +29,4 @@
 {"index": "U+2AA1", "entries": [{"text": "\u2aa1", "entities": ["&LessLess;"], "points": ["U+2AA1"], "names": ["DOUBLE NESTED LESS-THAN"]}]}
 {"index": "U+2AA1 U+0338", "entries": [{"text": "\u2aa1\u0338", "entities": ["&NotNestedLessLess;"], "points": ["U+2AA1", "U+0338"], "names": ["DOUBLE NESTED LESS-THAN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2AA2", "entries": [{"text": "\u2aa2", "entities": ["&GreaterGreater;"], "points": ["U+2AA2"], "names": ["DOUBLE NESTED GREATER-THAN"]}]}
+{"index": "U+2AA2 U+0338", "entries": [{"text": "\u2aa2\u0338", "entities": ["&NotNestedGreaterGreater;"], "points": ["U+2AA2", "U+0338"], "names": ["DOUBLE NESTED GREATER-THAN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
