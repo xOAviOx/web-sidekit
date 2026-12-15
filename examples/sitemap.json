@@ -126,5 +126,19 @@
       "invalid": [],
       "entries": []
     }
+  },
+  "simple": {
+    "input": [
+      "https://a.test/"
+    ],
+    "output": {
+      "unique": [
+        "https://a.test/"
+      ],
+      "invalid": [],
+      "entries": [
+        "<url><loc>https://a.test/</loc></url>"
+      ]
+    }
   }
 }
