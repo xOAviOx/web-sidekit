@@ -46,3 +46,4 @@
 {"index": "U+2AAF", "entries": [{"text": "\u2aaf", "entities": ["&PrecedesEqual;", "&pre;", "&preceq;"], "points": ["U+2AAF"], "names": ["PRECEDES ABOVE SINGLE-LINE EQUALS SIGN"]}]}
 {"index": "U+2AAF U+0338", "entries": [{"text": "\u2aaf\u0338", "entities": ["&NotPrecedesEqual;", "&npre;", "&npreceq;"], "points": ["U+2AAF", "U+0338"], "names": ["PRECEDES ABOVE SINGLE-LINE EQUALS SIGN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2AB0", "entries": [{"text": "\u2ab0", "entities": ["&SucceedsEqual;", "&sce;", "&succeq;"], "points": ["U+2AB0"], "names": ["SUCCEEDS ABOVE SINGLE-LINE EQUALS SIGN"]}]}
+{"index": "U+2AB0 U+0338", "entries": [{"text": "\u2ab0\u0338", "entities": ["&NotSucceedsEqual;", "&nsce;", "&nsucceq;"], "points": ["U+2AB0", "U+0338"], "names": ["SUCCEEDS ABOVE SINGLE-LINE EQUALS SIGN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
