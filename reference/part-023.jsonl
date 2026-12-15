@@ -26,3 +26,4 @@
 {"index": "U+2A9E", "entries": [{"text": "\u2a9e", "entities": ["&simg;"], "points": ["U+2A9E"], "names": ["SIMILAR OR GREATER-THAN"]}]}
 {"index": "U+2A9F", "entries": [{"text": "\u2a9f", "entities": ["&simlE;"], "points": ["U+2A9F"], "names": ["SIMILAR ABOVE LESS-THAN ABOVE EQUALS SIGN"]}]}
 {"index": "U+2AA0", "entries": [{"text": "\u2aa0", "entities": ["&simgE;"], "points": ["U+2AA0"], "names": ["SIMILAR ABOVE GREATER-THAN ABOVE EQUALS SIGN"]}]}
+{"index": "U+2AA1", "entries": [{"text": "\u2aa1", "entities": ["&LessLess;"], "points": ["U+2AA1"], "names": ["DOUBLE NESTED LESS-THAN"]}]}
