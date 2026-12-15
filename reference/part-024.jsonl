@@ -29,3 +29,4 @@
 {"index": "U+2AD0", "entries": [{"text": "\u2ad0", "entities": ["&csup;"], "points": ["U+2AD0"], "names": ["CLOSED SUPERSET"]}]}
 {"index": "U+2AD1", "entries": [{"text": "\u2ad1", "entities": ["&csube;"], "points": ["U+2AD1"], "names": ["CLOSED SUBSET OR EQUAL TO"]}]}
 {"index": "U+2AD2", "entries": [{"text": "\u2ad2", "entities": ["&csupe;"], "points": ["U+2AD2"], "names": ["CLOSED SUPERSET OR EQUAL TO"]}]}
+{"index": "U+2AD3", "entries": [{"text": "\u2ad3", "entities": ["&subsup;"], "points": ["U+2AD3"], "names": ["SUBSET ABOVE SUPERSET"]}]}
