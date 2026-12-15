@@ -118,5 +118,13 @@
         "<url><loc>http://x.test/</loc></url>"
       ]
     }
+  },
+  "empty": {
+    "input": [],
+    "output": {
+      "unique": [],
+      "invalid": [],
+      "entries": []
+    }
   }
 }
