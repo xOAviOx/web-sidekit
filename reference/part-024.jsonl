@@ -33,3 +33,4 @@
 {"index": "U+2AD4", "entries": [{"text": "\u2ad4", "entities": ["&supsub;"], "points": ["U+2AD4"], "names": ["SUPERSET ABOVE SUBSET"]}]}
 {"index": "U+2AD5", "entries": [{"text": "\u2ad5", "entities": ["&subsub;"], "points": ["U+2AD5"], "names": ["SUBSET ABOVE SUBSET"]}]}
 {"index": "U+2AD6", "entries": [{"text": "\u2ad6", "entities": ["&supsup;"], "points": ["U+2AD6"], "names": ["SUPERSET ABOVE SUPERSET"]}]}
+{"index": "U+2AD7", "entries": [{"text": "\u2ad7", "entities": ["&suphsub;"], "points": ["U+2AD7"], "names": ["SUPERSET BESIDE SUBSET"]}]}
