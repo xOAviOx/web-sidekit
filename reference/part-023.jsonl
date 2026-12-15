@@ -37,3 +37,4 @@
 {"index": "U+2AA8", "entries": [{"text": "\u2aa8", "entities": ["&lescc;"], "points": ["U+2AA8"], "names": ["LESS-THAN CLOSED BY CURVE ABOVE SLANTED EQUAL"]}]}
 {"index": "U+2AA9", "entries": [{"text": "\u2aa9", "entities": ["&gescc;"], "points": ["U+2AA9"], "names": ["GREATER-THAN CLOSED BY CURVE ABOVE SLANTED EQUAL"]}]}
 {"index": "U+2AAA", "entries": [{"text": "\u2aaa", "entities": ["&smt;"], "points": ["U+2AAA"], "names": ["SMALLER THAN"]}]}
+{"index": "U+2AAB", "entries": [{"text": "\u2aab", "entities": ["&lat;"], "points": ["U+2AAB"], "names": ["LARGER THAN"]}]}
