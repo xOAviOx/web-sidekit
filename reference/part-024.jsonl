@@ -14,3 +14,4 @@
 {"index": "U+2AC1", "entries": [{"text": "\u2ac1", "entities": ["&submult;"], "points": ["U+2AC1"], "names": ["SUBSET WITH MULTIPLICATION SIGN BELOW"]}]}
 {"index": "U+2AC2", "entries": [{"text": "\u2ac2", "entities": ["&supmult;"], "points": ["U+2AC2"], "names": ["SUPERSET WITH MULTIPLICATION SIGN BELOW"]}]}
 {"index": "U+2AC3", "entries": [{"text": "\u2ac3", "entities": ["&subedot;"], "points": ["U+2AC3"], "names": ["SUBSET OF OR EQUAL TO WITH DOT ABOVE"]}]}
+{"index": "U+2AC4", "entries": [{"text": "\u2ac4", "entities": ["&supedot;"], "points": ["U+2AC4"], "names": ["SUPERSET OF OR EQUAL TO WITH DOT ABOVE"]}]}
