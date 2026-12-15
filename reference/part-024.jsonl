@@ -17,3 +17,4 @@
 {"index": "U+2AC4", "entries": [{"text": "\u2ac4", "entities": ["&supedot;"], "points": ["U+2AC4"], "names": ["SUPERSET OF OR EQUAL TO WITH DOT ABOVE"]}]}
 {"index": "U+2AC5", "entries": [{"text": "\u2ac5", "entities": ["&subE;", "&subseteqq;"], "points": ["U+2AC5"], "names": ["SUBSET OF ABOVE EQUALS SIGN"]}]}
 {"index": "U+2AC5 U+0338", "entries": [{"text": "\u2ac5\u0338", "entities": ["&nsubE;", "&nsubseteqq;"], "points": ["U+2AC5", "U+0338"], "names": ["SUBSET OF ABOVE EQUALS SIGN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
+{"index": "U+2AC6", "entries": [{"text": "\u2ac6", "entities": ["&supE;", "&supseteqq;"], "points": ["U+2AC6"], "names": ["SUPERSET OF ABOVE EQUALS SIGN"]}]}
