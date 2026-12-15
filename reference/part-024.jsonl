@@ -21,3 +21,4 @@
 {"index": "U+2AC6 U+0338", "entries": [{"text": "\u2ac6\u0338", "entities": ["&nsupE;", "&nsupseteqq;"], "points": ["U+2AC6", "U+0338"], "names": ["SUPERSET OF ABOVE EQUALS SIGN", "COMBINING LONG SOLIDUS OVERLAY"]}]}
 {"index": "U+2AC7", "entries": [{"text": "\u2ac7", "entities": ["&subsim;"], "points": ["U+2AC7"], "names": ["SUBSET OF ABOVE TILDE OPERATOR"]}]}
 {"index": "U+2AC8", "entries": [{"text": "\u2ac8", "entities": ["&supsim;"], "points": ["U+2AC8"], "names": ["SUPERSET OF ABOVE TILDE OPERATOR"]}]}
+{"index": "U+2ACB", "entries": [{"text": "\u2acb", "entities": ["&subnE;", "&subsetneqq;"], "points": ["U+2ACB"], "names": ["SUBSET OF ABOVE NOT EQUAL TO"]}]}
