@@ -10,3 +10,4 @@
 {"index": "U+2ABD", "entries": [{"text": "\u2abd", "entities": ["&subdot;"], "points": ["U+2ABD"], "names": ["SUBSET WITH DOT"]}]}
 {"index": "U+2ABE", "entries": [{"text": "\u2abe", "entities": ["&supdot;"], "points": ["U+2ABE"], "names": ["SUPERSET WITH DOT"]}]}
 {"index": "U+2ABF", "entries": [{"text": "\u2abf", "entities": ["&subplus;"], "points": ["U+2ABF"], "names": ["SUBSET WITH PLUS SIGN BELOW"]}]}
+{"index": "U+2AC0", "entries": [{"text": "\u2ac0", "entities": ["&supplus;"], "points": ["U+2AC0"], "names": ["SUPERSET WITH PLUS SIGN BELOW"]}]}
