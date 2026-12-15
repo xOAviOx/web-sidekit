@@ -33,3 +33,4 @@
 {"index": "U+2AA4", "entries": [{"text": "\u2aa4", "entities": ["&glj;"], "points": ["U+2AA4"], "names": ["GREATER-THAN OVERLAPPING LESS-THAN"]}]}
 {"index": "U+2AA5", "entries": [{"text": "\u2aa5", "entities": ["&gla;"], "points": ["U+2AA5"], "names": ["GREATER-THAN BESIDE LESS-THAN"]}]}
 {"index": "U+2AA6", "entries": [{"text": "\u2aa6", "entities": ["&ltcc;"], "points": ["U+2AA6"], "names": ["LESS-THAN CLOSED BY CURVE"]}]}
+{"index": "U+2AA7", "entries": [{"text": "\u2aa7", "entities": ["&gtcc;"], "points": ["U+2AA7"], "names": ["GREATER-THAN CLOSED BY CURVE"]}]}
