@@ -2,3 +2,4 @@
 {"index": "U+2AB5", "entries": [{"text": "\u2ab5", "entities": ["&precneqq;", "&prnE;"], "points": ["U+2AB5"], "names": ["PRECEDES ABOVE NOT EQUAL TO"]}]}
 {"index": "U+2AB6", "entries": [{"text": "\u2ab6", "entities": ["&scnE;", "&succneqq;"], "points": ["U+2AB6"], "names": ["SUCCEEDS ABOVE NOT EQUAL TO"]}]}
 {"index": "U+2AB7", "entries": [{"text": "\u2ab7", "entities": ["&prap;", "&precapprox;"], "points": ["U+2AB7"], "names": ["PRECEDES ABOVE ALMOST EQUAL TO"]}]}
+{"index": "U+2AB8", "entries": [{"text": "\u2ab8", "entities": ["&scap;", "&succapprox;"], "points": ["U+2AB8"], "names": ["SUCCEEDS ABOVE ALMOST EQUAL TO"]}]}
