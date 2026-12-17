@@ -21,3 +21,4 @@
 {"index": "U+1D4AC", "entries": [{"text": "\ud835\udcac", "entities": ["&Qscr;"], "points": ["U+1D4AC"], "names": ["MATHEMATICAL SCRIPT CAPITAL Q"]}]}
 {"index": "U+1D4AE", "entries": [{"text": "\ud835\udcae", "entities": ["&Sscr;"], "points": ["U+1D4AE"], "names": ["MATHEMATICAL SCRIPT CAPITAL S"]}]}
 {"index": "U+1D4AF", "entries": [{"text": "\ud835\udcaf", "entities": ["&Tscr;"], "points": ["U+1D4AF"], "names": ["MATHEMATICAL SCRIPT CAPITAL T"]}]}
+{"index": "U+1D4B0", "entries": [{"text": "\ud835\udcb0", "entities": ["&Uscr;"], "points": ["U+1D4B0"], "names": ["MATHEMATICAL SCRIPT CAPITAL U"]}]}
