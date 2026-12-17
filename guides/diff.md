@@ -25,3 +25,15 @@ python3 run.py diff similarity '["red\nblue","red\ngreen"]'
 ```json
 0.5
 ```
+
+## `added`
+
+Extract inserted lines including replacement text.
+
+```sh
+python3 run.py diff added '["red\nblue","red\ngreen"]'
+```
+
+```json
+["green"]
+```
