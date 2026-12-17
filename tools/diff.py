@@ -15,3 +15,11 @@ def changes(versions):
             lineterm="",
         )
     )
+
+
+def similarity(versions):
+    """Estimate line similarity using matching blocks."""
+    a, b = versions
+    return difflib.SequenceMatcher(
+        None, a.splitlines(), b.splitlines(), autojunk=False
+    ).ratio()
