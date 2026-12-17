@@ -43,3 +43,4 @@
 {"index": "U+2AE7", "entries": [{"text": "\u2ae7", "entities": ["&Barv;"], "points": ["U+2AE7"], "names": ["SHORT DOWN TACK WITH OVERBAR"]}]}
 {"index": "U+2AE8", "entries": [{"text": "\u2ae8", "entities": ["&vBar;"], "points": ["U+2AE8"], "names": ["SHORT UP TACK WITH UNDERBAR"]}]}
 {"index": "U+2AE9", "entries": [{"text": "\u2ae9", "entities": ["&vBarv;"], "points": ["U+2AE9"], "names": ["SHORT UP TACK ABOVE SHORT DOWN TACK"]}]}
+{"index": "U+2AEB", "entries": [{"text": "\u2aeb", "entities": ["&Vbar;"], "points": ["U+2AEB"], "names": ["DOUBLE UP TACK"]}]}
