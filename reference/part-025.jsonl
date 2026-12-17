@@ -8,3 +8,4 @@
 {"index": "U+0066 U+0069", "entries": [{"text": "\ufb01", "entities": ["&filig;"], "points": ["U+FB01"], "names": ["LATIN SMALL LIGATURE FI"]}]}
 {"index": "U+0066 U+006C", "entries": [{"text": "\ufb02", "entities": ["&fllig;"], "points": ["U+FB02"], "names": ["LATIN SMALL LIGATURE FL"]}]}
 {"index": "U+0066 U+0066 U+0069", "entries": [{"text": "\ufb03", "entities": ["&ffilig;"], "points": ["U+FB03"], "names": ["LATIN SMALL LIGATURE FFI"]}]}
+{"index": "U+0066 U+0066 U+006C", "entries": [{"text": "\ufb04", "entities": ["&ffllig;"], "points": ["U+FB04"], "names": ["LATIN SMALL LIGATURE FFL"]}]}
