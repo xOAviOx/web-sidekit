@@ -2,3 +2,4 @@
 {"index": "U+1D4CF", "entries": [{"text": "\ud835\udccf", "entities": ["&zscr;"], "points": ["U+1D4CF"], "names": ["MATHEMATICAL SCRIPT SMALL Z"]}]}
 {"index": "U+1D504", "entries": [{"text": "\ud835\udd04", "entities": ["&Afr;"], "points": ["U+1D504"], "names": ["MATHEMATICAL FRAKTUR CAPITAL A"]}]}
 {"index": "U+1D505", "entries": [{"text": "\ud835\udd05", "entities": ["&Bfr;"], "points": ["U+1D505"], "names": ["MATHEMATICAL FRAKTUR CAPITAL B"]}]}
+{"index": "U+1D507", "entries": [{"text": "\ud835\udd07", "entities": ["&Dfr;"], "points": ["U+1D507"], "names": ["MATHEMATICAL FRAKTUR CAPITAL D"]}]}
