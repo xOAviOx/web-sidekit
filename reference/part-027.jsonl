@@ -32,3 +32,4 @@
 {"index": "U+1D55F", "entries": [{"text": "\ud835\udd5f", "entities": ["&nopf;"], "points": ["U+1D55F"], "names": ["MATHEMATICAL DOUBLE-STRUCK SMALL N"]}]}
 {"index": "U+1D560", "entries": [{"text": "\ud835\udd60", "entities": ["&oopf;"], "points": ["U+1D560"], "names": ["MATHEMATICAL DOUBLE-STRUCK SMALL O"]}]}
 {"index": "U+1D561", "entries": [{"text": "\ud835\udd61", "entities": ["&popf;"], "points": ["U+1D561"], "names": ["MATHEMATICAL DOUBLE-STRUCK SMALL P"]}]}
+{"index": "U+1D562", "entries": [{"text": "\ud835\udd62", "entities": ["&qopf;"], "points": ["U+1D562"], "names": ["MATHEMATICAL DOUBLE-STRUCK SMALL Q"]}]}
