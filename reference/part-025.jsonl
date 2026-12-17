@@ -34,3 +34,4 @@
 {"index": "U+1D4BB", "entries": [{"text": "\ud835\udcbb", "entities": ["&fscr;"], "points": ["U+1D4BB"], "names": ["MATHEMATICAL SCRIPT SMALL F"]}]}
 {"index": "U+1D4BD", "entries": [{"text": "\ud835\udcbd", "entities": ["&hscr;"], "points": ["U+1D4BD"], "names": ["MATHEMATICAL SCRIPT SMALL H"]}]}
 {"index": "U+1D4BE", "entries": [{"text": "\ud835\udcbe", "entities": ["&iscr;"], "points": ["U+1D4BE"], "names": ["MATHEMATICAL SCRIPT SMALL I"]}]}
+{"index": "U+1D4BF", "entries": [{"text": "\ud835\udcbf", "entities": ["&jscr;"], "points": ["U+1D4BF"], "names": ["MATHEMATICAL SCRIPT SMALL J"]}]}
