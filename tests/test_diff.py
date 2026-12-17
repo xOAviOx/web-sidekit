@@ -13,3 +13,7 @@ class TestDiff(unittest.TestCase):
     def test_similarity(self):
         result = diff.similarity(["a\nb", "a\nc"])
         self.assertAlmostEqual(result, 0.5)
+
+    def test_added(self):
+        result = diff.added(["a\nb", "a\nc"])
+        self.assertEqual(result, ["c"])
