@@ -17,3 +17,4 @@
 {"index": "U+1D54F", "entries": [{"text": "\ud835\udd4f", "entities": ["&Xopf;"], "points": ["U+1D54F"], "names": ["MATHEMATICAL DOUBLE-STRUCK CAPITAL X"]}]}
 {"index": "U+1D550", "entries": [{"text": "\ud835\udd50", "entities": ["&Yopf;"], "points": ["U+1D550"], "names": ["MATHEMATICAL DOUBLE-STRUCK CAPITAL Y"]}]}
 {"index": "U+1D552", "entries": [{"text": "\ud835\udd52", "entities": ["&aopf;"], "points": ["U+1D552"], "names": ["MATHEMATICAL DOUBLE-STRUCK SMALL A"]}]}
+{"index": "U+1D553", "entries": [{"text": "\ud835\udd53", "entities": ["&bopf;"], "points": ["U+1D553"], "names": ["MATHEMATICAL DOUBLE-STRUCK SMALL B"]}]}
