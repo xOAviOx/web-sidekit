@@ -2,3 +2,4 @@
 {"index": "U+2AF1", "entries": [{"text": "\u2af1", "entities": ["&topcir;"], "points": ["U+2AF1"], "names": ["DOWN TACK WITH CIRCLE BELOW"]}]}
 {"index": "U+2AF2", "entries": [{"text": "\u2af2", "entities": ["&nhpar;"], "points": ["U+2AF2"], "names": ["PARALLEL WITH HORIZONTAL STROKE"]}]}
 {"index": "U+2AF3", "entries": [{"text": "\u2af3", "entities": ["&parsim;"], "points": ["U+2AF3"], "names": ["PARALLEL WITH TILDE OPERATOR"]}]}
+{"index": "U+2AFD", "entries": [{"text": "\u2afd", "entities": ["&parsl;"], "points": ["U+2AFD"], "names": ["DOUBLE SOLIDUS OPERATOR"]}]}
