@@ -23,3 +23,13 @@ def similarity(versions):
     return difflib.SequenceMatcher(
         None, a.splitlines(), b.splitlines(), autojunk=False
     ).ratio()
+
+
+def added(versions):
+    """Extract inserted lines including replacement text."""
+    a, b = versions
+    return [
+        x[2:]
+        for x in difflib.ndiff(a.splitlines(), b.splitlines())
+        if x.startswith("+ ")
+    ]
