@@ -31,6 +31,32 @@ The [JSON fixtures](examples/) contain sample inputs and recorded outputs.
 The test suite replays these snapshots to catch changes in behavior. They
 supplement the independently specified unit tests.
 
+## HTML entity explorer
+
+Find named references, aliases and code points without opening a browser.
+A full entity name is case-sensitive. Use quotes around shell arguments
+containing an ampersand or a semicolon.
+
+```sh
+python3 reference.py '&copy;'
+python3 reference.py U+00A9
+python3 reference.py double arrow --limit 3
+```
+
+Search by entity, character, code point or keywords. When a code point
+occurs inside a multi-character expansion, the entire expansion is returned.
+The reference covers 1,511 distinct expansions of semicolon-terminated names
+in [Python's HTML5 table](https://docs.python.org/3/library/html.entities.html).
+Related forms are grouped by Unicode case folding in the data files.
+See the [Python license](PYTHON-LICENSE) and [Unicode terms](UNICODE-LICENSE).
+
+
+The reference is an automated batch import. Each data commit adds one
+indexed record to the JSON Lines collection. Author dates were deliberately
+spread across earlier calendar dates for the profile graph. These dates
+do not represent separate work sessions. The committer timestamps record
+the actual import date.
+
 ## History
 
 This collection was generated with Codex on December 17, 2026. Earlier Git author
