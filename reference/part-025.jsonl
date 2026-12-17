@@ -10,3 +10,4 @@
 {"index": "U+0066 U+0066 U+0069", "entries": [{"text": "\ufb03", "entities": ["&ffilig;"], "points": ["U+FB03"], "names": ["LATIN SMALL LIGATURE FFI"]}]}
 {"index": "U+0066 U+0066 U+006C", "entries": [{"text": "\ufb04", "entities": ["&ffllig;"], "points": ["U+FB04"], "names": ["LATIN SMALL LIGATURE FFL"]}]}
 {"index": "U+1D49C", "entries": [{"text": "\ud835\udc9c", "entities": ["&Ascr;"], "points": ["U+1D49C"], "names": ["MATHEMATICAL SCRIPT CAPITAL A"]}]}
+{"index": "U+1D49E", "entries": [{"text": "\ud835\udc9e", "entities": ["&Cscr;"], "points": ["U+1D49E"], "names": ["MATHEMATICAL SCRIPT CAPITAL C"]}]}
