@@ -9,3 +9,7 @@ class TestDiff(unittest.TestCase):
         self.assertEqual(
             result, ["--- before", "+++ after", "@@ -1,2 +1,2 @@", " a", "-b", "+c"]
         )
+
+    def test_similarity(self):
+        result = diff.similarity(["a\nb", "a\nc"])
+        self.assertAlmostEqual(result, 0.5)
