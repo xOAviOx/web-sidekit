@@ -22,3 +22,4 @@
 {"index": "U+1D51B", "entries": [{"text": "\ud835\udd1b", "entities": ["&Xfr;"], "points": ["U+1D51B"], "names": ["MATHEMATICAL FRAKTUR CAPITAL X"]}]}
 {"index": "U+1D51C", "entries": [{"text": "\ud835\udd1c", "entities": ["&Yfr;"], "points": ["U+1D51C"], "names": ["MATHEMATICAL FRAKTUR CAPITAL Y"]}]}
 {"index": "U+1D51E", "entries": [{"text": "\ud835\udd1e", "entities": ["&afr;"], "points": ["U+1D51E"], "names": ["MATHEMATICAL FRAKTUR SMALL A"]}]}
+{"index": "U+1D51F", "entries": [{"text": "\ud835\udd1f", "entities": ["&bfr;"], "points": ["U+1D51F"], "names": ["MATHEMATICAL FRAKTUR SMALL B"]}]}
