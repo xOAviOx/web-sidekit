@@ -47,3 +47,4 @@
 {"index": "U+2AEC", "entries": [{"text": "\u2aec", "entities": ["&Not;"], "points": ["U+2AEC"], "names": ["DOUBLE STROKE NOT SIGN"]}]}
 {"index": "U+2AED", "entries": [{"text": "\u2aed", "entities": ["&bNot;"], "points": ["U+2AED"], "names": ["REVERSED DOUBLE STROKE NOT SIGN"]}]}
 {"index": "U+2AEE", "entries": [{"text": "\u2aee", "entities": ["&rnmid;"], "points": ["U+2AEE"], "names": ["DOES NOT DIVIDE WITH REVERSED NEGATION SLASH"]}]}
+{"index": "U+2AEF", "entries": [{"text": "\u2aef", "entities": ["&cirmid;"], "points": ["U+2AEF"], "names": ["VERTICAL LINE WITH CIRCLE ABOVE"]}]}
