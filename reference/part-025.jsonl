@@ -29,3 +29,4 @@
 {"index": "U+1D4B5", "entries": [{"text": "\ud835\udcb5", "entities": ["&Zscr;"], "points": ["U+1D4B5"], "names": ["MATHEMATICAL SCRIPT CAPITAL Z"]}]}
 {"index": "U+1D4B6", "entries": [{"text": "\ud835\udcb6", "entities": ["&ascr;"], "points": ["U+1D4B6"], "names": ["MATHEMATICAL SCRIPT SMALL A"]}]}
 {"index": "U+1D4B7", "entries": [{"text": "\ud835\udcb7", "entities": ["&bscr;"], "points": ["U+1D4B7"], "names": ["MATHEMATICAL SCRIPT SMALL B"]}]}
+{"index": "U+1D4B8", "entries": [{"text": "\ud835\udcb8", "entities": ["&cscr;"], "points": ["U+1D4B8"], "names": ["MATHEMATICAL SCRIPT SMALL C"]}]}
