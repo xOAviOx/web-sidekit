@@ -13,3 +13,15 @@ python3 run.py diff changes '["red\nblue","red\ngreen"]'
 ```json
 ["--- before", "+++ after", "@@ -1,2 +1,2 @@", " red", "-blue", "+green"]
 ```
+
+## `similarity`
+
+Estimate line similarity using matching blocks.
+
+```sh
+python3 run.py diff similarity '["red\nblue","red\ngreen"]'
+```
+
+```json
+0.5
+```
