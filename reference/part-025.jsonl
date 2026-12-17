@@ -1,2 +1,3 @@
 {"index": "U+2AF0", "entries": [{"text": "\u2af0", "entities": ["&midcir;"], "points": ["U+2AF0"], "names": ["VERTICAL LINE WITH CIRCLE BELOW"]}]}
 {"index": "U+2AF1", "entries": [{"text": "\u2af1", "entities": ["&topcir;"], "points": ["U+2AF1"], "names": ["DOWN TACK WITH CIRCLE BELOW"]}]}
+{"index": "U+2AF2", "entries": [{"text": "\u2af2", "entities": ["&nhpar;"], "points": ["U+2AF2"], "names": ["PARALLEL WITH HORIZONTAL STROKE"]}]}
