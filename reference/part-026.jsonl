@@ -43,3 +43,4 @@
 {"index": "U+1D531", "entries": [{"text": "\ud835\udd31", "entities": ["&tfr;"], "points": ["U+1D531"], "names": ["MATHEMATICAL FRAKTUR SMALL T"]}]}
 {"index": "U+1D532", "entries": [{"text": "\ud835\udd32", "entities": ["&ufr;"], "points": ["U+1D532"], "names": ["MATHEMATICAL FRAKTUR SMALL U"]}]}
 {"index": "U+1D533", "entries": [{"text": "\ud835\udd33", "entities": ["&vfr;"], "points": ["U+1D533"], "names": ["MATHEMATICAL FRAKTUR SMALL V"]}]}
+{"index": "U+1D534", "entries": [{"text": "\ud835\udd34", "entities": ["&wfr;"], "points": ["U+1D534"], "names": ["MATHEMATICAL FRAKTUR SMALL W"]}]}
